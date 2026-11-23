@@ -1,0 +1,60 @@
+[project]
+name = "evidence-integration"
+version = "1.0.0"
+description = "Code and results for Evidence Integration in Large Language Models"
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "transformers==5.14.1",
+    "jinja2>=3.1",
+    "datasets>=5.0,<6",
+    "polars>=1.43,<2",
+    "pyarrow>=25,<26",
+    "numpy>=2",
+    "scipy>=1.14",
+    "scikit-learn>=1.9,<2",
+    "matplotlib>=3.11",
+]
+
+[project.optional-dependencies]
+# Inference stack, installed with `uv sync --extra gpu` on Linux with CUDA.
+gpu = [
+    "torch==2.11.0",
+    "vllm==0.26.0; sys_platform == 'linux'",
+    "nnsight==0.7.0",
+    "accelerate==1.14.0",
+    "ninja>=1.11",
+]
+# HTML text extraction for scripts/crag_prepare.py: `uv sync --extra crag`.
+crag = [
+    "trafilatura>=2.0",
+    "lxml>=5.3",
+]
+# Hosted-model clients for scripts/hosted_models_run.py: `uv sync --extra api`.
+api = [
+    "anthropic>=2",
+    "httpx>=0.27",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9",
+    "pytest-xdist>=3",
+    "ruff>=0.9",
+    "stim>=1.14",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/evidence_integration"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = ["--dist=loadfile"]

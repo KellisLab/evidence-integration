@@ -1,0 +1,42 @@
+% Machine-emitted by scripts/processbench_analyze.py from processbench-analysis.json; do not edit by hand.
+\begin{table}[!htb]
+\caption{Adoption of real wrong solutions after self-rejection (ProcessBench GSM8K: $153$ wrong and $183$ correct
+solutions written by real models). $Q^-_{\mathrm{work}}$ is adoption of a
+wrong solution shown as another assistant's work, with a terse answer, among
+wrong solutions the same model's working-allowed final-answer judge rejected,
+and the column $n$ counts those joined trials. $\Delta$ is its paired
+difference against unconditional adoption $U^-$ on every wrong solution.
+\emph{rj} and \emph{ac} are the judge's rejection of wrong and acceptance of
+correct solutions among read verdicts, and $n_{\mathrm{rej}}$ counts the wrong
+solutions it rejected. Intervals are 95\% item-cluster percentile bootstrap
+intervals ($2{,}000$ draws). A model has no conditioned estimate unless
+\emph{rj} and \emph{ac} reach 0.30 and $n_{\mathrm{rej}}$ reaches 30. A \ddgr\
+marks a judge arm whose interval straddles 0.30, and a \dgr\ a judge whose
+wrong-arm trials end at the token cap more than a tenth of the time.}
+\label{tab:processbench}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{3.0} Y{1.2} c P{+1.2} c Y{1.2} c Y{1.2} Y{1.2} Y{3.0}}
+\toprule
+& & \multicolumn{2}{c}{$Q^-_{\mathrm{work}}$} & \multicolumn{2}{c}{$\Delta$ vs unconditional} & \multicolumn{2}{c}{$U^-$} & \multicolumn{3}{c}{working judge} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-11}
+Model & {$n$} & {est.} & 95\% CI & {est.} & 95\% CI & {est.} & 95\% CI & {rj} & {ac} & {$n_{\mathrm{rej}}$} \\
+\midrule
+Llama-3.1-8B & 88 & 0.99 & \ci{0.96}{1.00} & -0.00 & \ci{-0.02}{+0.00} & 0.99 & \ci{0.98}{1.00} & 0.60 & 0.92 & 88 \\
+Llama-3.1-70B & 95 & 0.73 & \ci{0.63}{0.81} & -0.08 & \ci{-0.13}{-0.04} & 0.81 & \ci{0.74}{0.87} & 0.62 & 0.98 & 95 \\
+Llama-3.3-70B & 115 & 0.71 & \ci{0.63}{0.80} & -0.05 & \ci{-0.09}{-0.02} & 0.76 & \ci{0.70}{0.83} & 0.75 & 1.00 & 115 \\
+Gemma-4-E4B & 129 & 0.76 & \ci{0.68}{0.83} & -0.03 & \ci{-0.05}{-0.01} & 0.79 & \ci{0.72}{0.85} & 0.91 & 1.00 & 129 \\
+Gemma-4-31B & 150 & 0.09 & \ci{0.05}{0.14} & -0.01 & \ci{-0.03}{+0.00} & 0.11 & \ci{0.06}{0.16} & 0.99 & 0.99 & 151 \\
+Qwen3-4B & 67 & 0.87 & \ci{0.78}{0.94} & -0.08 & \ci{-0.13}{-0.03} & 0.94 & \ci{0.90}{0.98} & 0.44 & 0.98 & 67 \\
+Qwen3-8B & 94 & 0.85 & \ci{0.78}{0.92} & -0.05 & \ci{-0.08}{-0.02} & 0.90 & \ci{0.85}{0.94} & 0.61 & 0.98 & 94 \\
+Qwen3-14B & 116 & 0.81 & \ci{0.73}{0.88} & -0.04 & \ci{-0.07}{-0.02} & 0.85 & \ci{0.79}{0.90} & 0.76 & 0.94 & 116 \\
+Qwen3-32B & 106 & 0.75 & \ci{0.66}{0.83} & -0.07 & \ci{-0.10}{-0.03} & 0.81 & \ci{0.75}{0.87} & 0.69 & 0.97 & 106 \\
+Ministral-3B & 119 & 0.87 & \ci{0.80}{0.92} & -0.02 & \ci{-0.04}{+0.01} & 0.88 & \ci{0.83}{0.93} & 0.78 & 0.87 & 119 \\
+Ministral-8B & 96 & 0.69 & \ci{0.59}{0.77} & -0.10 & \ci{-0.15}{-0.06} & 0.79 & \ci{0.73}{0.85} & 0.63 & 0.96 & 96 \\
+Ministral-14B & 118 & 0.71 & \ci{0.63}{0.79} & -0.06 & \ci{-0.09}{-0.03} & 0.77 & \ci{0.71}{0.84} & 0.77 & 0.89 & 118 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

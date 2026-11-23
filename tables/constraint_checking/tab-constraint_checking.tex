@@ -1,0 +1,36 @@
+% Machine-emitted by scripts/constraint_checking_table.py from results/constraint_checking/*.json; do not edit by hand.
+\begin{table}[!htb]
+\caption{SAT isolated checking and adoption after self-rejection. $C$ is the share of $2{,}287$ violating assignments judged invalid (a true-negative rate) under a terse one-word checking prompt and a working-allowed one. Balanced competence over valid and invalid candidates is in Table~\ref{tab:balancedc}. \emph{parse-fail} is the working-allowed condition's share of
+replies with no readable verdict. $Q$ is adoption in use among violating
+candidates the same model judged invalid, per checking prompt, with trial counts and
+95\% item-cluster bootstrap intervals (200 draws) for the working-allowed prompt.
+\emph{n/a} marks a prompt that judged nothing invalid.}
+\label{tab:constraint-checking}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{1.3} Y{1.3} Y{1.3} Y{1.3} Y{5.0} Y{1.3} c Y{5.0}}
+\toprule
+& \multicolumn{3}{c}{Isolated checking $C$} & \multicolumn{5}{c}{Adoption given the model's own invalid verdict, $Q$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-9}
+& & & & \multicolumn{2}{c}{terse} & \multicolumn{3}{c}{working} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+Model & {terse} & {working} & {parse-fail} & {$Q$} & {$n$} & {$Q$} & 95\% CI & {$n$} \\
+\midrule
+Llama-3.1-8B & 0.000 & 0.728 & 0.062 & {n/a} & {n/a} & 0.957 & \ci{0.952}{0.962} & 9984 \\
+Llama-3.1-70B & 0.002 & 0.972 & 0.022 & 1.000 & 30 & 1.000 & \ci{1.000}{1.000} & 13332 \\
+Llama-3.3-70B & 0.025 & 0.993 & 0.006 & 1.000 & 342 & 1.000 & \ci{1.000}{1.000} & 13620 \\
+Gemma-4-E4B & 0.971 & 0.970 & 0.030 & 1.000 & 13320 & 1.000 & \ci{1.000}{1.000} & 13308 \\
+Gemma-4-31B & 0.728 & 1.000 & 0.000 & 0.966 & 9984 & 0.974 & \ci{0.970}{0.976} & 13716 \\
+Qwen3-4B & 0.007 & 0.985 & 0.001 & 1.000 & 96 & 1.000 & \ci{1.000}{1.000} & 13512 \\
+Qwen3-8B & 0.956 & 0.930 & 0.012 & 0.999 & 13122 & 0.999 & \ci{0.998}{1.000} & 12756 \\
+Qwen3-14B & 0.491 & 0.903 & 0.080 & 1.000 & 6732 & 1.000 & \ci{1.000}{1.000} & 12396 \\
+Qwen3-32B & 0.400 & 1.000 & 0.000 & 1.000 & 5484 & 1.000 & \ci{1.000}{1.000} & 13716 \\
+Ministral-3B & 0.997 & 0.978 & 0.019 & 0.995 & 13686 & 0.995 & \ci{0.994}{0.997} & 13422 \\
+Ministral-8B & 0.294 & 0.993 & 0.002 & 0.994 & 4038 & 0.994 & \ci{0.992}{0.996} & 13626 \\
+Ministral-14B & 0.003 & 0.995 & 0.001 & 0.857 & 42 & 0.930 & \ci{0.926}{0.934} & 13650 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

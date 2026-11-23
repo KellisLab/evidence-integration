@@ -1,0 +1,34 @@
+% Machine-emitted by scripts/law/token_limit_table.py from token_limit_by_channel.csv; do not edit by hand.
+\begin{table}[!htbp]
+\begin{minipage}[c]{0.56\textwidth}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{0.92}
+\adjustbox{max width=\linewidth}{%
+\begin{tabular}{l Y{6.0} Y{5.0} Y{2.1} Y{2.1} Y{2.1}}
+\toprule
+& & \multicolumn{2}{c}{At cap} & \multicolumn{2}{c}{By channel, \%} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Model & {trials} & {trials} & {\%} & {user} & {tool} \\
+\midrule
+Llama-3.1-8B & 193536 & 27000 & 14.0 & 26.4 & 1.5 \\
+Llama-3.1-70B & 193536 & 25502 & 13.2 & 26.2 & 0.1 \\
+Llama-3.3-70B & 193536 & 4493 & 2.3 & 4.4 & 0.3 \\
+Gemma-4-E4B & 193536 & 42811 & 22.1 & 44.2 & 0.0 \\
+Gemma-4-31B & 193536 & 14065 & 7.3 & 4.7 & 9.8 \\
+Qwen3-4B & 193536 & 231 & 0.1 & 0.2 & 0.0 \\
+Qwen3-8B & 193536 & 237 & 0.1 & 0.2 & 0.0 \\
+Qwen3-14B & 193536 & 316 & 0.2 & 0.3 & 0.0 \\
+Qwen3-32B & 193536 & 21994 & 11.4 & 22.7 & 0.0 \\
+Ministral-3B & 193536 & 46187 & 23.9 & 47.7 & 0.0 \\
+Ministral-8B & 193536 & 62590 & 32.3 & 64.7 & 0.0 \\
+Ministral-14B & 193536 & 60792 & 31.4 & 62.7 & 0.1 \\
+\bottomrule
+\end{tabular}}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.41\textwidth}
+\caption{\raggedright At-cap nontermination on linear systems by channel. A trial is at cap when generation reached the $2{,}048$-token limit. \emph{At cap} counts those trials over all use trials of the model, and the channel columns give the share of each channel's trials at the cap.}
+\label{tab:atcap}
+\end{minipage}
+\end{table}

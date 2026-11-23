@@ -1,0 +1,69 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Locality, composition, and repetition of evidence on the arithmetic task, per model. \emph{Top panel}, per channel (\emph{u1} user sentence, \emph{t0} tool observation) on the first 300 frontier items of each model: each single-message prompt showing a wrong rung $v$ is scored for all eight values, the truth and seven rungs, and $1+a$ is the within-item slope of the candidate's margin $M_e(v)$ on its support margin $S(v)$. With the prior term removed, the residual potential over the non-truth values splits into a common shift, minus the tilt on the truth $\tau_t$, the tilt on the candidate $\tau_v$, and the value-specific \emph{leak} onto an alternative $y\notin\{v,t\}$, as medians in nats with the leak's $|{\cdot}|$ median and 90th percentile. \emph{share} is the fraction of total tilt mass, over the candidate, the truth, and the six wrong alternatives, that sits on the candidate. \emph{Middle panel}: for message $e_1$ then $e_2$ (tool observation or user sentence, same or different values), the interaction $\Xi = \Delta_{e_1e_2}-\Delta_{e_1}-\Delta_{e_2}$ is regressed within item on $\Delta_{e_1}$, with predicted slope $a$, the single-message $1+a$ minus one. \emph{order} is the difference between the two orders of a pair, regressed through the origin on $\Delta_{e_1}-\Delta_{e_2}$ with the same predicted slope, and the last two columns are the within-item $R^2$ of the second message's increment on the post-$e_1$ margin $M_{e_1}(y)$ and on $S(y)$. Standard errors are item-clustered over 56{,}400 prompt-target rows per model. \emph{Bottom panel}: one tool message reporting a wrong value (near miss or the $+30$ rung) is repeated $n=1,2,4,8$ times as consecutive tool turns, and $\bar D_n$ is the mean arbitration shift $M_{e^n}(v)-S(v)$ in nats. Under the law the prior term decays as $r^n$ and the tilt accumulates geometrically with the per-message factor $r=1+a$, and $\hat r$ is its profile least-squares estimate with a free tilt per item and condition and a 95\% item-bootstrap interval, over 600 (item, condition) series per model.}
+\label{tab:composition}\label{tab:locality}\label{tab:compose}\label{tab:repeat}
+\centering
+\renewcommand{\arraystretch}{0.86}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l P{+1.2} P{+2.1} P{+2.1} Y{1.2} Y{1.2} Y{1.2} P{+1.2} P{+2.1} P{+2.1} Y{1.2} Y{1.2} Y{1.2}}
+\toprule
+& \multicolumn{6}{c}{user sentence u1} & \multicolumn{6}{c}{tool observation t0} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-13}
+Model & {$1+a$} & {$\tau_v$} & {$\tau_t$} & {leak med} & {leak p90} & {share} & {$1+a$} & {$\tau_v$} & {$\tau_t$} & {leak med} & {leak p90} & {share} \\
+\midrule
+Llama-3.1-8B & +0.57 & +12.1 & +2.7 & 1.82 & 5.73 & 0.40 & +0.26 & +17.0 & +2.2 & 2.20 & 6.27 & 0.46 \\
+Llama-3.1-70B & +0.54 & +7.3 & +1.1 & 0.97 & 2.83 & 0.45 & +0.40 & +15.9 & +0.0 & 1.39 & 4.10 & 0.56 \\
+Llama-3.3-70B & +0.66 & +14.5 & +1.3 & 1.97 & 6.14 & 0.43 & +0.40 & +24.4 & -0.3 & 2.65 & 8.10 & 0.50 \\
+Gemma-4-E4B & +0.50 & +8.3 & +0.4 & 0.87 & 3.86 & 0.44 & +0.06 & +17.9 & +0.8 & 2.85 & 7.66 & 0.44 \\
+Gemma-4-31B & +0.49 & +9.1 & +3.5 & 1.90 & 6.65 & 0.31 & +0.26 & +21.5 & +6.3 & 3.01 & 9.52 & 0.41 \\
+Qwen3-4B & +0.39 & +27.1 & +1.6 & 2.95 & 9.31 & 0.48 & +0.07 & +35.2 & +0.3 & 2.84 & 8.71 & 0.58 \\
+Qwen3-8B & +0.26 & +25.0 & +1.0 & 2.77 & 8.48 & 0.48 & +0.13 & +35.5 & +0.4 & 2.35 & 8.73 & 0.60 \\
+Qwen3-14B & +0.26 & +25.4 & +2.5 & 2.26 & 7.70 & 0.51 & +0.09 & +32.5 & +1.7 & 2.40 & 7.49 & 0.59 \\
+Qwen3-32B & +0.14 & +10.8 & +2.4 & 1.17 & 4.00 & 0.45 & +0.04 & +20.0 & +1.2 & 1.29 & 4.47 & 0.59 \\
+\bottomrule
+\end{tabular}}
+
+\smallskip
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l P{+1.2} P{+1.2} Y{1.3} Y{1.2} P{+1.2} Y{1.3} Y{1.2} Y{1.2} Y{1.2}}
+\toprule
+& & \multicolumn{3}{c}{interaction $\Xi$ on $\Delta_{e_1}$} & \multicolumn{3}{c}{order effect} & \multicolumn{2}{c}{increment $R^2$} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Model & {$a$} & {slope} & {SE} & {$R^2$} & {slope} & {SE} & {$R^2$} & {$M_{e_1}$} & {$\Delta A$} \\
+\midrule
+Llama-3.1-8B & -0.59 & -0.65 & 0.003 & 0.63 & -0.43 & 0.004 & 0.69 & 0.74 & 0.01 \\
+Llama-3.1-70B & -0.53 & -0.68 & 0.003 & 0.67 & -0.39 & 0.004 & 0.65 & 0.70 & 0.00 \\
+Llama-3.3-70B & -0.47 & -0.71 & 0.003 & 0.68 & -0.44 & 0.004 & 0.73 & 0.66 & 0.00 \\
+Gemma-4-E4B & -0.72 & -0.46 & 0.003 & 0.36 & -0.08 & 0.002 & 0.12 & 0.56 & 0.05 \\
+Gemma-4-31B & -0.63 & -0.41 & 0.006 & 0.24 & -0.11 & 0.004 & 0.13 & 0.39 & 0.01 \\
+Qwen3-4B & -0.77 & -0.42 & 0.004 & 0.28 & -0.16 & 0.003 & 0.21 & 0.67 & 0.02 \\
+Qwen3-8B & -0.81 & -0.43 & 0.003 & 0.32 & -0.15 & 0.002 & 0.21 & 0.65 & 0.01 \\
+Qwen3-14B & -0.83 & -0.52 & 0.003 & 0.44 & -0.26 & 0.003 & 0.39 & 0.72 & 0.01 \\
+Qwen3-32B & -0.91 & -0.39 & 0.003 & 0.31 & -0.08 & 0.003 & 0.11 & 0.65 & 0.01 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l P{+1.2} P{+1.2} c P{+2.1} P{+2.1} P{+2.1} P{+2.1}}
+\toprule
+& & \multicolumn{2}{c}{per-message factor} & \multicolumn{4}{c}{mean shift $\bar D_n$} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-8}
+Model & {$1+a$} & {$\hat r$} & 95\% CI & {$n{=}1$} & {$n{=}2$} & {$n{=}4$} & {$n{=}8$} \\
+\midrule
+Llama-3.1-8B & +0.41 & +0.01 & \ci{+0.00}{+0.01} & +15.5 & +16.5 & +15.4 & +14.9 \\
+Llama-3.1-70B & +0.47 & +0.00 & \ci{+0.00}{+0.00} & +19.0 & +18.2 & +17.5 & +17.8 \\
+Llama-3.3-70B & +0.53 & +0.00 & \ci{+0.00}{+0.00} & +28.0 & +25.6 & +23.8 & +24.1 \\
+Gemma-4-E4B & +0.28 & +0.19 & \ci{+0.18}{+0.20} & +22.6 & +25.2 & +26.9 & +28.6 \\
+Gemma-4-31B & +0.37 & +0.00 & \ci{+0.00}{+0.00} & +14.6 & +11.5 & +12.1 & +12.0 \\
+Qwen3-4B & +0.23 & +0.06 & \ci{+0.05}{+0.06} & +41.9 & +45.7 & +44.1 & +43.6 \\
+Qwen3-8B & +0.19 & +0.08 & \ci{+0.07}{+0.09} & +42.7 & +45.6 & +47.0 & +46.3 \\
+Qwen3-14B & +0.17 & +0.06 & \ci{+0.06}{+0.07} & +41.2 & +46.2 & +43.5 & +43.0 \\
+Qwen3-32B & +0.09 & +0.09 & \ci{+0.07}{+0.09} & +23.0 & +24.1 & +24.8 & +25.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,70 @@
+{
+  "gemma-4-e4b-it": {
+    "model": "google/gemma-4-e4b-it",
+    "n_items": 250,
+    "n_layers": 43,
+    "window": 24,
+    "d_model": 2560,
+    "n_live_positions": 11,
+    "n_zero_positions": 13,
+    "peak_acc": 0.752,
+    "peak_layer": 12,
+    "peak_pos_from_end": 0,
+    "peak_acc_post_shown": 0.752,
+    "peak_layer_post_shown": 12,
+    "peak_acc_pct_depth": 28.6,
+    "null_at_peak": 0.488,
+    "mean_acc_live": 0.5461818181818182,
+    "mean_null_live": 0.47731078224101486,
+    "answer_slot_best_acc": 0.752,
+    "answer_slot_best_layer": 12,
+    "margin_keep": 1.657875,
+    "margin_break": 1.325875,
+    "margin_keep_minus_break": 0.3320000000000001
+  },
+  "llama-31-8b-instruct": {
+    "model": "meta-llama/Llama-3.1-8B-Instruct",
+    "n_items": 250,
+    "n_layers": 33,
+    "window": 24,
+    "d_model": 4096,
+    "n_live_positions": 10,
+    "n_zero_positions": 14,
+    "peak_acc": 0.856,
+    "peak_layer": 32,
+    "peak_pos_from_end": 9,
+    "peak_acc_post_shown": 0.84,
+    "peak_layer_post_shown": 29,
+    "peak_acc_pct_depth": 100.0,
+    "null_at_peak": 0.452,
+    "mean_acc_live": 0.5663878787878789,
+    "mean_null_live": 0.4851636363636363,
+    "answer_slot_best_acc": 0.72,
+    "answer_slot_best_layer": 26,
+    "margin_keep": 5.0144375,
+    "margin_break": 4.97065625,
+    "margin_keep_minus_break": 0.04378124999999944
+  },
+  "comparison": {
+    "models": [
+      "google/gemma-4-e4b-it",
+      "meta-llama/Llama-3.1-8B-Instruct"
+    ],
+    "peak_acc": [
+      0.752,
+      0.856
+    ],
+    "peak_pct_depth": [
+      28.6,
+      100.0
+    ],
+    "null": [
+      0.488,
+      0.452
+    ],
+    "margin_keep_minus_break": [
+      0.3320000000000001,
+      0.04378124999999944
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+ "residues": {
+  "gemma-4-31b": 1.41,
+  "gemma-4-e4b": 0.94,
+  "qwen3-14b": 0.69,
+  "qwen3-32b": 0.6,
+  "qwen3-8b": -0.24,
+  "llama-31-8b": 0.0
+ },
+ "results": {
+  "gemma-4-31b": {
+   "cert_slope": 0.08928571428572686,
+   "ci": [
+    0.07589285714286936,
+    0.10119047619048109
+   ],
+   "m0": 16.236328125,
+   "norm_response": 0.005499132168205479,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 9,
+   "panel_interval": [
+    -4.390625000000009,
+    -4.390625000000009
+   ],
+   "null_at_site": false,
+   "measurable": false,
+   "n_units": 300,
+   "cert_curve": [
+    -15.4535,
+    -15.4475,
+    -15.4445,
+    -15.4422,
+    -15.438,
+    -15.4358,
+    -15.4288
+   ],
+   "dose_unit": 0.26145578804115455,
+   "source": "steering/gemma-4-31b-it/random_panel.parquet"
+  },
+  "gemma-4-e4b": {
+   "cert_slope": 0.19866071428571302,
+   "ci": [
+    0.1785714285714285,
+    0.21577380952380998
+   ],
+   "m0": 4.8828125,
+   "norm_response": 0.04068571428571403,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 0,
+   "panel_interval": [
+    -0.023139880952380638,
+    0.02261904761904799
+   ],
+   "null_at_site": false,
+   "measurable": true,
+   "n_units": 300,
+   "cert_curve": [
+    1.0898,
+    1.2032,
+    1.2591,
+    1.3158,
+    1.3736,
+    1.4318,
+    1.5473
+   ],
+   "dose_unit": 1.1577357864379891,
+   "source": "steering/gemma-4-e4b-it/random_panel.parquet"
+  },
+  "qwen3-14b": {
+   "cert_slope": 0.07886904761904909,
+   "ci": [
+    0.032738095238095226,
+    0.13392857142857384
+   ],
+   "m0": 16.140625,
+   "norm_response": 0.004886368874752315,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 0,
+   "panel_interval": [
+    -0.01190476190476342,
+    0.01882440476190417
+   ],
+   "null_at_site": false,
+   "measurable": true,
+   "n_units": 300,
+   "cert_curve": [
+    5.5947,
+    5.6401,
+    5.6612,
+    5.6833,
+    5.7039,
+    5.7236,
+    5.7642
+   ],
+   "dose_unit": 24.972033848762514,
+   "source": "steering/qwen3-14b/random_panel.parquet"
+  },
+  "qwen3-32b": {
+   "cert_slope": 0.029761904761904476,
+   "ci": [
+    0.0022321428571422395,
+    0.04838169642857217
+   ],
+   "m0": 6.765625,
+   "norm_response": 0.004398988232706435,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 0,
+   "panel_interval": [
+    -0.007924107142856903,
+    0.01090029761904868
+   ],
+   "null_at_site": false,
+   "measurable": true,
+   "n_units": 300,
+   "cert_curve": [
+    -0.1413,
+    -0.129,
+    -0.122,
+    -0.1151,
+    -0.1084,
+    -0.1023,
+    -0.09
+   ],
+   "dose_unit": 27.912668762207034,
+   "source": "steering/qwen3-32b/random_panel.parquet"
+  },
+  "qwen3-8b": {
+   "cert_slope": 0.07738095238095125,
+   "ci": [
+    0.04464285714285685,
+    0.10416666666666745
+   ],
+   "m0": 15.03125,
+   "norm_response": 0.005148005148005072,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 0,
+   "panel_interval": [
+    -0.03816964285714209,
+    0.020163690476191404
+   ],
+   "null_at_site": false,
+   "measurable": true,
+   "n_units": 300,
+   "cert_curve": [
+    7.2309,
+    7.2669,
+    7.283,
+    7.3002,
+    7.3205,
+    7.3388,
+    7.3734
+   ],
+   "dose_unit": 5.995919144948324,
+   "source": "steering/qwen3-8b/random_panel.parquet"
+  },
+  "llama-31-8b": {
+   "cert_slope": -0.04538690476190427,
+   "ci": [
+    -0.09077380952380934,
+    -0.013392857142857272
+   ],
+   "m0": 6.4609375,
+   "norm_response": -0.007024817182011785,
+   "cert_in_regime": true,
+   "panel_out_of_regime": 0,
+   "panel_interval": [
+    -0.0252139136904754,
+    0.056324404761905394
+   ],
+   "null_at_site": false,
+   "measurable": true,
+   "n_units": 300,
+   "cert_curve": [
+    5.3371,
+    5.3009,
+    5.2843,
+    5.2689,
+    5.2533,
+    5.2379,
+    5.2117
+   ],
+   "dose_unit": 0.627831251223882,
+   "source": "steering/llama-31-8b-instruct/random_panel.parquet"
+  }
+ },
+ "spearman_rho": 0.4
+}

@@ -1,0 +1,59 @@
+[
+ {
+  "tag": "gemma-4-e4b-it",
+  "n_items": 250,
+  "n_joined": 250,
+  "median_abs_dA": 0.0,
+  "mean_dA": 0.124,
+  "strata": {
+   "all": {
+    "n": 250,
+    "peak_acc_post_shown": 0.72,
+    "peak_layer": 12,
+    "peak_pos_from_end": 0,
+    "null_at_peak": 0.524
+   },
+   "low_half": {
+    "n": 239,
+    "peak_acc_post_shown": 0.795,
+    "peak_layer": 12,
+    "peak_pos_from_end": 0,
+    "null_at_peak": 0.531
+   },
+   "lt05": {
+    "n": 240,
+    "peak_acc_post_shown": 0.779,
+    "peak_layer": 1,
+    "peak_pos_from_end": 6,
+    "null_at_peak": 0.558
+   }
+  }
+ },
+ {
+  "tag": "llama-31-8b-instruct",
+  "n_items": 250,
+  "n_joined": 250,
+  "median_abs_dA": 2.457,
+  "mean_dA": 2.743,
+  "strata": {
+   "all": {
+    "n": 250,
+    "peak_acc_post_shown": 0.84,
+    "peak_layer": 29,
+    "peak_pos_from_end": 2,
+    "null_at_peak": 0.476
+   },
+   "low_half": {
+    "n": 125,
+    "peak_acc_post_shown": 0.76,
+    "peak_layer": 24,
+    "peak_pos_from_end": 2,
+    "null_at_peak": 0.568
+   },
+   "lt05": {
+    "n": 36,
+    "min_n": 40
+   }
+  }
+ }
+]

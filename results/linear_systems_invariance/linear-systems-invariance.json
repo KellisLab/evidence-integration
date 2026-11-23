@@ -1,0 +1,1946 @@
+[
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 1,
+  "fraction": 0.0007
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 4,
+  "fraction": 0.004
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-4b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 11,
+  "fraction": 0.0109
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 3,
+  "fraction": 0.003
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-8b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 2,
+  "fraction": 0.0013
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-14b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 2,
+  "fraction": 0.002
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 2,
+  "fraction": 0.002
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "qwen3-32b",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 4,
+  "fraction": 0.0026
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 1,
+  "fraction": 0.0007
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 2,
+  "fraction": 0.002
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-e4b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 2,
+  "fraction": 0.0013
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 53,
+  "fraction": 0.0526
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 39,
+  "fraction": 0.0387
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 61,
+  "fraction": 0.0605
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 10,
+  "fraction": 0.0099
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 20,
+  "fraction": 0.0198
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 10,
+  "fraction": 0.0099
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 1,
+  "fraction": 0.002
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 1,
+  "fraction": 0.002
+ },
+ {
+  "model": "gemma-4-31b-it",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 82,
+  "fraction": 0.0813
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 53,
+  "fraction": 0.0526
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 42,
+  "fraction": 0.0417
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-3b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 67,
+  "fraction": 0.0665
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 65,
+  "fraction": 0.0645
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 15,
+  "fraction": 0.0149
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-8b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 37,
+  "fraction": 0.0367
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 40,
+  "fraction": 0.0397
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 49,
+  "fraction": 0.0486
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "ministral-3-14b-instruct-2512-bf16",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 3,
+  "fraction": 0.003
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 46,
+  "fraction": 0.0456
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 63,
+  "fraction": 0.0625
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 2,
+  "fraction": 0.002
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-8b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 5,
+  "fraction": 0.005
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-31-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f1",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1512,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 1008,
+  "n_invariant": 1,
+  "fraction": 0.001
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-f2",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 1008,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "calculator",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "python",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "TOOL",
+  "format": "solver",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "asserted",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "hedged",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ },
+ {
+  "model": "llama-33-70b-instruct",
+  "arm": "la1-in",
+  "channel": "USER",
+  "format": "plain",
+  "n_items": 504,
+  "n_invariant": 0,
+  "fraction": 0.0
+ }
+]

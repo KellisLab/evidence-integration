@@ -1,0 +1,15 @@
+% Built from reanalysis/heldout/full/summary.json. The target is the raw prefix margin.
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Aggregation & Free $\beta$ MSE & Fixed $\beta=1$ MSE & $\Delta$MSE [95\% CI] & Reduction [95\% CI] \\
+\midrule
+Equal-model & 34.85 & 49.47 & 14.61 [13.88, 15.34] & 29.5\% [28.3, 30.7] \\
+Item-weighted & 32.57 & 46.27 & 13.70 [13.02, 14.42] & 29.6\% [28.5, 30.7] \\
+\bottomrule
+\end{tabular}
+\caption{Held-out-item prediction of stored arithmetic prefix margins across nine models. MSE and $\Delta$MSE are in nats$^2$; $\Delta$MSE is fixed minus free, so positive values favour the free prior weight. Each of 9,628 model--item cells contributes its 42 scored rows to one of five folds; no test-item outcome or fixed effect enters prediction. Both fits use the same training item-by-format and condition-by-format nuisance terms, with unseen item effects set to zero under the training mean-zero constraint. Intervals use 2,000 paired bootstrap draws of the 6,609 distinct item IDs, sharing item weights across models and refitting both training models within every draw. The scored event ends at the last value token; newline and EOS probabilities are excluded.}
+\label{tab:heldout-unit-prior}
+\end{table}

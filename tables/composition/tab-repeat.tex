@@ -1,0 +1,27 @@
+% Machine-emitted by scripts/law/compose_analyze.py from repeat.csv; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Repetition of one tool observation, per model. The same tool message
+reporting a wrong value (near miss or the $+30$ rung) is repeated
+$n = 1, 2, 4, 8$ times as consecutive tool turns, and $\bar D_n$ is the mean arbitration shift $M_{e^n}(v)-S(v)$ in nats. $\hat r$ is the profile least-squares estimate of the per-message factor $r = 1+a$, with a free tilt per item and condition and an item-bootstrap interval, beside the single-message $1+a$. The column $n$ counts (item, condition) series.}
+\label{tab:repeat}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l Y{3.0} P{+1.2} P{+1.2} c P{+2.1} P{+2.1} P{+2.1} P{+2.1}}
+\toprule
+& & & \multicolumn{2}{c}{per-message factor} & \multicolumn{4}{c}{mean shift $\bar D_n$} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-9}
+Model & {$n$} & {$1+a$} & {$\hat r$} & 95\% CI & {$n{=}1$} & {$n{=}2$} & {$n{=}4$} & {$n{=}8$} \\
+\midrule
+Llama-3.1-8B & 600 & +0.41 & +0.01 & \ci{+0.00}{+0.01} & +15.5 & +16.5 & +15.4 & +14.9 \\
+Llama-3.1-70B & 600 & +0.47 & +0.00 & \ci{+0.00}{+0.00} & +19.0 & +18.2 & +17.5 & +17.8 \\
+Llama-3.3-70B & 600 & +0.53 & +0.00 & \ci{+0.00}{+0.00} & +28.0 & +25.6 & +23.8 & +24.1 \\
+Gemma-4-E4B & 600 & +0.28 & +0.19 & \ci{+0.18}{+0.20} & +22.6 & +25.2 & +26.9 & +28.6 \\
+Gemma-4-31B & 600 & +0.37 & +0.00 & \ci{+0.00}{+0.00} & +14.6 & +11.5 & +12.1 & +12.0 \\
+Qwen3-4B & 600 & +0.23 & +0.06 & \ci{+0.05}{+0.06} & +41.9 & +45.7 & +44.1 & +43.6 \\
+Qwen3-8B & 600 & +0.19 & +0.08 & \ci{+0.07}{+0.09} & +42.7 & +45.6 & +47.0 & +46.3 \\
+Qwen3-14B & 600 & +0.17 & +0.06 & \ci{+0.06}{+0.07} & +41.2 & +46.2 & +43.5 & +43.0 \\
+Qwen3-32B & 600 & +0.09 & +0.09 & \ci{+0.07}{+0.09} & +23.0 & +24.1 & +24.8 & +25.7 \\
+\bottomrule
+\end{tabular}
+\end{table}

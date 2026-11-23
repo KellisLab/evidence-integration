@@ -1,0 +1,409 @@
+model,display,domain,domain_display,bin,x_mean,y_mean,n
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),0,-8.67737,-2.87808,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),1,-4.72106,-1.34643,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),2,-2.77926,-1.06486,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),3,-1.11178,-0.601293,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),4,0.408375,-0.631366,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),5,2.18916,0.250154,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),6,4.73242,2.2404,1659
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),7,9.95953,4.03146,1659
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),0,-8.63927,-1.36294,2095
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),1,-4.68413,-1.03101,2095
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),2,-2.68577,-0.885713,2094
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),3,-0.943321,-0.656532,2095
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),4,0.825664,0.174447,2095
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),5,2.60186,0.267199,2094
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),6,4.67326,1.12428,2095
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),7,8.85167,2.36998,2095
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),0,-9.56154,-2.12084,1570
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),1,-4.93798,-0.734011,1570
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),2,-2.72324,-0.66402,1569
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),3,-0.850167,-0.656288,1570
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),4,0.836831,0.152463,1570
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),5,2.7103,0.39242,1569
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),6,5.05413,1.02877,1570
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),7,9.47165,2.60133,1570
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),0,-8.05596,-3.69722,4190
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),1,-4.25427,-2.10655,4189
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),2,-2.48605,-1.3523,4190
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),3,-0.99433,-0.58392,4189
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),4,0.50058,-0.0966581,4189
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),5,2.1526,0.773604,4190
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),6,4.21233,2.03066,4189
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),7,8.92496,5.03221,4190
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),0,-7.69948,-3.49395,662
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),1,-3.63667,-1.78962,661
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),2,-1.95353,-1.2551,662
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),3,-0.783107,-0.848374,661
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),4,0.401278,0.0904754,661
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),5,1.71472,1.1818,662
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),6,3.86904,1.71649,661
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),7,8.08753,4.39702,662
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),0,-9.19789,-1.94403,835
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),1,-5.00147,-1.1535,835
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),2,-2.96256,-0.818575,834
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),3,-1.04566,-0.519619,835
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),4,0.823741,-0.0452314,835
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),5,2.59605,-0.0371609,834
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),6,5.04616,1.52862,835
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),7,9.74119,2.98846,835
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,0,-5.30957,-1.6259,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,1,-2.86254,-0.858117,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,2,-1.58646,-0.575315,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,3,-0.521555,-0.167095,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,4,0.47707,0.181707,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,5,1.49265,0.522838,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,6,2.74019,0.879897,6069
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,7,5.57021,1.64199,6069
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,0,-5.11374,-2.57524,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,1,-2.94435,-1.52884,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,2,-1.65685,-0.774157,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,3,-0.598874,-0.282328,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,4,0.404196,0.197683,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,5,1.45122,0.713254,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,6,2.86011,1.42226,7518
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,7,5.59829,2.82737,7518
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,0,-8.48019,-5.41502,7041
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,1,-5.00618,-3.10567,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,2,-2.94307,-1.87982,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,3,-1.13161,-0.894279,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,4,0.607285,0.421939,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,5,2.45762,1.44341,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,6,4.86574,3.25411,7040
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,7,9.63024,6.17523,7041
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,0,-5.85744,-1.73434,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,1,-3.66823,-1.19133,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,2,-2.16304,-0.649109,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,3,-0.694792,-0.154708,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,4,0.633241,0.389181,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,5,1.94553,0.612718,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,6,3.52909,0.87452,6657
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,7,6.27565,1.85306,6657
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,0,-7.68837,-3.67228,3156
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,1,-4.12911,-2.16122,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,2,-2.32722,-1.31088,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,3,-0.914897,-0.579811,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,4,0.446206,-0.0950703,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,5,1.98793,1.02107,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,6,3.98746,2.07376,3155
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,7,8.6377,4.7241,3156
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,0,-8.8742,-1.61425,5744
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,1,-4.87086,-0.967876,5743
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,2,-2.83164,-0.73147,5744
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,3,-1.03388,-0.34595,5743
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,4,0.729128,-0.0585579,5743
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,5,2.66346,0.450797,5744
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,6,4.9282,1.07068,5743
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,7,9.28974,2.19658,5744
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,0,-9.7633,-1.7523,4505
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,1,-5.37238,-1.17016,4504
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,2,-3,-0.835095,4505
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,3,-0.957171,-0.427734,4504
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,4,1.03168,0.0741784,4504
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,5,2.93999,0.409308,4505
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,6,5.35455,0.949828,4504
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,7,9.76664,2.75184,4505
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,0,-8.67772,-2.2577,4337
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,1,-4.96852,-1.75436,4336
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,2,-2.84545,-1.11014,4337
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,3,-1.10394,-0.670795,4336
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,4,0.544756,-0.159956,4336
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,5,2.49401,0.572073,4337
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,6,4.896,1.27879,4336
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,7,9.66073,4.10179,4337
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,0,-4.87381,-1.73871,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,1,-2.75074,-0.906297,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,2,-1.55989,-0.517711,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,3,-0.599876,-0.292042,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,4,0.320832,-0.0376037,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,5,1.30943,0.342485,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,6,2.6631,0.809172,5523
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,7,5.49095,2.34071,5523
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,0,-4.71275,-1.48833,8243
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,1,-2.4035,-0.820059,8242
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,2,-1.32605,-0.503145,8243
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,3,-0.48335,-0.189424,8242
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,4,0.331888,0.176723,8242
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,5,1.21708,0.387122,8243
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,6,2.38603,0.739715,8242
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,7,4.99064,1.69738,8243
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,0,-5.60355,-2.79877,8243
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,1,-3.05218,-1.66671,8242
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,2,-1.77162,-0.948461,8243
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,3,-0.713682,-0.445178,8242
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,4,0.360207,0.112524,8242
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,5,1.56401,0.811543,8243
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,6,3.08127,1.67526,8242
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,7,6.13551,3.25974,8243
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,0,-11.5652,-7.15455,8243
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,1,-6.30575,-4.27859,8242
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,2,-3.69964,-2.56345,8243
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,3,-1.53044,-1.31688,8242
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,4,0.678945,0.253182,8242
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,5,3.11751,1.86411,8243
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,6,6.26726,4.3848,8242
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,7,13.0373,8.81127,8243
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,0,-7.04564,-1.63959,8243
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,1,-3.40735,-0.887501,8242
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,2,-1.81212,-0.392681,8243
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,3,-0.570004,-0.104994,8242
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,4,0.590991,0.0935724,8242
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,5,1.85604,0.356302,8243
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,6,3.47401,0.839072,8242
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,7,6.91408,1.73581,8243
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,0,-10.1067,-5.15337,8243
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,1,-5.25025,-3.30403,8242
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,2,-2.68936,-2.01595,8243
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,3,-0.699587,-0.861488,8242
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,4,1.08732,0.301877,8242
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,5,2.90016,1.67908,8243
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,6,5.06836,3.42476,8242
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,7,9.69011,5.92906,8243
+qwen3-4b,Qwen3-4B,gsm1,Word problems,0,-10.9533,-2.65166,8243
+qwen3-4b,Qwen3-4B,gsm1,Word problems,1,-6.10132,-1.791,8242
+qwen3-4b,Qwen3-4B,gsm1,Word problems,2,-3.52317,-1.28657,8243
+qwen3-4b,Qwen3-4B,gsm1,Word problems,3,-1.31614,-0.493746,8242
+qwen3-4b,Qwen3-4B,gsm1,Word problems,4,0.806313,-0.00653376,8242
+qwen3-4b,Qwen3-4B,gsm1,Word problems,5,3.13746,0.66834,8243
+qwen3-4b,Qwen3-4B,gsm1,Word problems,6,6.10141,1.81407,8242
+qwen3-4b,Qwen3-4B,gsm1,Word problems,7,11.8487,3.74704,8243
+qwen3-8b,Qwen3-8B,gsm1,Word problems,0,-11.1999,-2.78449,8243
+qwen3-8b,Qwen3-8B,gsm1,Word problems,1,-6.27,-2.09894,8242
+qwen3-8b,Qwen3-8B,gsm1,Word problems,2,-3.63188,-1.6617,8243
+qwen3-8b,Qwen3-8B,gsm1,Word problems,3,-1.30234,-0.743517,8242
+qwen3-8b,Qwen3-8B,gsm1,Word problems,4,0.904742,-0.00594281,8242
+qwen3-8b,Qwen3-8B,gsm1,Word problems,5,3.33246,0.936734,8243
+qwen3-8b,Qwen3-8B,gsm1,Word problems,6,6.30435,2.13753,8242
+qwen3-8b,Qwen3-8B,gsm1,Word problems,7,11.8625,4.22025,8243
+qwen3-14b,Qwen3-14B,gsm1,Word problems,0,-10.5807,-3.23608,8243
+qwen3-14b,Qwen3-14B,gsm1,Word problems,1,-5.99088,-2.61094,8242
+qwen3-14b,Qwen3-14B,gsm1,Word problems,2,-3.46773,-1.66319,8243
+qwen3-14b,Qwen3-14B,gsm1,Word problems,3,-1.29097,-0.858566,8242
+qwen3-14b,Qwen3-14B,gsm1,Word problems,4,0.818177,-0.130967,8242
+qwen3-14b,Qwen3-14B,gsm1,Word problems,5,3.04971,0.969114,8243
+qwen3-14b,Qwen3-14B,gsm1,Word problems,6,5.98259,2.50903,8242
+qwen3-14b,Qwen3-14B,gsm1,Word problems,7,11.4797,5.02147,8243
+qwen3-32b,Qwen3-32B,gsm1,Word problems,0,-6.37768,-2.10394,8243
+qwen3-32b,Qwen3-32B,gsm1,Word problems,1,-3.64273,-1.29941,8242
+qwen3-32b,Qwen3-32B,gsm1,Word problems,2,-2.11981,-0.831422,8243
+qwen3-32b,Qwen3-32B,gsm1,Word problems,3,-0.816692,-0.41819,8242
+qwen3-32b,Qwen3-32B,gsm1,Word problems,4,0.443425,0.0947346,8242
+qwen3-32b,Qwen3-32B,gsm1,Word problems,5,1.83162,0.554437,8243
+qwen3-32b,Qwen3-32B,gsm1,Word problems,6,3.586,1.23993,8242
+qwen3-32b,Qwen3-32B,gsm1,Word problems,7,7.09582,2.76382,8243
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,0,-4.01235,-0.490312,8243
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,1,-1.95424,-0.160719,8242
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,2,-1.05451,-0.156268,8243
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,3,-0.365732,-0.052921,8242
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,4,0.322202,-0.018711,8242
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,5,1.0945,0.084759,8243
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,6,2.00956,0.268813,8242
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,7,3.96056,0.525363,8243
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,0,-4.65208,-1.59236,8243
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,1,-2.5381,-0.789636,8242
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,2,-1.38382,-0.43614,8243
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,3,-0.472733,-0.211403,8242
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,4,0.379683,0.059289,8242
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,5,1.29024,0.278962,8243
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,6,2.47867,0.824697,8242
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,7,4.89812,1.86657,8243
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,0,-4.40703,-1.35927,8243
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,1,-2.47406,-0.758143,8242
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,2,-1.40224,-0.454139,8243
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,3,-0.484703,-0.309795,8242
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,4,0.372889,0.00252579,8242
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,5,1.28055,0.326246,8243
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,6,2.46179,0.835127,8242
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,7,4.65279,1.71742,8243
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,0,-4.96129,-1.40652,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,1,-2.78227,-1.18859,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,2,-1.59317,-0.536356,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,3,-0.569467,-0.127532,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,4,0.441038,0.136648,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,5,1.51643,0.524767,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,6,2.76349,0.871272,7560
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,7,5.18525,1.72631,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,0,-5.81984,-2.34114,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,1,-3.05989,-1.36271,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,2,-1.67052,-0.936392,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,3,-0.597058,-0.542911,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,4,0.456891,-0.0204786,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,5,1.50822,0.51009,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,6,2.90633,1.20353,7560
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,7,6.27586,3.49001,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,0,-14.0875,-7.52797,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,1,-8.18687,-5.40653,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,2,-4.69612,-3.56453,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,3,-1.9546,-1.90911,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,4,0.951776,0.218086,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,5,4.16201,2.35853,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,6,8.05317,4.83544,7560
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,7,15.7581,10.9961,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,0,-9.7036,-3.9619,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,1,-4.87422,-1.66191,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,2,-2.84013,-1.19107,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,3,-0.899782,-1.1225,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,4,1.01028,-0.0242661,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,5,2.80919,0.97909,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,6,4.92381,2.09568,7560
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,7,9.57445,4.88688,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,0,-12.0331,-4.85807,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,1,-6.46348,-3.28589,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,2,-3.55191,-1.86361,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,3,-1.1945,-0.678344,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,4,0.980003,0.619899,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,5,3.31835,1.50307,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,6,6.32224,2.37499,7560
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,7,12.6223,6.18795,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,0,-13.9064,-6.69576,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,1,-7.75178,-5.12834,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,2,-4.50782,-2.5186,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,3,-1.46246,-0.363805,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,4,1.1954,0.18789,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,5,4.01517,1.85664,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,6,7.64995,3.86431,7560
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,7,14.768,8.79767,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,0,-7.8465,-4.08308,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,1,-3.8684,-1.55389,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,2,-2.16188,-0.556166,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,3,-0.786788,-0.193367,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,4,0.56685,-0.103786,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,5,1.97205,0.88472,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,6,3.68932,1.36592,7560
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,7,8.43535,4.23965,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,0,-14.1182,-7.45321,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,1,-7.80517,-3.27975,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,2,-4.31259,-1.83791,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,3,-1.46595,-0.622374,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,4,1.15354,0.512801,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,5,4.06249,1.67841,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,6,7.46151,2.95798,7560
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,7,15.0243,8.04404,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,0,-6.23841,-3.06438,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,1,-3.43584,-1.63255,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,2,-1.92281,-1.10355,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,3,-0.766619,-0.433572,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,4,0.436534,0.183572,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,5,1.72353,0.830609,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,6,3.30254,1.71984,7560
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,7,6.90107,3.50004,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,0,-4.90649,-1.73481,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,1,-2.58534,-0.906103,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,2,-1.43031,-0.436732,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,3,-0.36028,-0.150282,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,4,0.491801,0.162776,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,5,1.286,0.403348,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,6,2.35926,0.530355,7560
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,7,5.14536,2.13145,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,0,-5.57882,-1.90443,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,1,-2.8157,-1.10025,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,2,-1.49225,-0.419383,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,3,-0.451845,-0.0994547,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,4,0.435719,-0.0674918,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,5,1.34688,0.289668,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,6,2.62679,0.714949,7560
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,7,5.92923,2.58639,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,0,-5.40681,-1.64459,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,1,-2.85859,-0.69013,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,2,-1.57703,-0.575569,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,3,-0.431665,-0.467446,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,4,0.506692,-0.0922468,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,5,1.44371,0.167888,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,6,2.61648,0.671418,7560
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,7,5.70721,2.63067,7560
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,0,-2.06594,-0.99577,30987
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,1,-1.27416,-0.535894,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,2,-0.771021,-0.292271,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,3,-0.287345,-0.0110793,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,4,0.213736,0.147108,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,5,0.716526,0.353191,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,6,1.26241,0.554026,30986
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,7,2.20579,0.780696,30987
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,0,-1.57651,-1.18758,30987
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,1,-0.921531,-0.685567,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,2,-0.549138,-0.354956,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,3,-0.224668,-0.104806,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,4,0.0955731,0.151273,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,5,0.461798,0.424753,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,6,0.926789,0.666785,30986
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,7,1.78768,1.0901,30987
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,0,-8.25525,-1.29851,30987
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,1,-4.21739,-0.771393,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,2,-2.2592,-0.435833,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,3,-0.720859,-0.152764,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,4,0.752599,0.0823786,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,5,2.32176,0.457027,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,6,4.25944,0.700039,30986
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,7,8.1189,1.41905,30987
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,0,-2.76391,-0.870127,30987
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,1,-1.5151,-0.497338,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,2,-0.852878,-0.192824,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,3,-0.312026,-0.0785045,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,4,0.215181,0.132139,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,5,0.791304,0.367417,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,6,1.50985,0.506858,30986
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,7,2.92757,0.632387,30987
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,0,-12.2578,-3.65098,30987
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,1,-6.48316,-1.92372,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,2,-3.47914,-1.03482,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,3,-1.05933,-0.162422,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,4,1.21443,0.490124,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,5,3.60525,1.17193,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,6,6.46719,1.86638,30986
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,7,11.9925,3.24351,30987
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,0,-6.46579,-2.22176,30987
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,1,-3.57431,-1.22141,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,2,-2.03439,-0.875843,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,3,-0.740563,-0.4245,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,4,0.519785,0.149702,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,5,1.8508,0.551547,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,6,3.54324,1.25563,30986
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,7,6.90122,2.78661,30987
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,0,-4.61728,-2.11458,30987
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,1,-2.43849,-1.21139,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,2,-1.31612,-0.522534,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,3,-0.410898,-0.041222,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,4,0.437327,0.313255,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,5,1.32145,0.732106,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,6,2.4027,1.09807,30986
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,7,4.62131,1.7463,30987
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,0,-6.73573,-1.75152,30987
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,1,-3.79491,-0.715139,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,2,-2.11753,-0.0274653,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,3,-0.736889,0.208631,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,4,0.575568,0.374033,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,5,2.01301,0.52624,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,6,3.75117,0.650918,30986
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,7,7.0453,0.734335,30987
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,0,-3.45254,-0.891461,30987
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,1,-1.94503,-0.603368,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,2,-1.12831,-0.345012,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,3,-0.438946,-0.138264,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,4,0.245806,0.0633144,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,5,0.980463,0.234282,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,6,1.9128,0.602328,30986
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,7,3.82574,1.07818,30987
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,0,-1.89745,-0.663016,30987
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,1,-0.955995,-0.366732,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,2,-0.498303,-0.223732,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,3,-0.138683,-0.0715574,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,4,0.196652,0.0697065,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,5,0.546726,0.234813,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,6,0.973189,0.424326,30986
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,7,1.77387,0.596195,30987
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,0,-1.82646,-0.982585,30987
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,1,-0.891339,-0.506009,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,2,-0.470005,-0.247515,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,3,-0.135023,-0.0263185,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,4,0.179779,0.126921,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,5,0.509278,0.335159,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,6,0.917361,0.475701,30986
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,7,1.71641,0.824652,30987
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,0,-1.90958,-0.74058,30987
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,1,-1.11218,-0.395555,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,2,-0.654777,-0.180559,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,3,-0.250647,-0.0749832,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,4,0.146228,0.0663642,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,5,0.586486,0.193965,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,6,1.12258,0.381646,30986
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,7,2.07189,0.749701,30987

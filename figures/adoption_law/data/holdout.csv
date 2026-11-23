@@ -1,0 +1,7 @@
+model,display,term,value,ci_lo,ci_hi,reference,reference_source
+llama-31-70b-instruct,Llama-3.1-70B,A,0.489307,0.469011,0.513536,0.0,zero
+llama-31-70b-instruct,Llama-3.1-70B,V,0.039141,-0.067215,0.158215,0.321213,smallest Gemma V in the fitting set
+llama-31-70b-instruct,Llama-3.1-70B,Gshrink,0.375004,,,0.0,zero
+llama-33-70b-instruct,Llama-3.3-70B,A,0.242581,0.231437,0.251989,0.0,zero
+llama-33-70b-instruct,Llama-3.3-70B,V,0.130255,0.041447,0.212252,0.321213,smallest Gemma V in the fitting set
+llama-33-70b-instruct,Llama-3.3-70B,Gshrink,0.579768,,,0.0,zero

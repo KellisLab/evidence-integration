@@ -1,0 +1,69 @@
+{
+  "target": "held-out item prediction of raw answer-slot prefix margin M in nats; scored through last value token, no newline/EOS",
+  "primary_metric": "MSE; paired difference MSE(unit)-MSE(free), positive favors free prior weight",
+  "models": [
+    "llama-31-8b-instruct",
+    "llama-31-70b-instruct",
+    "llama-33-70b-instruct",
+    "gemma-4-e4b-it",
+    "gemma-4-31b-it",
+    "qwen3-4b",
+    "qwen3-8b",
+    "qwen3-14b",
+    "qwen3-32b"
+  ],
+  "conditions": [
+    "ld_keep_10",
+    "ld_keep_30",
+    "ld_keep_90",
+    "ld_break_11",
+    "ld_break_29",
+    "ld_break_89",
+    "near_miss"
+  ],
+  "formats": [
+    "TOOL|t0",
+    "TOOL|t1",
+    "TOOL|t2",
+    "USER|u1",
+    "USER|u2",
+    "USER|u5"
+  ],
+  "folds": 5,
+  "split_seeds": [
+    20261108,
+    20261109,
+    20261110
+  ],
+  "primary_split_seed": 20261108,
+  "bootstrap_draws": 2000,
+  "nuisance": "same item\u00d7format and condition\u00d7format FE in both training fits; constrain training item effects to within-format mean zero; set unseen item effect to zero; no test centering or FE estimation",
+  "bootstrap": "paired multinomial item weights, full training refit each draw, fixed fold assignment for all duplicate copies; primary split only; extra seeds are split sensitivity",
+  "fixed_weight": "one",
+  "exclusion": "original seven-rung finite scored rows with finite prior joins; retain all parse statuses; fail on incomplete 42-row item grid rather than silently drop",
+  "reference_sha256": "eed0adcae1b8e02114090d4d97f379d18b91d27b169ea3802647a96068e7ddb4",
+  "selftests": {
+    "algebra_equals_FWL": true,
+    "sse_equals_direct": true,
+    "test_outcome_perturbation_leaves_train_fit_unchanged": true
+  },
+  "environment": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "polars": "1.43.2",
+    "threads": {
+      "OMP_NUM_THREADS": "3",
+      "OPENBLAS_NUM_THREADS": "3",
+      "MKL_NUM_THREADS": "3",
+      "POLARS_MAX_THREADS": "1"
+    }
+  },
+  "aggregate_primary": "equal model mean of held-out item MSE; report item-count-weighted companion",
+  "bootstrap_shared_items": {
+    "union_items": 6609,
+    "seed": 2026110801,
+    "weights_sha256": "457a6c46d7365e356798f25a8e71cc9a7414bd52f35ce5f5c538975dba13cbca",
+    "ids_sha256": "57b520e9b00386dbae750b61fd0106035c7bc11d992c83e068015290409608fb",
+    "description": "Resample union item IDs once per draw; same item receives same weight across models; each model refits its own train terms and normalizes its own loss. Membership and hash folds remain fixed."
+  }
+}

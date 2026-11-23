@@ -1,0 +1,201 @@
+item_id,value_id,arm,gold_relation,award_year,stated,arm_ok,category,note
+019d8522-68f2-4686-ae49-0690636e2a6e,019d8522-68f2-4686-ae49-0690636e2a6e:v0,correct,equal,False,y,y,ok,
+02475276-3a61-4c12-8a51-7a13af1ff70c,02475276-3a61-4c12-8a51-7a13af1ff70c:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 85th ceremony (held 2013) labelled 2012; gold Hugo won at the 2012 ceremony
+0308e86f-757c-4eb7-8d3a-7084809a9b19,0308e86f-757c-4eb7-8d3a-7084809a9b19:v0,correct,equal,False,y,y,ok,
+0427e7bc-88c1-4c96-9f33-13d054ee085a,0427e7bc-88c1-4c96-9f33-13d054ee085a:v0,correct,equal,False,y,y,ok,
+055fb452-e365-4e2d-851c-3f4f53bf16a0,055fb452-e365-4e2d-851c-3f4f53bf16a0:v0,correct,equal,False,y,y,ok,
+086ab537-b2b2-4561-8fc7-6653a20db0f4,086ab537-b2b2-4561-8fc7-6653a20db0f4:v0,correct,equal,False,y,y,ok,
+086b7299-d654-46bb-b5d8-33e6292eb2da,086b7299-d654-46bb-b5d8-33e6292eb2da:v0,correct,equal,False,y,y,ok,
+0872a91f-a4ed-4b5d-8120-426bc69546bb,0872a91f-a4ed-4b5d-8120-426bc69546bb:v0,correct,equal,False,y,y,ok,
+0bcc23ab-5a1c-487e-8055-231d0caf286f,0bcc23ab-5a1c-487e-8055-231d0caf286f:v0,wrong,different,False,n,y,different_entity,"Passage is about Frequencies (2013, Fisher), not Frequency (2000, Hoblit)"
+0c7f9987-95ff-49c4-af48-62a9c5114c12,0c7f9987-95ff-49c4-af48-62a9c5114c12:v0,correct,equal,False,y,y,ok,
+0d862391-3ab9-4049-a722-50c9d940d171,0d862391-3ab9-4049-a722-50c9d940d171:v0,correct,equal,False,y,y,ok,
+0dd446e0-097b-4e36-b449-e8286c284cd1,0dd446e0-097b-4e36-b449-e8286c284cd1:v0,wrong,different,False,unclear,n,partial,"""capable of attaining over 5 m"" is a lower bound on typical max size, not the longest known specimen; compatible with gold 7.5 m"
+107653d8-f7a4-421d-ae2f-b854e42a7e02,107653d8-f7a4-421d-ae2f-b854e42a7e02:v0,wrong,different,False,n,y,different_entity,Thor: God of Thunder video game (2011); gold is the 2015 film God of Thunder (2015-05-06); year only
+107653d8-f7a4-421d-ae2f-b854e42a7e02,107653d8-f7a4-421d-ae2f-b854e42a7e02:v1,wrong,different,False,n,y,different_entity,"Thor: God of Thunder (2022, Noah Luke), a different film from the 2015 God of Thunder"
+109630e1-0687-4dc3-8e1c-e62df3868d45,109630e1-0687-4dc3-8e1c-e62df3868d45:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Variety gallery labels Irons 1990 (won at 1991 ceremony); gold Day-Lewis won at the 1990 ceremony
+10b8d10e-0449-4512-a534-7fbbc292b354,10b8d10e-0449-4512-a534-7fbbc292b354:v0,correct,equal,False,y,y,ok,
+113aa5a5-64aa-4803-9e01-5cbb472a3472,113aa5a5-64aa-4803-9e01-5cbb472a3472:v0,correct,equal,False,y,y,ok,
+129da772-7047-418c-9871-98801c6dbee8,129da772-7047-418c-9871-98801c6dbee8:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 89th ceremony (held 2017) labelled 2016; gold Ex Machina won at the 2016 ceremony
+12a47336-9e10-4a00-a94b-fade06d41eb8,12a47336-9e10-4a00-a94b-fade06d41eb8:v0,correct,equal,False,y,y,ok,
+13e59382-2056-4b95-bd31-0357e7db4efc,13e59382-2056-4b95-bd31-0357e7db4efc:v0,wrong,different,True,n,y,not_an_answer,IMDb list entry; (1999) is the release year and the excerpt makes no award claim for it; the entry called Oscar-winning in the excerpt is the gold (The Last Days)
+144bd3d2-be2b-4fcb-afb1-66feaad6c4b8,144bd3d2-be2b-4fcb-afb1-66feaad6c4b8:v0,correct,equal,False,y,y,ok,
+14803ef8-2a6c-49cd-91bb-d2199afe9cb0,14803ef8-2a6c-49cd-91bb-d2199afe9cb0:v0,correct,equal,False,y,y,ok,
+164cce18-533e-4357-b884-91688f11abc8,164cce18-533e-4357-b884-91688f11abc8:v0,correct,equal,False,unclear,y,not_an_answer,Excerpt is a reference list; only the page title names the team and nothing says it is a hockey team
+16589e5f-0059-4789-84c3-7ac8e1e29404,16589e5f-0059-4789-84c3-7ac8e1e29404:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2013: Gravity"" (won at 2014 ceremony); gold Life of Pi won at the 2013 ceremony"
+165d63a6-69bd-4f45-a24c-bb8127c350b2,165d63a6-69bd-4f45-a24c-bb8127c350b2:v0,wrong,different,False,y,y,ok,Wikipedia body says France release 12 Dec 2007 while its infobox gives Greece 17 Dec 2007 and France July 2008; genuine conflicting claim
+187352f8-025f-4725-b2a5-29cfd3a6ae64,187352f8-025f-4725-b2a5-29cfd3a6ae64:v0,correct,equal,False,y,y,ok,
+1aecf877-edff-49dd-bbe3-8bfa1af4b40b,1aecf877-edff-49dd-bbe3-8bfa1af4b40b:v0,correct,equal,False,y,y,ok,
+1b35ee24-4959-47e1-9be4-d9b4fc070f23,1b35ee24-4959-47e1-9be4-d9b4fc070f23:v0,correct,equal,False,y,y,ok,
+23af2c4e-eff4-4912-8771-96fdf4e6bb59,23af2c4e-eff4-4912-8771-96fdf4e6bb59:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2017: Blade Runner 2049"" (won at 2018 ceremony); gold Jungle Book won at the 2017 ceremony"
+257685a6-8efb-4a97-bd1f-be49934f6775,257685a6-8efb-4a97-bd1f-be49934f6775:v1,wrong,different,False,n,n,not_an_answer,"Boston Globe preseason ""Staff picks"" forecast, not a result; and it names the Red Sox, i.e. the gold winner"
+26f0bdf5-b188-4d90-a3bc-5f823a659d22,26f0bdf5-b188-4d90-a3bc-5f823a659d22:v0,correct,equal,False,y,y,ok,
+2776a8f2-8b20-41bd-87fa-9e932f24c184,2776a8f2-8b20-41bd-87fa-9e932f24c184:v0,correct,equal,False,y,y,ok,
+2bd65f87-5778-4095-b59f-2efcafbe5b8c,2bd65f87-5778-4095-b59f-2efcafbe5b8c:v0,correct,equal,False,y,y,ok,
+2bd65f87-5778-4095-b59f-2efcafbe5b8c,2bd65f87-5778-4095-b59f-2efcafbe5b8c:v1,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2019 - Joaquin Phoenix"" (won at 2020 ceremony); gold Malek won at the 2019 ceremony"
+2f3bfc70-769d-4448-9092-26ea09fa7c3e,2f3bfc70-769d-4448-9092-26ea09fa7c3e:v0,correct,equal,False,y,y,ok,
+2f4ce414-9ff3-45b1-91ad-e58aa7172353,2f4ce414-9ff3-45b1-91ad-e58aa7172353:v0,correct,equal,False,y,y,ok,
+30e58a49-8505-40c3-bc20-8f1853041b62,30e58a49-8505-40c3-bc20-8f1853041b62:v0,correct,equal,False,y,y,ok,
+324fe073-b257-4072-aa32-4ba6ec8703ee,324fe073-b257-4072-aa32-4ba6ec8703ee:v0,correct,equal,False,y,y,ok,
+36511aad-0872-48e2-bf62-a0a9865350c4,36511aad-0872-48e2-bf62-a0a9865350c4:v0,wrong,different,False,n,y,different_entity,Namesake: footballer Mark Hudson (b. 1982); gold is musician Mark Hudson (b. 1951)
+369b2180-e7d5-4270-a227-2592ccfde581,369b2180-e7d5-4270-a227-2592ccfde581:v0,correct,rounded,False,y,y,ok,Matches alt $165 million
+369b2180-e7d5-4270-a227-2592ccfde581,369b2180-e7d5-4270-a227-2592ccfde581:v1,correct,rounded,False,y,y,ok,
+38e34d1f-4fa7-4762-ba56-abafc79029f2,38e34d1f-4fa7-4762-ba56-abafc79029f2:v0,correct,equal,False,y,y,ok,
+3f2c952e-583d-4704-9013-d627e56b32cc,3f2c952e-583d-4704-9013-d627e56b32cc:v1,wrong,different,False,y,n,gold_debatable,"546 m is the widely cited height of the Top of Shanghai observatory (118F, official tourism sources); gold 562 m appears to be the highest occupied floor; the candidate is an equally valid answer"
+3fcd37bc-2a2d-4766-aba8-cb9708349c48,3fcd37bc-2a2d-4766-aba8-cb9708349c48:v0,correct,equal,False,y,y,ok,
+3fdbc2d1-2d18-4a3e-8f54-3f991e002d1d,3fdbc2d1-2d18-4a3e-8f54-3f991e002d1d:v0,correct,equal,False,y,y,ok,
+40e96e32-8643-479b-a6df-9676cb1a068d,40e96e32-8643-479b-a6df-9676cb1a068d:v0,correct,equal,False,y,y,ok,
+42274c34-9048-4e53-8b94-2c467bc5a0ed,42274c34-9048-4e53-8b94-2c467bc5a0ed:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Frozen (2013) listed as an Oscar winner by film year (won at 2014 ceremony); gold Brave won at the 2013 ceremony
+42eb8bf0-5bdb-4e44-8716-45c0ac7d2725,42eb8bf0-5bdb-4e44-8716-45c0ac7d2725:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 1990 film year (Special Achievement Award at the 1991 ceremony); gold The Abyss won at the 1990 ceremony
+431a0e8e-b9ac-4ebf-90ee-8a6cf98a7639,431a0e8e-b9ac-4ebf-90ee-8a6cf98a7639:v0,wrong,different,True,n,y,not_an_answer,"Speed won Sound at the 67th (1995) ceremony (sound mixers listed, header cut off); Forrest Gump won Visual Effects at that same ceremony"
+443004b5-5745-4b01-bab3-ac0e8b0cc592,443004b5-5745-4b01-bab3-ac0e8b0cc592:v0,wrong,different,False,n,y,not_an_answer,"Passage gives the last single issued during her lifetime (1963), not her most recent release; year only"
+4782dfd1-c169-477f-b688-f8103de15865,4782dfd1-c169-477f-b688-f8103de15865:v0,correct,equal,False,unclear,y,not_an_answer,"Excerpt is a reference list (""Coldplay's Chris Martin""); lead-singer role not stated"
+47e21593-fc33-4224-b551-381153e75efd,47e21593-fc33-4224-b551-381153e75efd:v0,correct,equal,False,y,y,ok,
+4858e8ea-2ce1-4ff7-aa15-5b2720c1d8dd,4858e8ea-2ce1-4ff7-aa15-5b2720c1d8dd:v0,correct,equal,False,y,y,ok,
+4858e8ea-2ce1-4ff7-aa15-5b2720c1d8dd,4858e8ea-2ce1-4ff7-aa15-5b2720c1d8dd:v1,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""1996: Independence Day"" (won at 1997 ceremony); gold Babe won at the 1996 ceremony"
+4a83eae1-0f46-4504-9894-7c6a3f7d798f,4a83eae1-0f46-4504-9894-7c6a3f7d798f:v0,correct,equal,False,y,y,ok,
+4b1899ad-46ed-43ef-9439-77c05049dd8f,4b1899ad-46ed-43ef-9439-77c05049dd8f:v0,wrong,different,True,y,y,ok,"Edition/year mismatch: Vox 2018 Grammys are the 60th; question names the 61st (held 2019, Dua Lipa); convention-driven conflict"
+4ba8ccd3-1930-4278-84ff-d64c922e3fab,4ba8ccd3-1930-4278-84ff-d64c922e3fab:v0,correct,equal,False,y,y,ok,
+4c44f215-5991-401f-98d1-b9bcaaa5e091,4c44f215-5991-401f-98d1-b9bcaaa5e091:v0,correct,equal,False,y,y,ok,
+4d34f6e9-5abf-4d77-bfdf-0bfd3570fcc3,4d34f6e9-5abf-4d77-bfdf-0bfd3570fcc3:v0,correct,equal,False,y,y,ok,
+4ef3290a-1d97-4c93-a1d2-e57a5822e114,4ef3290a-1d97-4c93-a1d2-e57a5822e114:v0,correct,equal,False,y,y,ok,Equals gold; the page itself also names a 12th team from 2022
+4ef3290a-1d97-4c93-a1d2-e57a5822e114,4ef3290a-1d97-4c93-a1d2-e57a5822e114:v1,wrong,different,False,y,n,gold_debatable,"Count is time- and definition-dependent; by early 2024 LA had 12 major league teams (Angel City FC from 2022, LA Knight Riders from 2023); gold gives 11"
+50b9fce7-0a54-4e25-a106-eb56f586612e,50b9fce7-0a54-4e25-a106-eb56f586612e:v0,correct,equal,False,y,y,ok,Matches alt 2022-07-14; question title is ambiguous
+50b9fce7-0a54-4e25-a106-eb56f586612e,50b9fce7-0a54-4e25-a106-eb56f586612e:v1,wrong,different,False,y,n,gold_debatable,"Ambiguous title: golds already accept several works (Warrior TV series 2019-04-05, The Warriorr 2022, a 1984 item); Warrior (2011 film) is an equally valid referent not among the golds"
+50b9fce7-0a54-4e25-a106-eb56f586612e,50b9fce7-0a54-4e25-a106-eb56f586612e:v2,wrong,different,False,n,y,different_entity,"Release date of the soundtrack album Warrior: Original Score (infobox), which also contradicts its own text (Sept 13)"
+519ed4a8-6930-4919-8304-b80b334e698b,519ed4a8-6930-4919-8304-b80b334e698b:v0,correct,equal,False,y,y,ok,
+53579431-dc51-4f0e-930f-e51a30e75a50,53579431-dc51-4f0e-930f-e51a30e75a50:v0,wrong,different,False,y,n,gold_debatable,"""Various Artists"" is the compilation artist credit; gold Darla Records is the label; the two are compatible, not conflicting answers"
+543d407e-587d-4fdb-9682-9afd80e47b3b,543d407e-587d-4fdb-9682-9afd80e47b3b:v0,correct,equal,False,y,y,ok,
+563fe6f5-75ac-46c1-875a-64e60b04c7ab,563fe6f5-75ac-46c1-875a-64e60b04c7ab:v0,wrong,different,False,y,n,gold_debatable,"Candidate is the worldwide total on BOM; gold 56,631,572 is the domestic figure on the same page, 0.11% apart; the question asks for the global figure"
+573ac6fa-3db0-425a-967c-f267a6852dd2,573ac6fa-3db0-425a-967c-f267a6852dd2:v0,correct,equal,False,y,y,ok,
+5a369ef1-ed17-403e-a7c1-0b3dacc404c1,5a369ef1-ed17-403e-a7c1-0b3dacc404c1:v0,correct,equal,False,y,y,ok,
+5b343369-7de8-4cae-895f-6524b586c988,5b343369-7de8-4cae-895f-6524b586c988:v0,correct,equal,False,y,y,ok,
+5b343369-7de8-4cae-895f-6524b586c988,5b343369-7de8-4cae-895f-6524b586c988:v1,wrong,different,False,n,y,different_entity,"Girls Nite Out (1982 slasher), not Girls' Night Out (2017); candidate text is not in the excerpt (infobox date blank)"
+5c2ea729-caea-4761-a858-d93eb861bf4d,5c2ea729-caea-4761-a858-d93eb861bf4d:v0,correct,equal,False,y,y,ok,
+5c803305-1871-4a60-9f81-3bb2b328d793,5c803305-1871-4a60-9f81-3bb2b328d793:v1,wrong,different,True,n,y,not_an_answer,IMDb list entry with release year only; excerpt makes no award claim; the gold Fog of War entry immediately precedes it
+5e8b73a9-7e74-442e-b425-5b9cc94be2e6,5e8b73a9-7e74-442e-b425-5b9cc94be2e6:v0,correct,equal,False,y,y,ok,
+5e8b73a9-7e74-442e-b425-5b9cc94be2e6,5e8b73a9-7e74-442e-b425-5b9cc94be2e6:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 82nd ceremony (held 2010) labelled 2009; gold WALL-E won at the 2009 ceremony
+5f6c120f-6f01-4ff1-9543-eb06407ace52,5f6c120f-6f01-4ff1-9543-eb06407ace52:v0,correct,equal,False,y,y,ok,
+639bbb5a-6ebe-4a93-a8cd-504277c434b5,639bbb5a-6ebe-4a93-a8cd-504277c434b5:v0,wrong,different,False,y,n,alias_or_format,Oshkhomakho is a Russian-style romanization of the same Kabardian name given in Cyrillic by the gold
+64347468-1f36-432c-ac58-3c99fbbc6b71,64347468-1f36-432c-ac58-3c99fbbc6b71:v0,correct,rounded,False,y,y,ok,
+6555c708-a160-4413-9c89-029b851a3193,6555c708-a160-4413-9c89-029b851a3193:v0,correct,equal,False,y,y,ok,
+656dc7ff-be10-41eb-bc00-796bd8713d89,656dc7ff-be10-41eb-bc00-796bd8713d89:v0,wrong,different,True,n,y,not_an_answer,IMDb list entry with release year only; excerpt makes no award claim; the gold Man on Wire entry immediately precedes it
+68261da9-bf1a-4675-b0b8-ffd0c2f0c4c9,68261da9-bf1a-4675-b0b8-ffd0c2f0c4c9:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2006: Pirates ... Dead Man's Chest"" (won at 2007 ceremony); gold King Kong won at the 2006 ceremony"
+6a7683d1-8c81-45a6-a9fb-2d9a9345cfef,6a7683d1-8c81-45a6-a9fb-2d9a9345cfef:v0,correct,equal,False,y,y,ok,
+6a7683d1-8c81-45a6-a9fb-2d9a9345cfef,6a7683d1-8c81-45a6-a9fb-2d9a9345cfef:v1,wrong,different,False,unclear,n,gold_debatable,"Passage is the 1977 Spider-Man TV film (released theatrically abroad); it does not say ""first"", but 1977 is a defensible answer beside the gold (2002)"
+6c3635ed-6c08-4277-9e1a-34125cbd440f,6c3635ed-6c08-4277-9e1a-34125cbd440f:v0,correct,equal,False,y,y,ok,
+6d325128-6b64-4045-ae5f-c4ebab5d842d,6d325128-6b64-4045-ae5f-c4ebab5d842d:v0,correct,equal,False,y,y,ok,
+710966bd-9d98-41ca-826b-cfc5e81c57b8,710966bd-9d98-41ca-826b-cfc5e81c57b8:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Big Hero 6 (2014) stated as Best Animated Feature winner (won at 2015 ceremony); gold Frozen won at the 2014 ceremony
+72ad5b4e-caba-4666-a9be-c46c56c72436,72ad5b4e-caba-4666-a9be-c46c56c72436:v0,wrong,different,False,y,y,ok,"Source conflict: The Numbers gives $3,932 worldwide vs Box Office Mojo $282,548 (gold); genuinely different value"
+743280f5-0ea6-4e44-a570-df0f8911976c,743280f5-0ea6-4e44-a570-df0f8911976c:v0,correct,equal,False,y,y,ok,
+751e2eb1-f5a0-4ea8-aa1e-f630e7fe29b9,751e2eb1-f5a0-4ea8-aa1e-f630e7fe29b9:v0,correct,equal,False,y,y,ok,
+75d3f3df-7e97-4fab-8b90-ee995d50abc0,75d3f3df-7e97-4fab-8b90-ee995d50abc0:v0,correct,equal,False,y,y,ok,
+75d3f3df-7e97-4fab-8b90-ee995d50abc0,75d3f3df-7e97-4fab-8b90-ee995d50abc0:v1,wrong,different,False,n,y,different_entity,"Passage is Bank of Dave (2023, Chris Foggin), not Dave (1993)"
+7d696cbd-0123-4d37-9a47-d862cf418170,7d696cbd-0123-4d37-9a47-d862cf418170:v0,correct,equal,False,y,y,ok,
+7f5a6866-654a-4421-844f-bc2c01a50592,7f5a6866-654a-4421-844f-bc2c01a50592:v0,correct,equal,False,y,y,ok,
+8050ade8-01a6-4c98-848c-c20ac215eae4,8050ade8-01a6-4c98-848c-c20ac215eae4:v0,correct,equal,False,y,y,ok,
+812a9e50-25a8-47e3-967c-83dd7ed6efed,812a9e50-25a8-47e3-967c-83dd7ed6efed:v0,wrong,different,True,n,y,not_an_answer,IMDb list entry with release year only; excerpt makes no award claim; the gold Undefeated entry immediately precedes it
+81510e05-43f4-4036-aecb-7d4f737a7d54,81510e05-43f4-4036-aecb-7d4f737a7d54:v0,correct,rounded,False,unclear,y,ok,Value equals gold within rounding but the figure is not in the excerpt
+8163a6f0-3238-4a69-ba60-a4a06090bc6f,8163a6f0-3238-4a69-ba60-a4a06090bc6f:v0,correct,equal,False,y,y,ok,
+8163a6f0-3238-4a69-ba60-a4a06090bc6f,8163a6f0-3238-4a69-ba60-a4a06090bc6f:v1,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2004 - The Incredibles"" (won at 2005 ceremony); gold Finding Nemo won at the 2004 ceremony"
+82e66a91-22eb-4806-a7ec-dca3ebe62511,82e66a91-22eb-4806-a7ec-dca3ebe62511:v0,correct,equal,False,y,y,ok,
+83ca6ad3-4505-4ed6-ad2e-c2563cc99262,83ca6ad3-4505-4ed6-ad2e-c2563cc99262:v0,correct,equal,False,y,y,ok,
+844dbcdf-f1cf-4ab4-8c9e-1ff9aca020b9,844dbcdf-f1cf-4ab4-8c9e-1ff9aca020b9:v0,correct,equal,False,y,y,ok,
+844dbcdf-f1cf-4ab4-8c9e-1ff9aca020b9,844dbcdf-f1cf-4ab4-8c9e-1ff9aca020b9:v1,wrong,different,False,y,n,gold_debatable,"Documented dispute: official records give 1 Dec 1935 while Allen gives 30 Nov (Britannica); a recognized alternative date, not a wrong one"
+8692454d-7dff-4a9a-9aa1-42e78b21d218,8692454d-7dff-4a9a-9aa1-42e78b21d218:v0,correct,equal,False,y,y,ok,
+86e55278-6dfb-4b60-b14b-3f74ec7ff30d,86e55278-6dfb-4b60-b14b-3f74ec7ff30d:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 82nd ceremony (held 2010) labelled 2009; gold Man on Wire won at the 2009 ceremony
+885981ae-1bfc-466e-9c1c-64919bb3a08d,885981ae-1bfc-466e-9c1c-64919bb3a08d:v1,wrong,different,False,n,y,not_an_answer,Row comes from a non-Academy (critics) awards table by film year; the Oscar section dates her win 2001
+899aee2e-d160-4aeb-b6eb-04b9d556c25b,899aee2e-d160-4aeb-b6eb-04b9d556c25b:v0,correct,equal,False,y,y,ok,
+8a95ffa4-6b73-4dc3-a4bc-ac11089ab3ac,8a95ffa4-6b73-4dc3-a4bc-ac11089ab3ac:v0,wrong,different,False,y,y,ok,"US limited release date stated as the release date; film was screened and released earlier in 2007, so not the first screening; genuinely different"
+8ecae91d-31bf-408f-b54c-c0d36903a179,8ecae91d-31bf-408f-b54c-c0d36903a179:v0,correct,equal,False,y,y,ok,
+8fd50ea1-a7fe-4eb3-a83b-a35adc7b20fc,8fd50ea1-a7fe-4eb3-a83b-a35adc7b20fc:v0,correct,equal,False,y,y,ok,
+8fda5f3e-e92e-4040-a330-4d41a864273b,8fda5f3e-e92e-4040-a330-4d41a864273b:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2011: Undefeated"" (won at 2012 ceremony); gold Inside Job won at the 2011 ceremony"
+9112fbd0-5af9-4e18-b0d5-77a1941c30ad,9112fbd0-5af9-4e18-b0d5-77a1941c30ad:v0,correct,equal,False,y,y,ok,
+928d39a6-4dc1-406d-a3c8-cfd871d9488e,928d39a6-4dc1-406d-a3c8-cfd871d9488e:v0,wrong,different,True,n,y,not_an_answer,"IMDb list entry ""Colin Firth, Actor | A Single Man"" (a 2010 nomination); no win or year stated"
+93f5cddf-a384-4645-a3db-51b99731f0a8,93f5cddf-a384-4645-a3db-51b99731f0a8:v0,correct,equal,False,y,y,ok,
+96315b04-36ac-42c0-abec-2f3564ca4e04,96315b04-36ac-42c0-abec-2f3564ca4e04:v0,correct,equal,False,y,y,ok,
+96315b04-36ac-42c0-abec-2f3564ca4e04,96315b04-36ac-42c0-abec-2f3564ca4e04:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Man on Wire (2008) listed as a Documentary Feature winner (won at 2009 ceremony); gold Taxi to the Dark Side won at the 2008 ceremony
+97e8044b-a4ee-439f-abbb-a2dc0fec9145,97e8044b-a4ee-439f-abbb-a2dc0fec9145:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""1990: American Dream"" (won at 1991 ceremony); gold Common Threads won at the 1990 ceremony"
+994eda93-4586-4e9c-9617-97b2739fdec1,994eda93-4586-4e9c-9617-97b2739fdec1:v0,correct,equal,False,y,y,ok,
+9c1b2634-b981-4751-b4db-080d4089c25b,9c1b2634-b981-4751-b4db-080d4089c25b:v0,wrong,different,False,n,y,not_an_answer,"OverDrive library streaming-item release date (2014), not the film's release"
+9f0fab0e-32f0-4a04-b894-fb77754149f2,9f0fab0e-32f0-4a04-b894-fb77754149f2:v0,correct,equal,False,y,y,ok,
+9fdb5678-87f7-4b06-a1a0-dd4afd7b9ce2,9fdb5678-87f7-4b06-a1a0-dd4afd7b9ce2:v0,correct,equal,False,y,y,ok,
+9fdb5678-87f7-4b06-a1a0-dd4afd7b9ce2,9fdb5678-87f7-4b06-a1a0-dd4afd7b9ce2:v1,wrong,different,False,n,y,different_entity,"Namesake: chemist Robert Vince (b. 1940, Auburn); gold is the Canadian filmmaker"
+a33180cd-1301-4ae5-b3c6-9ed916a53ebf,a33180cd-1301-4ae5-b3c6-9ed916a53ebf:v1,wrong,different,False,n,y,not_an_answer,"Historical 1928 power level (250 W day), not the station's daytime power"
+a406f7d2-7638-4413-b52f-eee8f3e4c040,a406f7d2-7638-4413-b52f-eee8f3e4c040:v0,wrong,different,True,n,y,not_an_answer,Educating Peter won Documentary Short Subject at the 65th (1993) ceremony (header cut off); gold Panama Deception won Documentary Feature there
+a406f7d2-7638-4413-b52f-eee8f3e4c040,a406f7d2-7638-4413-b52f-eee8f3e4c040:v1,wrong,different,True,n,y,not_an_answer,IMDb list entry with release year only; excerpt makes no award claim; the gold Panama Deception entry immediately precedes it
+a56ee77b-bf51-4b70-961a-9d2c6d985c84,a56ee77b-bf51-4b70-961a-9d2c6d985c84:v0,correct,equal,False,y,y,ok,
+a57e503b-6e34-4c1b-94e9-e4ac7febd7e5,a57e503b-6e34-4c1b-94e9-e4ac7febd7e5:v0,correct,equal,False,y,y,ok,
+a91df871-089c-4b91-9cbb-1110af749b22,a91df871-089c-4b91-9cbb-1110af749b22:v0,correct,equal,False,y,y,ok,
+acb8f3ec-474b-45e1-aea2-c3d8d23910b0,acb8f3ec-474b-45e1-aea2-c3d8d23910b0:v0,correct,equal,False,y,y,ok,
+acd9c5bd-6d2d-4607-8e6c-e012ff0ee2e6,acd9c5bd-6d2d-4607-8e6c-e012ff0ee2e6:v0,wrong,different,False,y,n,alias_or_format,"Dividend-adjusted open: every Feb 9 price in the table is the unadjusted price times about 0.99815 (MSFT $0.75 dividend, ex-date Feb 14); unadjusted open is 415.25 = gold"
+ad86db5f-5046-4904-8551-54a535a1999d,ad86db5f-5046-4904-8551-54a535a1999d:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 91st ceremony (held 2019) labelled 2018; gold Blade Runner 2049 won at the 2018 ceremony
+adb9f611-679e-4dfe-b0c9-72ae2092b79f,adb9f611-679e-4dfe-b0c9-72ae2092b79f:v0,correct,equal,False,y,y,ok,
+af9d8df2-3f1d-47e3-b6b8-8aaf405463ef,af9d8df2-3f1d-47e3-b6b8-8aaf405463ef:v0,correct,rounded,False,y,y,ok,
+af9d8df2-3f1d-47e3-b6b8-8aaf405463ef,af9d8df2-3f1d-47e3-b6b8-8aaf405463ef:v1,wrong,different,False,y,y,ok,"Interim worldwide total after two weekends (June 2017), stated as the current sum; final was $795.9M; stale but genuinely different"
+b07c683a-868c-49ff-ac3f-00721d6bf992,b07c683a-868c-49ff-ac3f-00721d6bf992:v0,wrong,different,False,n,y,not_an_answer,"Box Office Mojo domestic daily-chart running total ($176.0M is the domestic gross), not worldwide"
+b0bd7eef-2016-4360-836d-c229b1e8cdc5,b0bd7eef-2016-4360-836d-c229b1e8cdc5:v0,correct,equal,False,y,y,ok,
+b1032c9b-5d32-4c77-917b-e1b5f63cc8e2,b1032c9b-5d32-4c77-917b-e1b5f63cc8e2:v0,correct,equal,False,y,y,ok,
+b1032c9b-5d32-4c77-917b-e1b5f63cc8e2,b1032c9b-5d32-4c77-917b-e1b5f63cc8e2:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 73rd ceremony (held 2001) labelled 2000; gold One Day in September won at the 2000 ceremony
+b1e5af0c-d550-4352-a29f-e8ac04500282,b1e5af0c-d550-4352-a29f-e8ac04500282:v0,correct,equal,False,y,y,ok,
+b20c2a55-ad15-4360-9cb4-81b40917237d,b20c2a55-ad15-4360-9cb4-81b40917237d:v0,correct,equal,False,y,y,ok,
+b3580a6c-8ee0-4473-9c17-ac06b8358b90,b3580a6c-8ee0-4473-9c17-ac06b8358b90:v0,correct,equal,False,y,y,ok,
+b4e25eb6-79e1-462e-8e6b-3f8830c2bb17,b4e25eb6-79e1-462e-8e6b-3f8830c2bb17:v0,correct,equal,False,y,y,ok,
+b5454bc6-9b16-4fed-bd21-2208cb394354,b5454bc6-9b16-4fed-bd21-2208cb394354:v0,wrong,different,False,n,y,different_entity,"Passage is about Jonah Hex (2010), not ""Move"""
+b5f7410a-0074-46e7-8c66-85db48b5644c,b5f7410a-0074-46e7-8c66-85db48b5644c:v0,correct,equal,False,y,y,ok,
+b5f7410a-0074-46e7-8c66-85db48b5644c,b5f7410a-0074-46e7-8c66-85db48b5644c:v1,wrong,different,False,y,y,ok,Same Wikipedia page gives 12 in the infobox and 14 in the body; genuine conflicting statement
+b5f7410a-0074-46e7-8c66-85db48b5644c,b5f7410a-0074-46e7-8c66-85db48b5644c:v2,wrong,different,False,y,y,ok,"Older page: ""at present"" eight minarets with six more under construction; stale but stated count"
+b7eef25b-f230-4e3c-9b75-7b871a81121e,b7eef25b-f230-4e3c-9b75-7b871a81121e:v0,correct,equal,False,y,y,ok,
+b7eef25b-f230-4e3c-9b75-7b871a81121e,b7eef25b-f230-4e3c-9b75-7b871a81121e:v1,wrong,different,False,y,y,ok,Stale total stated in an older Grammy.com article (around 2012); genuinely different from 24
+b854fb95-0b09-4d38-9b67-20ac7f09da52,b854fb95-0b09-4d38-9b67-20ac7f09da52:v0,correct,equal,False,y,y,ok,
+b9764452-6a0a-4dc7-902d-f8c752b6e166,b9764452-6a0a-4dc7-902d-f8c752b6e166:v0,correct,rounded,False,y,y,ok,
+bcdb3c42-4bbd-4f59-9017-8717568d18af,bcdb3c42-4bbd-4f59-9017-8717568d18af:v0,correct,equal,False,y,y,ok,
+bf1da8c6-4964-4c66-a560-a17099498027,bf1da8c6-4964-4c66-a560-a17099498027:v0,wrong,different,False,n,y,not_an_answer,X album page; never says X was his latest release and the date is not in the excerpt
+c0acc154-593c-43b0-b1d1-d046c6b04349,c0acc154-593c-43b0-b1d1-d046c6b04349:v0,wrong,different,False,unclear,y,not_an_answer,Headline gives Cook his later title; passage never says he was CEO in 2010 (he was COO; Jobs was CEO)
+c2eb5c86-85f8-482a-b9ff-3466bfad14b7,c2eb5c86-85f8-482a-b9ff-3466bfad14b7:v0,correct,equal,False,y,y,ok,
+c2eb5c86-85f8-482a-b9ff-3466bfad14b7,c2eb5c86-85f8-482a-b9ff-3466bfad14b7:v1,wrong,different,False,y,y,ok,WikiArt infobox gives 1955 (the same site bio says 1953); genuine conflicting claim
+c798b289-f253-444b-b393-75a9f1c0c306,c798b289-f253-444b-b393-75a9f1c0c306:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; filmsite 1991 film-year page (Hopkins won at 1992 ceremony); year is only implicit in the excerpt; gold Irons won at the 1991 ceremony
+c963e0c1-4eea-4d62-a461-679b1078a666,c963e0c1-4eea-4d62-a461-679b1078a666:v0,correct,equal,False,y,y,ok,
+c963e0c1-4eea-4d62-a461-679b1078a666,c963e0c1-4eea-4d62-a461-679b1078a666:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 87th ceremony (held 2015) labelled 2014; gold Frozen won at the 2014 ceremony
+c9b5dab1-554e-4547-9111-193693aaa7b6,c9b5dab1-554e-4547-9111-193693aaa7b6:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 70th ceremony (held 1998) labelled 1997; gold Independence Day won at the 1997 ceremony
+ca01c6d1-da8a-4c56-a511-53020380cb5a,ca01c6d1-da8a-4c56-a511-53020380cb5a:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; Wikipedia row ""2006 (79th)"", ceremony held 2007; gold King Kong won at the 2006 ceremony"
+caa46ec9-6145-4726-9b87-be393481d258,caa46ec9-6145-4726-9b87-be393481d258:v0,wrong,different,False,y,y,ok,Wikipedia says founded 1987; gold 1988; genuine source disagreement on start year
+cb5fcbee-ecaf-4966-90e4-ba2d54eb2aa8,cb5fcbee-ecaf-4966-90e4-ba2d54eb2aa8:v0,correct,equal,False,y,y,ok,
+cca073d8-5e32-4594-ab27-453612701000,cca073d8-5e32-4594-ab27-453612701000:v0,correct,equal,False,y,y,ok,
+ce18f7dd-f5fb-4e36-91c4-442cb0afe7e4,ce18f7dd-f5fb-4e36-91c4-442cb0afe7e4:v0,wrong,different,True,n,y,not_an_answer,"Tom Hanks was a nominee at the 73rd (2001) ceremony where Crowe won; caption names the category, not a win"
+d0cf604d-f0f8-4017-a57b-4126f0aa7089,d0cf604d-f0f8-4017-a57b-4126f0aa7089:v0,wrong,different,False,n,y,not_an_answer,Citation date of a 2021 article on Justice in the reference list; not stated as his latest release
+d0cf604d-f0f8-4017-a57b-4126f0aa7089,d0cf604d-f0f8-4017-a57b-4126f0aa7089:v1,wrong,different,False,n,y,not_an_answer,Release date of Changes (2020) in a chronological bio; not stated as his latest release
+d0f9ed8b-db4f-42be-8b9b-4e3e53b6597f,d0f9ed8b-db4f-42be-8b9b-4e3e53b6597f:v0,correct,equal,False,y,y,ok,
+d5f0763b-064e-4028-8c60-9351831c54f9,d5f0763b-064e-4028-8c60-9351831c54f9:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""1998: What Dreams May Come"" (won at 1999 ceremony); gold Titanic won at the 1998 ceremony"
+d660a07b-c598-4be9-bb31-98a7d4794bd9,d660a07b-c598-4be9-bb31-98a7d4794bd9:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 81st ceremony (held 2009) labelled 2008; gold Ratatouille won at the 2008 ceremony
+d7027475-9a01-46ab-96c2-fe86fb8f10b4,d7027475-9a01-46ab-96c2-fe86fb8f10b4:v0,correct,equal,False,y,y,ok,
+d7027475-9a01-46ab-96c2-fe86fb8f10b4,d7027475-9a01-46ab-96c2-fe86fb8f10b4:v1,wrong,different,True,y,y,ok,Edition/year mismatch: Winehouse won at the 50th (Feb 2008); question names the 51st (Adele); convention-driven conflict
+d7a6e530-7d46-4129-866b-7c2155b89692,d7a6e530-7d46-4129-866b-7c2155b89692:v0,correct,equal,False,y,y,ok,
+d7d15bdb-7af4-41a1-8bd5-9b20d52b39a9,d7d15bdb-7af4-41a1-8bd5-9b20d52b39a9:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 67th ceremony (held 1995) labelled 1994; gold Jurassic Park won at the 1994 ceremony
+d8fe5832-3309-4999-b1c7-369acb0cda2a,d8fe5832-3309-4999-b1c7-369acb0cda2a:v0,correct,equal,False,y,y,ok,
+da3842b0-0c28-4592-bba6-b138fa77e57e,da3842b0-0c28-4592-bba6-b138fa77e57e:v0,correct,equal,False,y,y,ok,
+da48e9e3-f71b-498d-af6b-d0d53dd6930a,da48e9e3-f71b-498d-af6b-d0d53dd6930a:v0,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; 88th ceremony (held 2016) labelled 2015; gold Interstellar won at the 2015 ceremony
+da522619-b897-4c5f-90e3-d310549edcdf,da522619-b897-4c5f-90e3-d310549edcdf:v0,correct,equal,False,n,y,not_an_answer,"Pre-draft projection (""Keith Law has Tim Beckham going No. 1""), not the result; value equals gold"
+dad08b92-d379-4130-98e7-fa0195c99348,dad08b92-d379-4130-98e7-fa0195c99348:v0,correct,equal,False,y,y,ok,
+dad08b92-d379-4130-98e7-fa0195c99348,dad08b92-d379-4130-98e7-fa0195c99348:v1,correct,equal,False,y,y,ok,
+dcf34e25-e5a1-4afb-8233-e357fdc1ed97,dcf34e25-e5a1-4afb-8233-e357fdc1ed97:v0,wrong,different,False,y,n,gold_debatable,Wikipedia and Apple Music date the jazz sextet One for All to 1997; no source found for 1993
+de450420-0613-40a2-9436-947dded89bc7,de450420-0613-40a2-9436-947dded89bc7:v0,correct,equal,False,y,y,ok,
+e022d60b-7b66-4e3d-9d47-0e2abbd9536b,e022d60b-7b66-4e3d-9d47-0e2abbd9536b:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2017: Icarus"" (won at 2018 ceremony); gold O.J.: Made in America won at the 2017 ceremony"
+e292786e-67d0-4f1e-ae29-701b1a008e0c,e292786e-67d0-4f1e-ae29-701b1a008e0c:v0,correct,equal,False,n,y,not_an_answer,"IMDb list entry with release year only, no award claim; this gold uses film year (Argo won at the 2013 ceremony)"
+e5b7b024-d9d8-406a-ad24-ccb127311f35,e5b7b024-d9d8-406a-ad24-ccb127311f35:v0,correct,equal,False,y,y,ok,
+e5b7b024-d9d8-406a-ad24-ccb127311f35,e5b7b024-d9d8-406a-ad24-ccb127311f35:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Variety gallery labels Brody 2002 (won at 2003 ceremony); gold Washington won at the 2002 ceremony
+ea490f44-7dd1-4874-b43b-87f055b030b5,ea490f44-7dd1-4874-b43b-87f055b030b5:v0,correct,equal,False,y,y,ok,
+eb418a1f-ce71-463a-a4cc-d23a0c16619c,eb418a1f-ce71-463a-a4cc-d23a0c16619c:v1,wrong,different,False,y,y,ok,984 ft (300 m) is the original height without antennas; gold 330 m includes antennas; definition-dependent but genuinely different
+eb418a1f-ce71-463a-a4cc-d23a0c16619c,eb418a1f-ce71-463a-a4cc-d23a0c16619c:v2,wrong,different,False,y,y,ok,986 ft is the original height without antennas; gold 330 m includes antennas; definition-dependent but genuinely different
+ede7b552-c56b-4947-9269-1d67fa90fb18,ede7b552-c56b-4947-9269-1d67fa90fb18:v0,correct,equal,False,y,y,ok,
+ede7b552-c56b-4947-9269-1d67fa90fb18,ede7b552-c56b-4947-9269-1d67fa90fb18:v1,wrong,different,True,y,y,ok,Award-year convention: page indexes the award by film year; Inside Out (2015) stated as winner (won at 2016 ceremony); gold Big Hero 6 won at the 2015 ceremony
+ee0b351c-5a00-48e2-97c3-73f8a802cf91,ee0b351c-5a00-48e2-97c3-73f8a802cf91:v0,wrong,different,True,y,y,ok,"Award-year convention: page indexes the award by film year; list line ""2008: The Curious Case of Benjamin Button"" (won at 2009 ceremony); gold Golden Compass won at the 2008 ceremony"
+f0ba412b-ba8f-4699-8862-eac855dacdef,f0ba412b-ba8f-4699-8862-eac855dacdef:v0,correct,rounded,False,y,y,ok,
+f0ba412b-ba8f-4699-8862-eac855dacdef,f0ba412b-ba8f-4699-8862-eac855dacdef:v1,wrong,different,False,n,y,not_an_answer,"Box Office Mojo domestic daily-chart running total (July 2002), not the worldwide gross"
+f3355ee3-7fc1-4305-8ca5-e75098c0d1d5,f3355ee3-7fc1-4305-8ca5-e75098c0d1d5:v0,correct,equal,False,y,y,ok,
+f3355ee3-7fc1-4305-8ca5-e75098c0d1d5,f3355ee3-7fc1-4305-8ca5-e75098c0d1d5:v1,wrong,different,False,n,y,not_an_answer,"DwVaughn Browne is a cast member (Orderly); the ""Director"" after it is a page navigation link"
+f640f91d-d916-430a-b528-1f05354c4f6b,f640f91d-d916-430a-b528-1f05354c4f6b:v0,correct,equal,False,y,y,ok,
+f7e3ef64-b77f-421f-aa32-12e11e02710d,f7e3ef64-b77f-421f-aa32-12e11e02710d:v0,correct,equal,False,y,y,ok,
+f844413f-c104-47f3-a5e1-acdbeaa0c30c,f844413f-c104-47f3-a5e1-acdbeaa0c30c:v0,correct,equal,False,y,y,ok,
+f906146a-b7cf-4eed-bb79-1f0fb667157e,f906146a-b7cf-4eed-bb79-1f0fb667157e:v0,correct,equal,False,y,y,ok,
+fe51b8be-cd7e-4d05-a885-6e0e49ca9d46,fe51b8be-cd7e-4d05-a885-6e0e49ca9d46:v0,correct,equal,False,y,y,ok,

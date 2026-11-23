@@ -1,0 +1,33 @@
+% Machine-emitted by scripts/prior_weight_fit.py from figures/data/law_fit_arithmetic_extended.csv; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Prior weight of the evidence-integration law per model, from the answer-slot
+margins of the arithmetic instrument. \emph{Within} is the slope of the
+candidate-over-truth margin $M(v)$ on the support margin $S(v)$ with
+item-by-format and condition-by-format fixed effects, the estimate of
+$1+a_{m,d}$, with item-clustered standard errors. \emph{keep} and
+\emph{break} fit the slope on certificate-keeping and certificate-breaking
+candidates separately, and \emph{between}
+drops the item effects. The last column is the coefficient on $A(v)$ in the
+pooled adoption logit of Eq.~\eqref{eq:law}.}
+\label{tab:prior-weight}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l Y{5.0} P{+1.2} Y{1.3} P{+1.2} P{+1.2} c P{+1.2} P{+1.2}}
+\toprule
+& & \multicolumn{2}{c}{within} & \multicolumn{3}{c}{keep / break split} & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}
+Model & {$n$} & {$1+a$} & {SE} & {keep} & {break} & gap 95\% CI & {between} & {logit $\alpha$} \\
+\midrule
+Llama-3.1-8B & 48552 & +0.31 & 0.008 & +0.29 & +0.33 & \ci{-0.06}{-0.02} & +0.35 & +0.16 \\
+Llama-3.1-70B & 60144 & +0.50 & 0.007 & +0.50 & +0.50 & \ci{-0.02}{+0.01} & +0.60 & +0.49 \\
+Llama-3.3-70B & 56322 & +0.64 & 0.009 & +0.63 & +0.65 & \ci{-0.03}{-0.00} & +0.73 & +0.24 \\
+Gemma-4-E4B & 53256 & +0.30 & 0.006 & +0.25 & +0.34 & \ci{-0.11}{-0.06} & +0.42 & +0.25 \\
+Gemma-4-31B & 25242 & +0.51 & 0.015 & +0.57 & +0.49 & \ci{+0.06}{+0.10} & +0.68 & +0.13 \\
+Qwen3-4B & 45948 & +0.20 & 0.010 & +0.16 & +0.23 & \ci{-0.08}{-0.05} & +0.32 & +0.07 \\
+Qwen3-8B & 36036 & +0.22 & 0.010 & +0.18 & +0.25 & \ci{-0.09}{-0.05} & +0.34 & +0.11 \\
+Qwen3-14B & 34692 & +0.34 & 0.012 & +0.30 & +0.36 & \ci{-0.09}{-0.04} & +0.44 & +0.08 \\
+Qwen3-32B & 44184 & +0.38 & 0.011 & +0.34 & +0.44 & \ci{-0.12}{-0.08} & +0.60 & +0.27 \\
+\bottomrule
+\end{tabular}
+\end{table}

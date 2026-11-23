@@ -1,0 +1,26 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Reliability frontier, source-rule regret, and predicted frontier per model, from the fitted competence curves of Figure~\ref{fig:competence} on the frontier window, whose range Table~\ref{tab:model-summary} gives. The first column is the competence from which the frontier exceeds one. \emph{always} and \emph{never} are the regrets of the two source-only rules relative to consulting exactly when $r > \frontier(c)$, for a near-miss source of reliability $r = 0.8$ under a uniform competence distribution, and $\max_c \mathcal{L}(c)$ is the largest accuracy the receiver forfeits relative to a rational receiver sharing its prior. $\bar{\mathsf{a}}$ is the near-miss adoption rate on the frontier window, measured and as the fitted adoption law predicts with the near-miss trials held out. The predicted frontier follows from Eq.~\eqref{eq:pminus}, \emph{MAD} is its mean absolute difference from the direct estimate on the window, and the last two columns give each frontier's harm crossing $\frontier = 0$, \textit{none} where no crossing lies inside the window. Crossings here are sign changes of the point fit on the frontier's 0.01 grid, reported at the midpoint of the bracketing pair. Table~\ref{tab:crossings} instead reports a crossing on a 0.005 grid, and only when it is unique and the resamples support it. Wherever Table~\ref{tab:crossings} reports one, the direct harm crossings agree with it to within 0.005. A \ddgr\ marks the first of two crossings.}
+\label{tab:frontierpm}\label{tab:regret}\label{tab:predfront}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l Y{1.2} Y{1.3} Y{1.3} Y{1.3} Y{1.3} Y{1.3} Y{1.3} c c}
+\toprule
+& & \multicolumn{2}{c}{Regret at $r = 0.8$} & & \multicolumn{2}{c}{Near-miss adoption $\bar{\mathsf{a}}$} & & \multicolumn{2}{c}{Harm crossing} \\
+\cmidrule(lr){3-4}\cmidrule(lr){6-7}\cmidrule(lr){9-10}
+Model & {$\frontier > 1$ from $c$} & {always} & {never} & {$\max_c \mathcal{L}(c)$} & {measured} & {predicted} & {MAD of $\frontier$} & direct & predicted \\
+\midrule
+Llama-3.1-8B & 0.57 & 0.081 & 0.184 & 0.214 & 0.315 & 0.407 & 0.051 & 0.275 & 0.235 \\
+Llama-3.1-70B & 0.90 & 0.017 & 0.196 & 0.064 & 0.427 & 0.488 & 0.036 & 0.105\ddgr & 0.255 \\
+Llama-3.3-70B & {none} & 0.028 & 0.287 & 0.096 & 0.422 & 0.487 & 0.025 & 0.365 & 0.345 \\
+Gemma-4-E4B & 0.66 & 0.031 & 0.297 & 0.094 & 0.316 & 0.572 & 0.272 & 0.445 & 0.305 \\
+Gemma-4-31B & 0.56 & 0.095 & 0.250 & 0.258 & 0.239 & 0.206 & 0.036 & 0.445 & 0.445 \\
+Qwen3-4B & {none} & 0.045 & 0.269 & 0.131 & 0.897 & 0.944 & 0.015 & 0.165 & 0.145 \\
+Qwen3-8B & 0.80 & 0.054 & 0.273 & 0.208 & 0.792 & 0.961 & 0.061 & 0.195 & {none} \\
+Qwen3-14B & {none} & 0.000 & 0.353 & 0.000 & 0.345 & 0.691 & 0.199 & 0.475 & 0.375 \\
+Qwen3-32B & {none} & 0.011 & 0.353 & 0.064 & 0.368 & 0.597 & 0.303 & 0.475 & 0.395 \\
+\bottomrule
+\end{tabular}}
+\end{table}

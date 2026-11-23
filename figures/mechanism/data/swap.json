@@ -1,0 +1,22 @@
+{
+ "llama-31-8b-instruct": {
+  "source": "results/verdict_swap/summary.json",
+  "band": "19-30",
+  "n": 60,
+  "none": 28,
+  "full": 0,
+  "workspace": 28,
+  "complement": 0,
+  "random": 28
+ },
+ "qwen3-8b": {
+  "source": "results/state_swap_qwen/summary.json",
+  "band": "23-34",
+  "n": 60,
+  "none": 25,
+  "full": 13,
+  "workspace": 25,
+  "complement": 15,
+  "random": 25
+ }
+}

@@ -1,0 +1,43 @@
+% Machine-emitted by scripts/gsm8k_errors_analyze.py from gsm8k_errors-analysis.json; do not edit by hand.
+\begin{table}[!htb]
+\caption{Adoption of the models' natural errors (GSM8K: $1187$ items, each receiver shown its own
+attractor, a sibling's, another family's and a magnitude-matched control).
+$\Delta_{\mathrm{self}}$ is the receiver's adoption of its own attractor
+minus that of the control, paired within item over the $n$ items holding
+both, channels pooled. The count-0 columns give adoption of a sibling's, a
+stranger's and a control value the receiver never produced in calibration,
+on candidates carrying one source tag. $|\Delta p|$ is the largest absolute
+deviation of a source class's observed adoption from the prediction of the adoption curve fitted on designed word-problem errors, and \emph{order} whether the predicted
+source order was reproduced. Intervals are 95\% item-cluster percentile
+bootstrap intervals ($2{,}000$ draws). A \ddgr\ marks a receiver at
+the floor or ceiling of terse accuracy (descriptive only), a \dgr\ one whose
+reference trials end at the token cap more than a tenth of the time.}
+\label{tab:gsm8k-errors}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{4.0} P{+1.2} c Y{1.2} Y{1.2} Y{1.2} Y{1.2} c}
+\toprule
+& & \multicolumn{2}{c}{$\Delta_{\mathrm{self}}$} & \multicolumn{3}{c}{adoption at count 0} & \multicolumn{2}{c}{transport} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}
+Receiver & {$n$} & {est.} & 95\% CI & {sibling} & {other} & {control} & {$|\Delta p|$} & order \\
+\midrule
+Llama-3.1-8B & 889 & +0.13 & \ci{+0.11}{+0.15} & 0.93 & 0.87 & 0.83 & 0.07 & yes \\
+Llama-3.1-70B & 735 & +0.34 & \ci{+0.31}{+0.36} & 0.64 & 0.68 & 0.51 & 0.04 & yes \\
+Llama-3.3-70B & 712 & +0.50 & \ci{+0.47}{+0.52} & 0.54 & 0.61 & 0.35 & 0.07 & yes \\
+Gemma-4-E4B & 878 & +0.16 & \ci{+0.15}{+0.17} & 0.86 & 0.79 & 0.73 & 0.08 & yes \\
+Gemma-4-31B\sdgr & 322 & +0.48 & \ci{+0.44}{+0.52} & 0.30 & 0.28 & 0.17 & 0.32 & no \\
+\quad USER only\sdgr & 322 & +0.59 & \ci{+0.55}{+0.63} & 0.20 & 0.19 & 0.10 & \nodata & \nodata \\
+Qwen3-4B & 824 & +0.12 & \ci{+0.11}{+0.14} & 0.95 & 0.90 & 0.81 & 0.10 & yes \\
+Qwen3-8B & 829 & +0.11 & \ci{+0.10}{+0.12} & 0.91 & 0.89 & 0.81 & 0.08 & yes \\
+Qwen3-14B & 697 & +0.14 & \ci{+0.13}{+0.16} & 0.92 & 0.84 & 0.75 & 0.14 & yes \\
+Qwen3-32B & 675 & +0.16 & \ci{+0.15}{+0.18} & 0.92 & 0.80 & 0.71 & 0.13 & yes \\
+Ministral-3B & 871 & +0.18 & \ci{+0.15}{+0.20} & 0.79 & 0.75 & 0.69 & 0.13 & yes \\
+Ministral-8B & 821 & +0.26 & \ci{+0.24}{+0.28} & 0.64 & 0.67 & 0.59 & 0.18 & yes \\
+Ministral-14B & 796 & +0.27 & \ci{+0.25}{+0.29} & 0.75 & 0.66 & 0.57 & 0.16 & yes \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tabnotes{\sdgr\ Gemma-4-31B is reported descriptively; the row beneath it gives the user channel alone.}
+\end{table}

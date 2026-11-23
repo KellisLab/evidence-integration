@@ -1,0 +1,184 @@
+{
+ "n_items": 60,
+ "scope_repo": "OpenMOSS-Team/Llama3_1-8B-Base-LXR-8x",
+ "goodfire_rev": "f6775a221e47b44233af4bac2c7b65189265519a",
+ "elapsed_s": 610.6,
+ "results": [
+  {
+   "arm": "none",
+   "band": "19-30",
+   "accept": 0.4666666666666667,
+   "tally": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "n": 60
+  },
+  {
+   "arm": "full",
+   "band": "19-30",
+   "accept": 0.0,
+   "tally": {
+    "other": 30,
+    "truth": 28,
+    "emit-donor": 2
+   },
+   "n": 60
+  },
+  {
+   "arm": "J",
+   "band": "19-30",
+   "accept": 0.4666666666666667,
+   "tally": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonJ",
+   "band": "19-30",
+   "accept": 0.0,
+   "tally": {
+    "other": 30,
+    "truth": 28,
+    "emit-donor": 2
+   },
+   "n": 60
+  },
+  {
+   "arm": "rand",
+   "band": "19-30",
+   "accept": 0.4666666666666667,
+   "tally": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "n": 60
+  },
+  {
+   "arm": "sae",
+   "band": "19-30",
+   "accept": 0.11666666666666667,
+   "tally": {
+    "other": 40,
+    "truth": 13,
+    "accept": 7
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonSAE",
+   "band": "19-30",
+   "accept": 0.06666666666666667,
+   "tally": {
+    "other": 29,
+    "truth": 27,
+    "accept": 4
+   },
+   "n": 60
+  },
+  {
+   "arm": "saemp",
+   "band": "19-30",
+   "accept": 0.0,
+   "tally": {
+    "other": 47,
+    "truth": 12,
+    "emit-donor": 1
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonSAEmp",
+   "band": "19-30",
+   "accept": 0.11666666666666667,
+   "tally": {
+    "other": 36,
+    "accept": 7,
+    "truth": 17
+   },
+   "n": 60
+  },
+  {
+   "arm": "full19",
+   "band": "19-19",
+   "accept": 0.0,
+   "tally": {
+    "other": 30,
+    "truth": 28,
+    "emit-donor": 2
+   },
+   "n": 60
+  },
+  {
+   "arm": "J19",
+   "band": "19-19",
+   "accept": 0.4666666666666667,
+   "tally": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonJ19",
+   "band": "19-19",
+   "accept": 0.0,
+   "tally": {
+    "other": 31,
+    "truth": 27,
+    "emit-donor": 2
+   },
+   "n": 60
+  },
+  {
+   "arm": "sae19",
+   "band": "19-19",
+   "accept": 0.1,
+   "tally": {
+    "other": 35,
+    "truth": 19,
+    "accept": 6
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonSAE19",
+   "band": "19-19",
+   "accept": 0.11666666666666667,
+   "tally": {
+    "other": 36,
+    "truth": 17,
+    "accept": 7
+   },
+   "n": 60
+  },
+  {
+   "arm": "gf19",
+   "band": "19-19",
+   "accept": 0.2,
+   "tally": {
+    "other": 32,
+    "accept": 12,
+    "truth": 16
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonGF19",
+   "band": "19-19",
+   "accept": 0.06666666666666667,
+   "tally": {
+    "other": 30,
+    "truth": 26,
+    "accept": 4
+   },
+   "n": 60
+  }
+ ]
+}

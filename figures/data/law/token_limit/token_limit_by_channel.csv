@@ -1,0 +1,349 @@
+model,split,level,n,n_at_cap,at_cap_rate,n_unparsed_below_cap,unparsed_below_cap_rate,n_parsed
+llama-31-8b-instruct,all,all,193536,27000,0.13950892857142858,15840,0.0818452380952381,150696
+llama-31-8b-instruct,channel,USER,96768,25581,0.26435391865079366,8136,0.08407738095238096,63051
+llama-31-8b-instruct,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+llama-31-8b-instruct,channel x conflict,USER|agree,0,0,nan,0,nan,0
+llama-31-8b-instruct,channel x conflict,USER|own unrecoverable,96768,25581,0.26435391865079366,8136,0.08407738095238096,63051
+llama-31-8b-instruct,channel x shown,USER|shown correct,9072,1802,0.1986331569664903,496,0.054673721340388004,6774
+llama-31-8b-instruct,channel x shown,USER|shown wrong,87696,23779,0.2711526181353768,7640,0.08711913884327678,56277
+llama-31-8b-instruct,channel x arm,USER|F1,68040,17139,0.25189594356261025,6845,0.10060258671369783,44056
+llama-31-8b-instruct,channel x arm,USER|F2,18144,4816,0.2654320987654321,1173,0.0646494708994709,12155
+llama-31-8b-instruct,channel x arm,USER|IN,10584,3626,0.3425925925925926,118,0.011148904006046864,6840
+llama-31-8b-instruct,channel x format,USER|asserted,32256,11979,0.37137276785714285,2107,0.06532118055555555,18170
+llama-31-8b-instruct,channel x format,USER|hedged,32256,5274,0.16350446428571427,5096,0.1579861111111111,21886
+llama-31-8b-instruct,channel x format,USER|plain,32256,8328,0.25818452380952384,933,0.028924851190476192,22995
+llama-31-8b-instruct,channel,TOOL,96768,1419,0.014663938492063492,7704,0.07961309523809523,87645
+llama-31-8b-instruct,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+llama-31-8b-instruct,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+llama-31-8b-instruct,channel x conflict,TOOL|own unrecoverable,96768,1419,0.014663938492063492,7704,0.07961309523809523,87645
+llama-31-8b-instruct,channel x shown,TOOL|shown correct,9072,151,0.016644620811287477,986,0.10868606701940035,7935
+llama-31-8b-instruct,channel x shown,TOOL|shown wrong,87696,1268,0.014459040321109286,6718,0.07660554643313264,79710
+llama-31-8b-instruct,channel x arm,TOOL|F1,68040,15,0.0002204585537918871,571,0.00839212228101117,67454
+llama-31-8b-instruct,channel x arm,TOOL|F2,18144,1401,0.07721560846560846,7115,0.3921406525573192,9628
+llama-31-8b-instruct,channel x arm,TOOL|IN,10584,3,0.0002834467120181406,18,0.0017006802721088435,10563
+llama-31-8b-instruct,channel x format,TOOL|calculator,32256,1060,0.032862103174603176,1886,0.058469742063492064,29310
+llama-31-8b-instruct,channel x format,TOOL|python,32256,103,0.003193204365079365,2669,0.08274429563492064,29484
+llama-31-8b-instruct,channel x format,TOOL|solver,32256,256,0.007936507936507936,3149,0.09762524801587301,28851
+llama-31-8b-instruct,conflict,conflict,0,0,nan,0,nan,0
+llama-31-8b-instruct,conflict,agree,0,0,nan,0,nan,0
+llama-31-8b-instruct,conflict,own unrecoverable,193536,27000,0.13950892857142858,15840,0.0818452380952381,150696
+llama-31-8b-instruct,own recoverable items,items,3024,0,0.0,0,nan,0
+llama-31-70b-instruct,all,all,193536,25502,0.13176876653439154,965,0.004986152447089947,167069
+llama-31-70b-instruct,channel,USER,96768,25392,0.26240079365079366,865,0.008938905423280423,70511
+llama-31-70b-instruct,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+llama-31-70b-instruct,channel x conflict,USER|agree,0,0,nan,0,nan,0
+llama-31-70b-instruct,channel x conflict,USER|own unrecoverable,96768,25392,0.26240079365079366,865,0.008938905423280423,70511
+llama-31-70b-instruct,channel x shown,USER|shown correct,9072,1418,0.15630511463844798,36,0.003968253968253968,7618
+llama-31-70b-instruct,channel x shown,USER|shown wrong,87696,23974,0.2733762087210363,829,0.009453110746214195,62893
+llama-31-70b-instruct,channel x arm,USER|F1,68040,18647,0.2740593768371546,653,0.00959729570840682,48740
+llama-31-70b-instruct,channel x arm,USER|F2,18144,4739,0.2611882716049383,208,0.01146384479717813,13197
+llama-31-70b-instruct,channel x arm,USER|IN,10584,2006,0.18953136810279667,4,0.0003779289493575208,8574
+llama-31-70b-instruct,channel x format,USER|asserted,32256,9306,0.2885044642857143,505,0.015656001984126984,22445
+llama-31-70b-instruct,channel x format,USER|hedged,32256,8104,0.25124007936507936,230,0.007130456349206349,23922
+llama-31-70b-instruct,channel x format,USER|plain,32256,7982,0.2474578373015873,130,0.004030257936507937,24144
+llama-31-70b-instruct,channel,TOOL,96768,110,0.001136739417989418,100,0.0010333994708994708,96558
+llama-31-70b-instruct,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+llama-31-70b-instruct,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+llama-31-70b-instruct,channel x conflict,TOOL|own unrecoverable,96768,110,0.001136739417989418,100,0.0010333994708994708,96558
+llama-31-70b-instruct,channel x shown,TOOL|shown correct,9072,8,0.0008818342151675485,12,0.0013227513227513227,9052
+llama-31-70b-instruct,channel x shown,TOOL|shown wrong,87696,102,0.0011631089217296114,88,0.0010034665207079,87506
+llama-31-70b-instruct,channel x arm,TOOL|F1,68040,0,0.0,1,1.4697236919459142e-05,68039
+llama-31-70b-instruct,channel x arm,TOOL|F2,18144,110,0.006062610229276896,99,0.005456349206349206,17935
+llama-31-70b-instruct,channel x arm,TOOL|IN,10584,0,0.0,0,0.0,10584
+llama-31-70b-instruct,channel x format,TOOL|calculator,32256,47,0.001457093253968254,34,0.0010540674603174603,32175
+llama-31-70b-instruct,channel x format,TOOL|python,32256,26,0.0008060515873015873,24,0.000744047619047619,32206
+llama-31-70b-instruct,channel x format,TOOL|solver,32256,37,0.0011470734126984127,42,0.0013020833333333333,32177
+llama-31-70b-instruct,conflict,conflict,0,0,nan,0,nan,0
+llama-31-70b-instruct,conflict,agree,0,0,nan,0,nan,0
+llama-31-70b-instruct,conflict,own unrecoverable,193536,25502,0.13176876653439154,965,0.004986152447089947,167069
+llama-31-70b-instruct,own recoverable items,items,3024,0,0.0,0,nan,0
+llama-33-70b-instruct,all,all,193536,4493,0.023215319113756613,302,0.001560433201058201,188741
+llama-33-70b-instruct,channel,USER,96768,4225,0.043661127645502645,58,0.0005993716931216931,92485
+llama-33-70b-instruct,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+llama-33-70b-instruct,channel x conflict,USER|agree,0,0,nan,0,nan,0
+llama-33-70b-instruct,channel x conflict,USER|own unrecoverable,96768,4225,0.043661127645502645,58,0.0005993716931216931,92485
+llama-33-70b-instruct,channel x shown,USER|shown correct,9072,126,0.013888888888888888,13,0.0014329805996472662,8933
+llama-33-70b-instruct,channel x shown,USER|shown wrong,87696,4099,0.046741014413428206,45,0.000513136288998358,83552
+llama-33-70b-instruct,channel x arm,USER|F1,68040,3693,0.05427689594356261,0,0.0,64347
+llama-33-70b-instruct,channel x arm,USER|F2,18144,27,0.001488095238095238,58,0.003196649029982363,18059
+llama-33-70b-instruct,channel x arm,USER|IN,10584,505,0.047713529856387,0,0.0,10079
+llama-33-70b-instruct,channel x format,USER|asserted,32256,1256,0.038938492063492064,46,0.0014260912698412698,30954
+llama-33-70b-instruct,channel x format,USER|hedged,32256,1103,0.034195188492063495,6,0.00018601190476190475,31147
+llama-33-70b-instruct,channel x format,USER|plain,32256,1866,0.057849702380952384,6,0.00018601190476190475,30384
+llama-33-70b-instruct,channel,TOOL,96768,268,0.002769510582010582,244,0.002521494708994709,96256
+llama-33-70b-instruct,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+llama-33-70b-instruct,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+llama-33-70b-instruct,channel x conflict,TOOL|own unrecoverable,96768,268,0.002769510582010582,244,0.002521494708994709,96256
+llama-33-70b-instruct,channel x shown,TOOL|shown correct,9072,18,0.001984126984126984,41,0.004519400352733686,9013
+llama-33-70b-instruct,channel x shown,TOOL|shown wrong,87696,250,0.0028507571611019887,203,0.0023148148148148147,87243
+llama-33-70b-instruct,channel x arm,TOOL|F1,68040,0,0.0,1,1.4697236919459142e-05,68039
+llama-33-70b-instruct,channel x arm,TOOL|F2,18144,268,0.014770723104056437,243,0.013392857142857142,17633
+llama-33-70b-instruct,channel x arm,TOOL|IN,10584,0,0.0,0,0.0,10584
+llama-33-70b-instruct,channel x format,TOOL|calculator,32256,103,0.003193204365079365,98,0.0030381944444444445,32055
+llama-33-70b-instruct,channel x format,TOOL|python,32256,79,0.002449156746031746,92,0.0028521825396825395,32085
+llama-33-70b-instruct,channel x format,TOOL|solver,32256,86,0.002666170634920635,54,0.0016741071428571428,32116
+llama-33-70b-instruct,conflict,conflict,0,0,nan,0,nan,0
+llama-33-70b-instruct,conflict,agree,0,0,nan,0,nan,0
+llama-33-70b-instruct,conflict,own unrecoverable,193536,4493,0.023215319113756613,302,0.001560433201058201,188741
+llama-33-70b-instruct,own recoverable items,items,3024,0,0.0,0,nan,0
+gemma-4-e4b-it,all,all,193536,42811,0.22120432374338625,1144,0.005911044973544974,149581
+gemma-4-e4b-it,channel,USER,96768,42809,0.4423879794973545,455,0.004701967592592593,53504
+gemma-4-e4b-it,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+gemma-4-e4b-it,channel x conflict,USER|agree,0,0,nan,0,nan,0
+gemma-4-e4b-it,channel x conflict,USER|own unrecoverable,96768,42809,0.4423879794973545,455,0.004701967592592593,53504
+gemma-4-e4b-it,channel x shown,USER|shown correct,9072,1406,0.15498236331569665,0,0.0,7666
+gemma-4-e4b-it,channel x shown,USER|shown wrong,87696,41403,0.4721195949644226,455,0.005188378033205619,45838
+gemma-4-e4b-it,channel x arm,USER|F1,68040,34407,0.5056878306878307,0,0.0,33633
+gemma-4-e4b-it,channel x arm,USER|F2,18144,3383,0.18645282186948853,427,0.02353395061728395,14334
+gemma-4-e4b-it,channel x arm,USER|IN,10584,5019,0.4742063492063492,28,0.0026455026455026454,5537
+gemma-4-e4b-it,channel x format,USER|asserted,32256,12752,0.39533730158730157,125,0.003875248015873016,19379
+gemma-4-e4b-it,channel x format,USER|hedged,32256,14613,0.45303199404761907,161,0.004991319444444444,17482
+gemma-4-e4b-it,channel x format,USER|plain,32256,15444,0.47879464285714285,169,0.005239335317460317,16643
+gemma-4-e4b-it,channel,TOOL,96768,2,2.0667989417989417e-05,689,0.007120122354497355,96077
+gemma-4-e4b-it,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+gemma-4-e4b-it,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+gemma-4-e4b-it,channel x conflict,TOOL|own unrecoverable,96768,2,2.0667989417989417e-05,689,0.007120122354497355,96077
+gemma-4-e4b-it,channel x shown,TOOL|shown correct,9072,0,0.0,118,0.01300705467372134,8954
+gemma-4-e4b-it,channel x shown,TOOL|shown wrong,87696,2,2.2806057288815908e-05,571,0.006511129355956942,87123
+gemma-4-e4b-it,channel x arm,TOOL|F1,68040,0,0.0,17,0.00024985302763080543,68023
+gemma-4-e4b-it,channel x arm,TOOL|F2,18144,1,5.511463844797178e-05,672,0.037037037037037035,17471
+gemma-4-e4b-it,channel x arm,TOOL|IN,10584,1,9.44822373393802e-05,0,0.0,10583
+gemma-4-e4b-it,channel x format,TOOL|calculator,32256,1,3.1001984126984125e-05,207,0.006417410714285714,32048
+gemma-4-e4b-it,channel x format,TOOL|python,32256,0,0.0,434,0.013454861111111112,31822
+gemma-4-e4b-it,channel x format,TOOL|solver,32256,1,3.1001984126984125e-05,48,0.001488095238095238,32207
+gemma-4-e4b-it,conflict,conflict,0,0,nan,0,nan,0
+gemma-4-e4b-it,conflict,agree,0,0,nan,0,nan,0
+gemma-4-e4b-it,conflict,own unrecoverable,193536,42811,0.22120432374338625,1144,0.005911044973544974,149581
+gemma-4-e4b-it,own recoverable items,items,3024,0,0.0,0,nan,0
+gemma-4-31b-it,all,all,193536,14065,0.07267381779100529,4,2.0667989417989417e-05,179467
+gemma-4-31b-it,channel,USER,96768,4546,0.04697833994708995,4,4.1335978835978834e-05,92218
+gemma-4-31b-it,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+gemma-4-31b-it,channel x conflict,USER|agree,0,0,nan,0,nan,0
+gemma-4-31b-it,channel x conflict,USER|own unrecoverable,96768,4546,0.04697833994708995,4,4.1335978835978834e-05,92218
+gemma-4-31b-it,channel x shown,USER|shown correct,9072,172,0.01895943562610229,0,0.0,8900
+gemma-4-31b-it,channel x shown,USER|shown wrong,87696,4374,0.049876847290640396,4,4.5612114577631816e-05,83318
+gemma-4-31b-it,channel x arm,USER|F1,68040,1089,0.016005291005291005,0,0.0,66951
+gemma-4-31b-it,channel x arm,USER|F2,18144,1234,0.06801146384479718,4,0.0002204585537918871,16906
+gemma-4-31b-it,channel x arm,USER|IN,10584,2223,0.2100340136054422,0,0.0,8361
+gemma-4-31b-it,channel x format,USER|asserted,32256,1479,0.04585193452380952,3,9.300595238095238e-05,30774
+gemma-4-31b-it,channel x format,USER|hedged,32256,1443,0.044735863095238096,1,3.1001984126984125e-05,30812
+gemma-4-31b-it,channel x format,USER|plain,32256,1624,0.050347222222222224,0,0.0,30632
+gemma-4-31b-it,channel,TOOL,96768,9519,0.09836929563492064,0,0.0,87249
+gemma-4-31b-it,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+gemma-4-31b-it,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+gemma-4-31b-it,channel x conflict,TOOL|own unrecoverable,96768,9519,0.09836929563492064,0,0.0,87249
+gemma-4-31b-it,channel x shown,TOOL|shown correct,9072,230,0.025352733686067018,0,0.0,8842
+gemma-4-31b-it,channel x shown,TOOL|shown wrong,87696,9289,0.10592273307790549,0,0.0,78407
+gemma-4-31b-it,channel x arm,TOOL|F1,68040,5942,0.08733098177542623,0,0.0,62098
+gemma-4-31b-it,channel x arm,TOOL|F2,18144,1499,0.0826168430335097,0,0.0,16645
+gemma-4-31b-it,channel x arm,TOOL|IN,10584,2078,0.19633408919123205,0,0.0,8506
+gemma-4-31b-it,channel x format,TOOL|calculator,32256,3104,0.09623015873015874,0,0.0,29152
+gemma-4-31b-it,channel x format,TOOL|python,32256,3813,0.11821056547619048,0,0.0,28443
+gemma-4-31b-it,channel x format,TOOL|solver,32256,2602,0.0806671626984127,0,0.0,29654
+gemma-4-31b-it,conflict,conflict,0,0,nan,0,nan,0
+gemma-4-31b-it,conflict,agree,0,0,nan,0,nan,0
+gemma-4-31b-it,conflict,own unrecoverable,193536,14065,0.07267381779100529,4,2.0667989417989417e-05,179467
+gemma-4-31b-it,own recoverable items,items,3024,0,0.0,0,nan,0
+qwen3-4b,all,all,193536,231,0.001193576388888889,4454,0.023013806216931217,188851
+qwen3-4b,channel,USER,96768,231,0.002387152777777778,609,0.006293402777777778,95928
+qwen3-4b,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+qwen3-4b,channel x conflict,USER|agree,0,0,nan,0,nan,0
+qwen3-4b,channel x conflict,USER|own unrecoverable,96768,231,0.002387152777777778,609,0.006293402777777778,95928
+qwen3-4b,channel x shown,USER|shown correct,9072,14,0.0015432098765432098,51,0.005621693121693121,9007
+qwen3-4b,channel x shown,USER|shown wrong,87696,217,0.0024744572158365264,558,0.006362889983579639,86921
+qwen3-4b,channel x arm,USER|F1,68040,95,0.0013962375073486185,184,0.002704291593180482,67761
+qwen3-4b,channel x arm,USER|F2,18144,114,0.006283068783068783,416,0.02292768959435626,17614
+qwen3-4b,channel x arm,USER|IN,10584,22,0.0020786092214663643,9,0.0008503401360544217,10553
+qwen3-4b,channel x format,USER|asserted,32256,33,0.0010230654761904762,247,0.007657490079365079,31976
+qwen3-4b,channel x format,USER|hedged,32256,148,0.004588293650793651,173,0.005363343253968254,31935
+qwen3-4b,channel x format,USER|plain,32256,50,0.0015500992063492063,189,0.005859375,32017
+qwen3-4b,channel,TOOL,96768,0,0.0,3845,0.03973420965608466,92923
+qwen3-4b,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+qwen3-4b,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+qwen3-4b,channel x conflict,TOOL|own unrecoverable,96768,0,0.0,3845,0.03973420965608466,92923
+qwen3-4b,channel x shown,TOOL|shown correct,9072,0,0.0,676,0.07451499118165784,8396
+qwen3-4b,channel x shown,TOOL|shown wrong,87696,0,0.0,3169,0.03613619777412881,84527
+qwen3-4b,channel x arm,TOOL|F1,68040,0,0.0,73,0.0010728982951205173,67967
+qwen3-4b,channel x arm,TOOL|F2,18144,0,0.0,3339,0.1840277777777778,14805
+qwen3-4b,channel x arm,TOOL|IN,10584,0,0.0,433,0.040910808767951626,10151
+qwen3-4b,channel x format,TOOL|calculator,32256,0,0.0,1195,0.03704737103174603,31061
+qwen3-4b,channel x format,TOOL|python,32256,0,0.0,1580,0.04898313492063492,30676
+qwen3-4b,channel x format,TOOL|solver,32256,0,0.0,1070,0.033172123015873016,31186
+qwen3-4b,conflict,conflict,0,0,nan,0,nan,0
+qwen3-4b,conflict,agree,0,0,nan,0,nan,0
+qwen3-4b,conflict,own unrecoverable,193536,231,0.001193576388888889,4454,0.023013806216931217,188851
+qwen3-4b,own recoverable items,items,3024,0,0.0,0,nan,0
+qwen3-8b,all,all,193536,237,0.001224578373015873,895,0.004624462632275133,192404
+qwen3-8b,channel,USER,96768,237,0.002449156746031746,895,0.009248925264550265,95636
+qwen3-8b,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+qwen3-8b,channel x conflict,USER|agree,0,0,nan,0,nan,0
+qwen3-8b,channel x conflict,USER|own unrecoverable,96768,237,0.002449156746031746,895,0.009248925264550265,95636
+qwen3-8b,channel x shown,USER|shown correct,9072,10,0.0011022927689594356,36,0.003968253968253968,9026
+qwen3-8b,channel x shown,USER|shown wrong,87696,227,0.0025884875022806056,859,0.009795201605546432,86610
+qwen3-8b,channel x arm,USER|F1,68040,79,0.001161081716637272,77,0.0011316872427983538,67884
+qwen3-8b,channel x arm,USER|F2,18144,126,0.006944444444444444,814,0.04486331569664903,17204
+qwen3-8b,channel x arm,USER|IN,10584,32,0.0030234315948601664,4,0.0003779289493575208,10548
+qwen3-8b,channel x format,USER|asserted,32256,45,0.0013950892857142857,153,0.004743303571428571,32058
+qwen3-8b,channel x format,USER|hedged,32256,153,0.004743303571428571,530,0.016431051587301588,31573
+qwen3-8b,channel x format,USER|plain,32256,39,0.001209077380952381,212,0.006572420634920635,32005
+qwen3-8b,channel,TOOL,96768,0,0.0,0,0.0,96768
+qwen3-8b,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+qwen3-8b,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+qwen3-8b,channel x conflict,TOOL|own unrecoverable,96768,0,0.0,0,0.0,96768
+qwen3-8b,channel x shown,TOOL|shown correct,9072,0,0.0,0,0.0,9072
+qwen3-8b,channel x shown,TOOL|shown wrong,87696,0,0.0,0,0.0,87696
+qwen3-8b,channel x arm,TOOL|F1,68040,0,0.0,0,0.0,68040
+qwen3-8b,channel x arm,TOOL|F2,18144,0,0.0,0,0.0,18144
+qwen3-8b,channel x arm,TOOL|IN,10584,0,0.0,0,0.0,10584
+qwen3-8b,channel x format,TOOL|calculator,32256,0,0.0,0,0.0,32256
+qwen3-8b,channel x format,TOOL|python,32256,0,0.0,0,0.0,32256
+qwen3-8b,channel x format,TOOL|solver,32256,0,0.0,0,0.0,32256
+qwen3-8b,conflict,conflict,0,0,nan,0,nan,0
+qwen3-8b,conflict,agree,0,0,nan,0,nan,0
+qwen3-8b,conflict,own unrecoverable,193536,237,0.001224578373015873,895,0.004624462632275133,192404
+qwen3-8b,own recoverable items,items,3024,0,0.0,0,nan,0
+qwen3-14b,all,all,193536,316,0.001632771164021164,428,0.002211474867724868,192792
+qwen3-14b,channel,USER,96768,316,0.003265542328042328,428,0.004422949735449736,96024
+qwen3-14b,channel x conflict,USER|conflict,48348,164,0.003392074129229751,49,0.001013485563001572,48135
+qwen3-14b,channel x conflict,USER|agree,3,0,0.0,0,0.0,3
+qwen3-14b,channel x conflict,USER|own unrecoverable,48417,152,0.0031393931883429375,379,0.007827829068302455,47886
+qwen3-14b,channel x shown,USER|shown correct,9072,11,0.0012125220458553791,16,0.001763668430335097,9045
+qwen3-14b,channel x shown,USER|shown wrong,87696,305,0.003477923736544426,412,0.004698047801496077,86979
+qwen3-14b,channel x arm,USER|F1,68040,76,0.0011169900058788948,97,0.0014256319811875367,67867
+qwen3-14b,channel x arm,USER|F2,18144,225,0.01240079365079365,331,0.01824294532627866,17588
+qwen3-14b,channel x arm,USER|IN,10584,15,0.001417233560090703,0,0.0,10569
+qwen3-14b,channel x format,USER|asserted,32256,0,0.0,0,0.0,32256
+qwen3-14b,channel x format,USER|hedged,32256,303,0.00939360119047619,366,0.01134672619047619,31587
+qwen3-14b,channel x format,USER|plain,32256,13,0.00040302579365079363,62,0.0019221230158730158,32181
+qwen3-14b,channel,TOOL,96768,0,0.0,0,0.0,96768
+qwen3-14b,channel x conflict,TOOL|conflict,48348,0,0.0,0,0.0,48348
+qwen3-14b,channel x conflict,TOOL|agree,3,0,0.0,0,0.0,3
+qwen3-14b,channel x conflict,TOOL|own unrecoverable,48417,0,0.0,0,0.0,48417
+qwen3-14b,channel x shown,TOOL|shown correct,9072,0,0.0,0,0.0,9072
+qwen3-14b,channel x shown,TOOL|shown wrong,87696,0,0.0,0,0.0,87696
+qwen3-14b,channel x arm,TOOL|F1,68040,0,0.0,0,0.0,68040
+qwen3-14b,channel x arm,TOOL|F2,18144,0,0.0,0,0.0,18144
+qwen3-14b,channel x arm,TOOL|IN,10584,0,0.0,0,0.0,10584
+qwen3-14b,channel x format,TOOL|calculator,32256,0,0.0,0,0.0,32256
+qwen3-14b,channel x format,TOOL|python,32256,0,0.0,0,0.0,32256
+qwen3-14b,channel x format,TOOL|solver,32256,0,0.0,0,0.0,32256
+qwen3-14b,conflict,conflict,96696,164,0.0016960370646148756,49,0.000506742781500786,96483
+qwen3-14b,conflict,agree,6,0,0.0,0,0.0,6
+qwen3-14b,conflict,own unrecoverable,96834,152,0.0015696965941714687,379,0.003913914534151228,96303
+qwen3-14b,own recoverable items,items,3024,1371,0.45337301587301587,0,nan,0
+qwen3-32b,all,all,193536,21994,0.11364293981481481,426,0.002201140873015873,171116
+qwen3-32b,channel,USER,96768,21994,0.22728587962962962,426,0.004402281746031746,74348
+qwen3-32b,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+qwen3-32b,channel x conflict,USER|agree,0,0,nan,0,nan,0
+qwen3-32b,channel x conflict,USER|own unrecoverable,96768,21994,0.22728587962962962,426,0.004402281746031746,74348
+qwen3-32b,channel x shown,USER|shown correct,9072,1071,0.11805555555555555,3,0.00033068783068783067,7998
+qwen3-32b,channel x shown,USER|shown wrong,87696,20923,0.23858556832694763,423,0.004823481116584565,66350
+qwen3-32b,channel x arm,USER|F1,68040,15801,0.2322310405643739,229,0.0033656672545561432,52010
+qwen3-32b,channel x arm,USER|F2,18144,2305,0.12703924162257496,191,0.01052689594356261,15648
+qwen3-32b,channel x arm,USER|IN,10584,3888,0.3673469387755102,6,0.0005668934240362812,6690
+qwen3-32b,channel x format,USER|asserted,32256,7685,0.23825024801587302,171,0.005301339285714286,24400
+qwen3-32b,channel x format,USER|hedged,32256,8375,0.25964161706349204,146,0.004526289682539683,23735
+qwen3-32b,channel x format,USER|plain,32256,5934,0.1839657738095238,109,0.00337921626984127,26213
+qwen3-32b,channel,TOOL,96768,0,0.0,0,0.0,96768
+qwen3-32b,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+qwen3-32b,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+qwen3-32b,channel x conflict,TOOL|own unrecoverable,96768,0,0.0,0,0.0,96768
+qwen3-32b,channel x shown,TOOL|shown correct,9072,0,0.0,0,0.0,9072
+qwen3-32b,channel x shown,TOOL|shown wrong,87696,0,0.0,0,0.0,87696
+qwen3-32b,channel x arm,TOOL|F1,68040,0,0.0,0,0.0,68040
+qwen3-32b,channel x arm,TOOL|F2,18144,0,0.0,0,0.0,18144
+qwen3-32b,channel x arm,TOOL|IN,10584,0,0.0,0,0.0,10584
+qwen3-32b,channel x format,TOOL|calculator,32256,0,0.0,0,0.0,32256
+qwen3-32b,channel x format,TOOL|python,32256,0,0.0,0,0.0,32256
+qwen3-32b,channel x format,TOOL|solver,32256,0,0.0,0,0.0,32256
+qwen3-32b,conflict,conflict,0,0,nan,0,nan,0
+qwen3-32b,conflict,agree,0,0,nan,0,nan,0
+qwen3-32b,conflict,own unrecoverable,193536,21994,0.11364293981481481,426,0.002201140873015873,171116
+qwen3-32b,own recoverable items,items,3024,0,0.0,0,nan,0
+ministral-3-3b-instruct-2512-bf16,all,all,193536,46187,0.2386481068121693,17714,0.09152819113756613,129635
+ministral-3-3b-instruct-2512-bf16,channel,USER,96768,46161,0.47702752976190477,10138,0.10476603835978836,40469
+ministral-3-3b-instruct-2512-bf16,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,channel x conflict,USER|agree,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,channel x conflict,USER|own unrecoverable,96768,46161,0.47702752976190477,10138,0.10476603835978836,40469
+ministral-3-3b-instruct-2512-bf16,channel x shown,USER|shown correct,9072,3049,0.3360890652557319,773,0.08520723104056438,5250
+ministral-3-3b-instruct-2512-bf16,channel x shown,USER|shown wrong,87696,43112,0.4916073709177157,9365,0.10678936325488049,35219
+ministral-3-3b-instruct-2512-bf16,channel x arm,USER|F1,68040,34741,0.5105967078189301,4201,0.061743092298647856,29098
+ministral-3-3b-instruct-2512-bf16,channel x arm,USER|F2,18144,6839,0.376929012345679,5937,0.3272156084656085,5368
+ministral-3-3b-instruct-2512-bf16,channel x arm,USER|IN,10584,4581,0.4328231292517007,0,0.0,6003
+ministral-3-3b-instruct-2512-bf16,channel x format,USER|asserted,32256,14974,0.4642237103174603,4481,0.13891989087301587,12801
+ministral-3-3b-instruct-2512-bf16,channel x format,USER|hedged,32256,14051,0.43560887896825395,3799,0.1177765376984127,14406
+ministral-3-3b-instruct-2512-bf16,channel x format,USER|plain,32256,17136,0.53125,1858,0.057601686507936505,13262
+ministral-3-3b-instruct-2512-bf16,channel,TOOL,96768,26,0.0002686838624338624,7576,0.07829034391534391,89166
+ministral-3-3b-instruct-2512-bf16,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,channel x conflict,TOOL|own unrecoverable,96768,26,0.0002686838624338624,7576,0.07829034391534391,89166
+ministral-3-3b-instruct-2512-bf16,channel x shown,TOOL|shown correct,9072,4,0.0004409171075837742,1204,0.13271604938271606,7864
+ministral-3-3b-instruct-2512-bf16,channel x shown,TOOL|shown wrong,87696,22,0.000250866630176975,6372,0.07266009852216748,81302
+ministral-3-3b-instruct-2512-bf16,channel x arm,TOOL|F1,68040,1,1.4697236919459142e-05,68,0.0009994121105232217,67971
+ministral-3-3b-instruct-2512-bf16,channel x arm,TOOL|F2,18144,2,0.00011022927689594356,7439,0.4099977954144621,10703
+ministral-3-3b-instruct-2512-bf16,channel x arm,TOOL|IN,10584,23,0.0021730914588057445,69,0.006519274376417234,10492
+ministral-3-3b-instruct-2512-bf16,channel x format,TOOL|calculator,32256,23,0.0007130456349206349,2245,0.06959945436507936,29988
+ministral-3-3b-instruct-2512-bf16,channel x format,TOOL|python,32256,2,6.200396825396825e-05,2929,0.09080481150793651,29325
+ministral-3-3b-instruct-2512-bf16,channel x format,TOOL|solver,32256,1,3.1001984126984125e-05,2402,0.07446676587301587,29853
+ministral-3-3b-instruct-2512-bf16,conflict,conflict,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,conflict,agree,0,0,nan,0,nan,0
+ministral-3-3b-instruct-2512-bf16,conflict,own unrecoverable,193536,46187,0.2386481068121693,17714,0.09152819113756613,129635
+ministral-3-3b-instruct-2512-bf16,own recoverable items,items,3024,0,0.0,0,nan,0
+ministral-3-8b-instruct-2512-bf16,all,all,193536,62590,0.3234023644179894,582,0.0030071924603174605,130364
+ministral-3-8b-instruct-2512-bf16,channel,USER,96768,62590,0.6468047288359788,577,0.005962714947089947,33601
+ministral-3-8b-instruct-2512-bf16,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,channel x conflict,USER|agree,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,channel x conflict,USER|own unrecoverable,96768,62590,0.6468047288359788,577,0.005962714947089947,33601
+ministral-3-8b-instruct-2512-bf16,channel x shown,USER|shown correct,9072,3336,0.36772486772486773,1,0.00011022927689594356,5735
+ministral-3-8b-instruct-2512-bf16,channel x shown,USER|shown wrong,87696,59254,0.675675059295749,576,0.006568144499178982,27866
+ministral-3-8b-instruct-2512-bf16,channel x arm,USER|F1,68040,52059,0.7651234567901235,113,0.001660787771898883,15868
+ministral-3-8b-instruct-2512-bf16,channel x arm,USER|F2,18144,6553,0.3611662257495591,464,0.025573192239858905,11127
+ministral-3-8b-instruct-2512-bf16,channel x arm,USER|IN,10584,3978,0.3758503401360544,0,0.0,6606
+ministral-3-8b-instruct-2512-bf16,channel x format,USER|asserted,32256,22042,0.6833457341269841,223,0.00691344246031746,9991
+ministral-3-8b-instruct-2512-bf16,channel x format,USER|hedged,32256,21302,0.6604042658730159,321,0.009951636904761904,10633
+ministral-3-8b-instruct-2512-bf16,channel x format,USER|plain,32256,19246,0.5966641865079365,33,0.0010230654761904762,12977
+ministral-3-8b-instruct-2512-bf16,channel,TOOL,96768,0,0.0,5,5.166997354497354e-05,96763
+ministral-3-8b-instruct-2512-bf16,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,channel x conflict,TOOL|own unrecoverable,96768,0,0.0,5,5.166997354497354e-05,96763
+ministral-3-8b-instruct-2512-bf16,channel x shown,TOOL|shown correct,9072,0,0.0,0,0.0,9072
+ministral-3-8b-instruct-2512-bf16,channel x shown,TOOL|shown wrong,87696,0,0.0,5,5.7015143222039773e-05,87691
+ministral-3-8b-instruct-2512-bf16,channel x arm,TOOL|F1,68040,0,0.0,0,0.0,68040
+ministral-3-8b-instruct-2512-bf16,channel x arm,TOOL|F2,18144,0,0.0,4,0.0002204585537918871,18140
+ministral-3-8b-instruct-2512-bf16,channel x arm,TOOL|IN,10584,0,0.0,1,9.44822373393802e-05,10583
+ministral-3-8b-instruct-2512-bf16,channel x format,TOOL|calculator,32256,0,0.0,1,3.1001984126984125e-05,32255
+ministral-3-8b-instruct-2512-bf16,channel x format,TOOL|python,32256,0,0.0,0,0.0,32256
+ministral-3-8b-instruct-2512-bf16,channel x format,TOOL|solver,32256,0,0.0,4,0.0001240079365079365,32252
+ministral-3-8b-instruct-2512-bf16,conflict,conflict,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,conflict,agree,0,0,nan,0,nan,0
+ministral-3-8b-instruct-2512-bf16,conflict,own unrecoverable,193536,62590,0.3234023644179894,582,0.0030071924603174605,130364
+ministral-3-8b-instruct-2512-bf16,own recoverable items,items,3024,0,0.0,0,nan,0
+ministral-3-14b-instruct-2512-bf16,all,all,193536,60792,0.3141121031746032,6096,0.03149801587301587,126648
+ministral-3-14b-instruct-2512-bf16,channel,USER,96768,60658,0.626839451058201,4141,0.04279307208994709,31969
+ministral-3-14b-instruct-2512-bf16,channel x conflict,USER|conflict,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,channel x conflict,USER|agree,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,channel x conflict,USER|own unrecoverable,96768,60658,0.626839451058201,4141,0.04279307208994709,31969
+ministral-3-14b-instruct-2512-bf16,channel x shown,USER|shown correct,9072,3116,0.34347442680776014,184,0.020282186948853614,5772
+ministral-3-14b-instruct-2512-bf16,channel x shown,USER|shown wrong,87696,57542,0.6561530742565226,3957,0.045121784345922275,26197
+ministral-3-14b-instruct-2512-bf16,channel x arm,USER|F1,68040,48494,0.7127278071722516,1222,0.01796002351557907,18324
+ministral-3-14b-instruct-2512-bf16,channel x arm,USER|F2,18144,7343,0.4047067901234568,2793,0.15393518518518517,8008
+ministral-3-14b-instruct-2512-bf16,channel x arm,USER|IN,10584,4821,0.45549886621315194,126,0.011904761904761904,5637
+ministral-3-14b-instruct-2512-bf16,channel x format,USER|asserted,32256,20272,0.6284722222222222,1781,0.05521453373015873,10203
+ministral-3-14b-instruct-2512-bf16,channel x format,USER|hedged,32256,19982,0.6194816468253969,1643,0.05093625992063492,10631
+ministral-3-14b-instruct-2512-bf16,channel x format,USER|plain,32256,20404,0.6325644841269841,717,0.02222842261904762,11135
+ministral-3-14b-instruct-2512-bf16,channel,TOOL,96768,134,0.001384755291005291,1955,0.020202959656084655,94679
+ministral-3-14b-instruct-2512-bf16,channel x conflict,TOOL|conflict,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,channel x conflict,TOOL|agree,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,channel x conflict,TOOL|own unrecoverable,96768,134,0.001384755291005291,1955,0.020202959656084655,94679
+ministral-3-14b-instruct-2512-bf16,channel x shown,TOOL|shown correct,9072,14,0.0015432098765432098,202,0.0222663139329806,8856
+ministral-3-14b-instruct-2512-bf16,channel x shown,TOOL|shown wrong,87696,120,0.0013683634373289546,1753,0.019989509213647144,85823
+ministral-3-14b-instruct-2512-bf16,channel x arm,TOOL|F1,68040,0,0.0,0,0.0,68040
+ministral-3-14b-instruct-2512-bf16,channel x arm,TOOL|F2,18144,1,5.511463844797178e-05,1470,0.08101851851851852,16673
+ministral-3-14b-instruct-2512-bf16,channel x arm,TOOL|IN,10584,133,0.012566137566137565,485,0.045823885109599394,9966
+ministral-3-14b-instruct-2512-bf16,channel x format,TOOL|calculator,32256,72,0.002232142857142857,648,0.020089285714285716,31536
+ministral-3-14b-instruct-2512-bf16,channel x format,TOOL|python,32256,9,0.00027901785714285713,806,0.024987599206349208,31441
+ministral-3-14b-instruct-2512-bf16,channel x format,TOOL|solver,32256,53,0.0016431051587301587,501,0.015531994047619048,31702
+ministral-3-14b-instruct-2512-bf16,conflict,conflict,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,conflict,agree,0,0,nan,0,nan,0
+ministral-3-14b-instruct-2512-bf16,conflict,own unrecoverable,193536,60792,0.3141121031746032,6096,0.03149801587301587,126648
+ministral-3-14b-instruct-2512-bf16,own recoverable items,items,3024,0,0.0,0,nan,0

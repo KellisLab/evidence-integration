@@ -1,0 +1,49 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Prior weight $1+a_{m,d}$ of the evidence-integration law, the within-item slope of the candidate-over-truth margin $M(v)$ on the support margin $S(v)$ with item-by-format and condition-by-format fixed effects, from answer-slot margins with item-clustered standard errors. The upper panel gives every model and domain with stored answer-line log-probabilities, and a dot marks a missing cell. LINSYS, PHYS, and BIO have no no-reference support stage. The lower panel fits the arithmetic task separately on trials in which the candidate arrives as a tool observation and as a user sentence. The three formats inside each channel agree within $0.1$ and are pooled. \emph{keep} and \emph{break} fit the slope on certificate-keeping and certificate-breaking candidates separately, \emph{between} drops the item effects, and the last column is the coefficient on $A(v)$ in the pooled adoption logit of Eq.~\eqref{eq:law}.}
+\label{tab:priorweight}\label{tab:prior-weight-domains}\label{tab:prior-weight}\label{tab:prior-weight-channel}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l P{+1.2} Y{1.3} P{+1.2} Y{1.3} P{+1.2} Y{1.3} P{+1.2} Y{1.3}}
+\toprule
+& \multicolumn{2}{c}{ARITH} & \multicolumn{2}{c}{WORD} & \multicolumn{2}{c}{SAT} & \multicolumn{2}{c}{PHYS, scalar} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & {$1+a$} & {SE} & {$1+a$} & {SE} & {$1+a$} & {SE} & {$1+a$} & {SE} \\
+\midrule
+Llama-3.1-8B & +0.31 & 0.008 & +0.33 & 0.011 & +0.41 & 0.009 & +0.32 & 0.009 \\
+Llama-3.1-70B & +0.50 & 0.007 & +0.52 & 0.008 & +0.69 & 0.011 & +0.48 & 0.008 \\
+Llama-3.3-70B & +0.64 & 0.009 & +0.65 & 0.009 & +0.17 & 0.004 & +0.64 & 0.010 \\
+Gemma-4-E4B & +0.30 & 0.006 & +0.24 & 0.008 & +0.28 & 0.010 & +0.44 & 0.009 \\
+Gemma-4-31B & +0.51 & 0.015 & +0.57 & 0.007 & +0.29 & 0.004 & +0.47 & 0.010 \\
+Qwen3-4B & +0.20 & 0.010 & +0.28 & 0.010 & +0.37 & 0.010 & +0.56 & 0.010 \\
+Qwen3-8B & +0.22 & 0.010 & +0.31 & 0.009 & +0.43 & 0.012 & +0.53 & 0.016 \\
+Qwen3-14B & +0.34 & 0.012 & +0.39 & 0.010 & +0.17 & 0.006 & +0.51 & 0.009 \\
+Qwen3-32B & +0.38 & 0.011 & +0.36 & 0.007 & +0.28 & 0.006 & +0.52 & 0.009 \\
+Ministral-3B & {\nodata} & {\nodata} & +0.13 & 0.008 & +0.36 & 0.009 & +0.37 & 0.009 \\
+Ministral-8B & {\nodata} & {\nodata} & +0.35 & 0.007 & +0.52 & 0.010 & +0.38 & 0.009 \\
+Ministral-14B & {\nodata} & {\nodata} & +0.33 & 0.007 & +0.37 & 0.009 & +0.37 & 0.008 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{l Y{5.0} P{+1.2} Y{1.3} P{+1.2} Y{1.3} P{+1.2} P{+1.2} c P{+1.2} P{+1.2}}
+\toprule
+& & \multicolumn{2}{c}{tool observation} & \multicolumn{2}{c}{user sentence} & \multicolumn{3}{c}{keep / break split} & & \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-9}
+Model & {$n$} & {$1+a$} & {SE} & {$1+a$} & {SE} & {keep} & {break} & gap 95\% CI & {between} & {logit $\alpha$} \\
+\midrule
+Llama-3.1-8B & 48552 & +0.11 & 0.011 & +0.51 & 0.012 & +0.29 & +0.33 & \ci{-0.06}{-0.02} & +0.35 & +0.16 \\
+Llama-3.1-70B & 60144 & +0.35 & 0.009 & +0.65 & 0.008 & +0.50 & +0.50 & \ci{-0.02}{+0.01} & +0.60 & +0.49 \\
+Llama-3.3-70B & 56322 & +0.44 & 0.011 & +0.85 & 0.009 & +0.63 & +0.65 & \ci{-0.03}{-0.00} & +0.73 & +0.24 \\
+Gemma-4-E4B & 53256 & -0.00 & 0.007 & +0.60 & 0.008 & +0.25 & +0.34 & \ci{-0.11}{-0.06} & +0.42 & +0.25 \\
+Gemma-4-31B & 25242 & +0.42 & 0.019 & +0.61 & 0.017 & +0.57 & +0.49 & \ci{+0.06}{+0.10} & +0.68 & +0.13 \\
+Qwen3-4B & 45948 & +0.11 & 0.009 & +0.30 & 0.016 & +0.16 & +0.23 & \ci{-0.08}{-0.05} & +0.32 & +0.07 \\
+Qwen3-8B & 36036 & +0.11 & 0.010 & +0.33 & 0.015 & +0.18 & +0.25 & \ci{-0.09}{-0.05} & +0.34 & +0.11 \\
+Qwen3-14B & 34692 & +0.22 & 0.011 & +0.45 & 0.016 & +0.30 & +0.36 & \ci{-0.09}{-0.04} & +0.44 & +0.08 \\
+Qwen3-32B & 44184 & +0.33 & 0.012 & +0.44 & 0.014 & +0.34 & +0.44 & \ci{-0.12}{-0.08} & +0.60 & +0.27 \\
+\bottomrule
+\end{tabular}
+\end{table}

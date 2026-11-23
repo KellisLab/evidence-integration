@@ -1,0 +1,16 @@
+kind,key,band,queries,keys,label,value,ci_lo,ci_hi,n,note
+anchor,none,,,,no reference shown (the prior alone),-2.9046,-3.3368,-2.5108,108,"attention intact; reference level, not a knockout"
+anchor,recipient,,,,"clean, attractor shown",-0.5791,-0.8606,-0.3457,108,"attention intact; reference level, not a knockout"
+anchor,donor,,,,control shown,-6.8832,-7.7145,-6.0606,108,"attention intact; reference level, not a knockout"
+knockout,early_0_19|all_downstream|shown_value,early_0_19,all_downstream,shown_value,"layers 0-19, all downstream",-2.3599,-2.8436,-1.9168,108,
+control,early_0_19|all_downstream|random_ctrl,early_0_19,all_downstream,random_ctrl,"layers 0-19, all downstream",-0.6958,-0.9998,-0.4488,108,
+knockout,band_20_28|all_downstream|shown_value,band_20_28,all_downstream,shown_value,"layers 20-28, all downstream",-2.0098,-2.4613,-1.6123,108,
+control,band_20_28|all_downstream|random_ctrl,band_20_28,all_downstream,random_ctrl,"layers 20-28, all downstream",-0.5844,-0.856,-0.3561,108,
+knockout,all|all_downstream|shown_value,all,all_downstream,shown_value,"all layers, all downstream",-3.554,-4.1157,-3.0221,108,
+control,all|all_downstream|random_ctrl,all,all_downstream,random_ctrl,"all layers, all downstream",-0.726,-1.0296,-0.4779,108,
+knockout,early_0_19|slot_only|shown_value,early_0_19,slot_only,shown_value,"layers 0-19, answer slot only",-0.6343,-0.8836,-0.4153,108,
+control,early_0_19|slot_only|random_ctrl,early_0_19,slot_only,random_ctrl,"layers 0-19, answer slot only",-0.6881,-0.9842,-0.4461,108,
+knockout,band_20_28|slot_only|shown_value,band_20_28,slot_only,shown_value,"layers 20-28, answer slot only",-1.1795,-1.5371,-0.8638,108,
+control,band_20_28|slot_only|random_ctrl,band_20_28,slot_only,random_ctrl,"layers 20-28, answer slot only",-0.5825,-0.8537,-0.3554,108,
+knockout,all|slot_only|shown_value,all,slot_only,shown_value,"all layers, answer slot only",-1.7955,-2.2564,-1.3774,108,
+control,all|slot_only|random_ctrl,all,slot_only,random_ctrl,"all layers, answer slot only",-0.7153,-1.018,-0.4699,108,

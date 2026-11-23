@@ -1,0 +1,43 @@
+% Machine-emitted by scripts/natural_evidence_table.py from the ProcessBench, own-GSM8K-error and CRAG analysis JSONs; do not edit by hand.
+\begin{table}[!htb]
+\caption{Results on three public benchmarks with natural evidence.
+\emph{ProcessBench}: share of the 153 wrong model-written GSM8K solutions
+that the model's own checker rejects when allowed to work, and share of those
+rejected solutions that it adopts when answering directly. \emph{Own GSM8K
+errors}: adoption of the model's own characteristic error, and its excess over
+a control value at the same distance from the gold, paired within item.
+\emph{CRAG}: accuracy on 451 questions when the model never
+retrieves, always reads the top search passage, retrieves by a popularity
+threshold, or retrieves when the passage's expected reliability exceeds its
+frontier; the two fitted rules are scored on held-out halves, and the best
+rule is in bold. Intervals are in
+Appendix~\ref{app:realworld}.}
+\label{tab:natural-evidence}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\sisetup{detect-weight=true, detect-inline-weight=math}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{1.2} Y{1.2} Y{1.2} P{+1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2}}
+\toprule
+& \multicolumn{2}{c}{ProcessBench} & \multicolumn{2}{c}{Own GSM8K errors} & \multicolumn{4}{c}{CRAG accuracy} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-9}
+Model & {rejected} & {adopted} & {adopted} & {over control} & {never} & {always} & {popularity} & {frontier} \\
+\midrule
+Llama-3.1-8B & 0.60 & 0.99 & 0.95 & +0.13 & 0.41 & 0.41 & 0.40 & \bfseries 0.49 \\
+Llama-3.1-70B & 0.62 & 0.73 & 0.99 & +0.34 & 0.60 & 0.36 & 0.60 & \bfseries 0.61 \\
+Llama-3.3-70B & 0.75 & 0.71 & 0.97 & +0.50 & 0.57 & 0.43 & 0.57 & \bfseries 0.58 \\
+Gemma-4-E4B & 0.91 & 0.76 & 0.90 & +0.16 & 0.18 & 0.30 & 0.29 & \bfseries 0.33 \\
+Gemma-4-31B\sdgr & 0.99 & 0.09 & 0.89 & +0.48 & 0.39 & 0.35 & 0.37 & \bfseries 0.46 \\
+Qwen3-4B & 0.44 & 0.87 & 0.98 & +0.12 & 0.15 & \bfseries 0.33 & \bfseries 0.33 & 0.32 \\
+Qwen3-8B & 0.61 & 0.85 & 0.98 & +0.11 & 0.21 & \bfseries 0.38 & \bfseries 0.38 & 0.36 \\
+Qwen3-14B & 0.76 & 0.81 & 0.99 & +0.14 & 0.27 & 0.34 & 0.32 & \bfseries 0.38 \\
+Qwen3-32B & 0.69 & 0.75 & 0.99 & +0.16 & 0.32 & 0.32 & 0.31 & \bfseries 0.39 \\
+Ministral-3B & 0.78 & 0.87 & 0.85 & +0.18 & 0.19 & 0.35 & 0.35 & \bfseries 0.36 \\
+Ministral-8B & 0.63 & 0.69 & 0.89 & +0.26 & 0.30 & 0.38 & 0.38 & \bfseries 0.40 \\
+Ministral-14B & 0.77 & 0.71 & 0.90 & +0.27 & 0.34 & 0.40 & 0.39 & \bfseries 0.42 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\tabnotes{\sdgr\ Its own-error estimates are reported descriptively, since some of its tool-channel replies were unreadable.}
+\end{table}

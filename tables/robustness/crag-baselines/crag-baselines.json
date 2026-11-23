@@ -1,0 +1,4970 @@
+{
+ "source": "scripts/robustness/crag_baselines.py",
+ "camp": "crag-campaign",
+ "seed": 20261012,
+ "n_boot": 2000,
+ "n_splits": 20,
+ "rules": [
+  "always",
+  "never",
+  "pop",
+  "frontier",
+  "sc_threshold",
+  "benefit_lin",
+  "benefit_bucket",
+  "benefit_logit",
+  "never_modal",
+  "frontier_modal",
+  "sc_threshold_modal",
+  "pop_modal",
+  "benefit_lin_modal"
+ ],
+ "model_mean": {
+  "frontier_minus_best_of_paper_3": {
+   "point": 0.0268,
+   "ci95": [
+    0.0121,
+    0.0355
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_best_of_all_greedy_baselines": {
+   "point": -0.0025,
+   "ci95": [
+    -0.0085,
+    -0.0001
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_best_of_all_baselines": {
+   "point": -0.0047,
+   "ci95": [
+    -0.0107,
+    -0.0036
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_always": {
+   "point": 0.0617,
+   "ci95": [
+    0.0412,
+    0.0815
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_never": {
+   "point": 0.0976,
+   "ci95": [
+    0.0724,
+    0.121
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_pop": {
+   "point": 0.0339,
+   "ci95": [
+    0.0201,
+    0.0472
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_sc_threshold": {
+   "point": -0.0009,
+   "ci95": [
+    -0.005,
+    0.0034
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_benefit_lin": {
+   "point": 0.0017,
+   "ci95": [
+    -0.0017,
+    0.0075
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_benefit_bucket": {
+   "point": 0.0027,
+   "ci95": [
+    0.0014,
+    0.0111
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_benefit_logit": {
+   "point": -0.0001,
+   "ci95": [
+    -0.0037,
+    0.0049
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_never_modal": {
+   "point": 0.0885,
+   "ci95": [
+    0.0631,
+    0.1126
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_frontier_modal": {
+   "point": -0.0,
+   "ci95": [
+    -0.0024,
+    0.0009
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_sc_threshold_modal": {
+   "point": -0.0013,
+   "ci95": [
+    -0.0059,
+    0.0028
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_pop_modal": {
+   "point": 0.0325,
+   "ci95": [
+    0.0175,
+    0.0451
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_minus_benefit_lin_modal": {
+   "point": 0.0006,
+   "ci95": [
+    -0.0029,
+    0.0066
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  },
+  "frontier_modal_minus_frontier": {
+   "point": 0.0,
+   "ci95": [
+    -0.0009,
+    0.0024
+   ],
+   "n_draws": 2000,
+   "n_models": 12
+  }
+ },
+ "models": {
+  "llama-31-8b-instruct": {
+   "name": "Llama-3.1-8B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 1,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9733924611973392
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.4009,
+     "ci95": [
+      0.3626,
+      0.4497
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.4939,
+     "ci95": [
+      0.4437,
+      0.5381
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.4812,
+     "ci95": [
+      0.4299,
+      0.5272
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.4824,
+     "ci95": [
+      0.4323,
+      0.5275
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.487,
+     "ci95": [
+      0.4257,
+      0.5232
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.4856,
+     "ci95": [
+      0.4336,
+      0.5296
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.4921,
+     "ci95": [
+      0.4436,
+      0.5368
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.4752,
+     "ci95": [
+      0.4296,
+      0.5247
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.4161,
+     "ci95": [
+      0.3734,
+      0.463
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.4807,
+     "ci95": [
+      0.4325,
+      0.528
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.4146,
+     "ci95": [
+      0.3703,
+      0.459
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.4146,
+     "ci95": [
+      0.3681,
+      0.4612
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.4324,
+     "ci95": [
+      0.3858,
+      0.4767
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.4343,
+     "ci95": [
+      0.1924,
+      0.7616
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.5181,
+     "ci95": [
+      0.4568,
+      0.5875
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.4924,
+     "ci95": [
+      0.4071,
+      0.5678
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.4866,
+     "ci95": [
+      0.3994,
+      0.6093
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.4851,
+     "ci95": [
+      0.3939,
+      0.6031
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.528,
+     "ci95": [
+      0.4376,
+      0.6457
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.4838,
+     "ci95": [
+      0.4137,
+      0.5605
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.447,
+     "ci95": [
+      0.354,
+      0.5494
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.2484,
+     "ci95": [
+      0.1094,
+      0.6557
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.4599,
+     "ci95": [
+      0.3594,
+      0.5827
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.484,
+    "sc_threshold_modal": 48.447,
+    "pop_modal": 36.323,
+    "benefit_lin_modal": 48.46
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0793,
+     "ci95": [
+      0.0427,
+      0.1106
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0793,
+     "ci95": [
+      0.0462,
+      0.1062
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.093,
+     "ci95": [
+      0.053,
+      0.115
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0127,
+     "ci95": [
+      0.0013,
+      0.0236
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0115,
+     "ci95": [
+      0.0017,
+      0.0238
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0069,
+     "ci95": [
+      0.0054,
+      0.0298
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0083,
+     "ci95": [
+      0.0028,
+      0.0195
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0615,
+     "ci95": [
+      0.0278,
+      0.0911
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0061,
+      0.0073
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": 0.0187,
+     "ci95": [
+      -0.0001,
+      0.0247
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0778,
+     "ci95": [
+      0.039,
+      0.104
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0132,
+     "ci95": [
+      -0.0014,
+      0.0254
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0598,
+     "ci95": [
+      0.0276,
+      0.0914
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0018,
+     "ci95": [
+      -0.0073,
+      0.0061
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0793,
+     "ci95": [
+      0.0391,
+      0.0927
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": 0.0069,
+     "ci95": [
+      0.0,
+      0.0163
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0065,
+      0.0067
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "llama-31-70b-instruct": {
+   "name": "Llama-3.1-70B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.991130820399113
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.5987,
+     "ci95": [
+      0.5521,
+      0.643
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.6093,
+     "ci95": [
+      0.5654,
+      0.6542
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.6064,
+     "ci95": [
+      0.5623,
+      0.6514
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.6083,
+     "ci95": [
+      0.5661,
+      0.6531
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.6104,
+     "ci95": [
+      0.5654,
+      0.6532
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.6065,
+     "ci95": [
+      0.5629,
+      0.6513
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.6136,
+     "ci95": [
+      0.5701,
+      0.6584
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.6144,
+     "ci95": [
+      0.5687,
+      0.6572
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.6075,
+     "ci95": [
+      0.5632,
+      0.6519
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.6176,
+     "ci95": [
+      0.5739,
+      0.6604
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3636,
+     "ci95": [
+      0.3193,
+      0.408
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.5987,
+     "ci95": [
+      0.5543,
+      0.643
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.6075,
+     "ci95": [
+      0.5632,
+      0.6519
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0205
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.2626,
+     "ci95": [
+      0.2064,
+      0.3125
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.2098,
+     "ci95": [
+      0.1229,
+      0.308
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.1742,
+     "ci95": [
+      0.1206,
+      0.2229
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.1744,
+     "ci95": [
+      0.1212,
+      0.2241
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.203,
+     "ci95": [
+      0.1237,
+      0.2626
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.2469,
+     "ci95": [
+      0.1837,
+      0.2927
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.1768,
+     "ci95": [
+      0.107,
+      0.2783
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0169
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.163,
+     "ci95": [
+      0.1025,
+      0.2124
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.247,
+    "sc_threshold_modal": 48.177,
+    "pop_modal": 48.0,
+    "benefit_lin_modal": 48.163
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.2457,
+     "ci95": [
+      0.2003,
+      0.2926
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0106,
+     "ci95": [
+      -0.0094,
+      0.0359
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0106,
+     "ci95": [
+      -0.009,
+      0.0382
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0029,
+     "ci95": [
+      -0.0086,
+      0.0125
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.001,
+     "ci95": [
+      -0.0104,
+      0.0125
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": -0.0011,
+     "ci95": [
+      -0.0112,
+      0.0123
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0028,
+     "ci95": [
+      -0.0062,
+      0.0103
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0202,
+      0.0273
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": -0.0043,
+     "ci95": [
+      -0.0139,
+      0.0009
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.0051,
+     "ci95": [
+      -0.0196,
+      0.0103
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0201,
+      0.0292
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": -0.0083,
+     "ci95": [
+      -0.0223,
+      0.0072
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0061,
+     "ci95": [
+      -0.0119,
+      0.028
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0043,
+     "ci95": [
+      -0.0009,
+      0.0139
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0106,
+     "ci95": [
+      -0.0094,
+      0.0359
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.0011,
+     "ci95": [
+      -0.0126,
+      0.0076
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.0083,
+     "ci95": [
+      -0.0232,
+      0.0003
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "llama-33-70b-instruct": {
+   "name": "Llama-3.3-70B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 1,
+    "agree_with_greedy": 0.9933481152993349
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.5743,
+     "ci95": [
+      0.5208,
+      0.6186
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.5827,
+     "ci95": [
+      0.5381,
+      0.6279
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.5859,
+     "ci95": [
+      0.5424,
+      0.6304
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.5848,
+     "ci95": [
+      0.5368,
+      0.6284
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.5856,
+     "ci95": [
+      0.5368,
+      0.6282
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.584,
+     "ci95": [
+      0.5396,
+      0.6289
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.5814,
+     "ci95": [
+      0.5364,
+      0.6277
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.5837,
+     "ci95": [
+      0.5425,
+      0.6296
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.5809,
+     "ci95": [
+      0.5274,
+      0.6252
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.5855,
+     "ci95": [
+      0.5387,
+      0.6303
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.4279,
+     "ci95": [
+      0.3836,
+      0.4723
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.5743,
+     "ci95": [
+      0.5299,
+      0.6208
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.5809,
+     "ci95": [
+      0.5366,
+      0.6275
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.1135
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.2535,
+     "ci95": [
+      0.1984,
+      0.2996
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.2503,
+     "ci95": [
+      0.1441,
+      0.3368
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.1497,
+     "ci95": [
+      0.1001,
+      0.2122
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.1585,
+     "ci95": [
+      0.1098,
+      0.2218
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.1999,
+     "ci95": [
+      0.1261,
+      0.2755
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.2306,
+     "ci95": [
+      0.1696,
+      0.2803
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.2206,
+     "ci95": [
+      0.1074,
+      0.3271
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.1034
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.1339,
+     "ci95": [
+      0.0796,
+      0.1965
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.231,
+    "sc_threshold_modal": 48.221,
+    "pop_modal": 48.0,
+    "benefit_lin_modal": 48.134
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.1548,
+     "ci95": [
+      0.1115,
+      0.1992
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0084,
+     "ci95": [
+      -0.0122,
+      0.033
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0084,
+     "ci95": [
+      -0.0098,
+      0.0429
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.0032,
+     "ci95": [
+      -0.0156,
+      0.0073
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": -0.0021,
+     "ci95": [
+      -0.0151,
+      0.0161
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": -0.0029,
+     "ci95": [
+      -0.0143,
+      0.0163
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": -0.0013,
+     "ci95": [
+      -0.0147,
+      0.0103
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0018,
+     "ci95": [
+      -0.02,
+      0.0278
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0013,
+     "ci95": [
+      -0.0059,
+      0.0065
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.001,
+     "ci95": [
+      -0.0171,
+      0.0084
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0181,
+      0.0368
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": -0.0028,
+     "ci95": [
+      -0.0173,
+      0.0165
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0004,
+     "ci95": [
+      -0.0164,
+      0.0251
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0013,
+     "ci95": [
+      -0.0065,
+      0.0059
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0084,
+     "ci95": [
+      -0.0122,
+      0.033
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.0032,
+     "ci95": [
+      -0.0185,
+      0.005
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.0032,
+     "ci95": [
+      -0.0212,
+      0.0029
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "gemma-4-e4b-it": {
+   "name": "Gemma-4-E4B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.991130820399113
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.2888,
+     "ci95": [
+      0.2439,
+      0.3316
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3313,
+     "ci95": [
+      0.2816,
+      0.3708
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.329,
+     "ci95": [
+      0.2799,
+      0.3691
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3273,
+     "ci95": [
+      0.2779,
+      0.3653
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3224,
+     "ci95": [
+      0.2725,
+      0.3604
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.33,
+     "ci95": [
+      0.2813,
+      0.3682
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3268,
+     "ci95": [
+      0.2794,
+      0.3695
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.329,
+     "ci95": [
+      0.2785,
+      0.3683
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.2863,
+     "ci95": [
+      0.2453,
+      0.3314
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3254,
+     "ci95": [
+      0.2768,
+      0.3643
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.2971,
+     "ci95": [
+      0.255,
+      0.3392
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.1818,
+     "ci95": [
+      0.1463,
+      0.2195
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.1907,
+     "ci95": [
+      0.153,
+      0.2284
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.9438,
+     "ci95": [
+      0.7748,
+      0.9945
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.7072,
+     "ci95": [
+      0.6599,
+      0.7843
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.6932,
+     "ci95": [
+      0.6169,
+      0.7916
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.7184,
+     "ci95": [
+      0.6272,
+      0.8408
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.6977,
+     "ci95": [
+      0.6034,
+      0.8255
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.7323,
+     "ci95": [
+      0.6678,
+      0.8325
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.6949,
+     "ci95": [
+      0.6437,
+      0.778
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.6932,
+     "ci95": [
+      0.6083,
+      0.7899
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.9017,
+     "ci95": [
+      0.7449,
+      0.9921
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.7074,
+     "ci95": [
+      0.6188,
+      0.8343
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.695,
+    "sc_threshold_modal": 48.693,
+    "pop_modal": 5.622,
+    "benefit_lin_modal": 48.707
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0341,
+     "ci95": [
+      0.0032,
+      0.06
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.1494,
+     "ci95": [
+      0.1074,
+      0.1868
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0425,
+     "ci95": [
+      0.0082,
+      0.0749
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0022,
+     "ci95": [
+      -0.0096,
+      0.0136
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.004,
+     "ci95": [
+      -0.008,
+      0.0194
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0089,
+     "ci95": [
+      -0.0024,
+      0.0257
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0012,
+     "ci95": [
+      -0.0086,
+      0.0135
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.1406,
+     "ci95": [
+      0.099,
+      0.1761
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0044,
+     "ci95": [
+      -0.0012,
+      0.0078
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": 0.0022,
+     "ci95": [
+      -0.0094,
+      0.0144
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.045,
+     "ci95": [
+      0.0089,
+      0.0732
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0059,
+     "ci95": [
+      -0.0073,
+      0.02
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.1361,
+     "ci95": [
+      0.097,
+      0.1731
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0044,
+     "ci95": [
+      -0.0078,
+      0.0012
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0341,
+     "ci95": [
+      0.0032,
+      0.0593
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": 0.0012,
+     "ci95": [
+      -0.0111,
+      0.0105
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": 0.0012,
+     "ci95": [
+      -0.0112,
+      0.0053
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "gemma-4-31b-it": {
+   "name": "Gemma-4-31B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 1,
+    "agree_with_greedy": 1.0
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.371,
+     "ci95": [
+      0.328,
+      0.4205
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.4581,
+     "ci95": [
+      0.3927,
+      0.5017
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.4681,
+     "ci95": [
+      0.4146,
+      0.512
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.4456,
+     "ci95": [
+      0.3896,
+      0.4886
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.445,
+     "ci95": [
+      0.382,
+      0.4847
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.4563,
+     "ci95": [
+      0.4021,
+      0.5006
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.4581,
+     "ci95": [
+      0.3927,
+      0.5017
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.4681,
+     "ci95": [
+      0.4146,
+      0.512
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.371,
+     "ci95": [
+      0.328,
+      0.4205
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.4456,
+     "ci95": [
+      0.3896,
+      0.4886
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3525,
+     "ci95": [
+      0.3082,
+      0.3925
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.388,
+     "ci95": [
+      0.3415,
+      0.4346
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.388,
+     "ci95": [
+      0.3415,
+      0.4346
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.3159,
+     "ci95": [
+      0.0928,
+      0.6177
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3804,
+     "ci95": [
+      0.3388,
+      0.5205
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.428,
+     "ci95": [
+      0.356,
+      0.479
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3157,
+     "ci95": [
+      0.26,
+      0.4407
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3175,
+     "ci95": [
+      0.2702,
+      0.4621
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.3652,
+     "ci95": [
+      0.3139,
+      0.469
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3804,
+     "ci95": [
+      0.3388,
+      0.5205
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.428,
+     "ci95": [
+      0.356,
+      0.479
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3159,
+     "ci95": [
+      0.0928,
+      0.6177
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3157,
+     "ci95": [
+      0.26,
+      0.4407
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.38,
+    "sc_threshold_modal": 48.428,
+    "pop_modal": 33.155,
+    "benefit_lin_modal": 48.316
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.1055,
+     "ci95": [
+      0.0452,
+      0.1484
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0701,
+     "ci95": [
+      0.0274,
+      0.1006
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0871,
+     "ci95": [
+      0.036,
+      0.1162
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.01,
+     "ci95": [
+      -0.0365,
+      0.0033
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0125,
+     "ci95": [
+      -0.0104,
+      0.0288
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0131,
+     "ci95": [
+      -0.0048,
+      0.0364
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0018,
+     "ci95": [
+      -0.0225,
+      0.009
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0701,
+     "ci95": [
+      0.0274,
+      0.1006
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.01,
+     "ci95": [
+      -0.0365,
+      0.0033
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0871,
+     "ci95": [
+      0.036,
+      0.1162
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0125,
+     "ci95": [
+      -0.0104,
+      0.0288
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0701,
+     "ci95": [
+      0.0274,
+      0.1006
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0701,
+     "ci95": [
+      0.0253,
+      0.0971
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.01,
+     "ci95": [
+      -0.0365,
+      0.0023
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.01,
+     "ci95": [
+      -0.0365,
+      0.0
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "qwen3-4b": {
+   "name": "Qwen3-4B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9955654101995566
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.3259,
+     "ci95": [
+      0.2772,
+      0.3674
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3213,
+     "ci95": [
+      0.2782,
+      0.3641
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3242,
+     "ci95": [
+      0.2778,
+      0.3654
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3256,
+     "ci95": [
+      0.2797,
+      0.3666
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3204,
+     "ci95": [
+      0.2737,
+      0.3606
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.3263,
+     "ci95": [
+      0.2799,
+      0.3667
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3222,
+     "ci95": [
+      0.279,
+      0.3649
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3242,
+     "ci95": [
+      0.2782,
+      0.3654
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3259,
+     "ci95": [
+      0.2783,
+      0.3681
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3256,
+     "ci95": [
+      0.28,
+      0.3666
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3259,
+     "ci95": [
+      0.2816,
+      0.3681
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.1486,
+     "ci95": [
+      0.1175,
+      0.184
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.1441,
+     "ci95": [
+      0.1131,
+      0.1796
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 1.0,
+     "ci95": [
+      0.9486,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.8358,
+     "ci95": [
+      0.7548,
+      0.9068
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.8079,
+     "ci95": [
+      0.7323,
+      0.922
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.9541,
+     "ci95": [
+      0.8388,
+      0.99
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.9574,
+     "ci95": [
+      0.828,
+      0.9818
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.946,
+     "ci95": [
+      0.84,
+      0.9865
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.8399,
+     "ci95": [
+      0.7596,
+      0.9049
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.8079,
+     "ci95": [
+      0.7327,
+      0.922
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 1.0,
+     "ci95": [
+      0.9575,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.9549,
+     "ci95": [
+      0.8455,
+      0.9907
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.84,
+    "sc_threshold_modal": 48.808,
+    "pop_modal": 1.0,
+    "benefit_lin_modal": 48.955
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": -0.0047,
+     "ci95": [
+      -0.0178,
+      0.0152
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.1727,
+     "ci95": [
+      0.131,
+      0.2156
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": -0.0047,
+     "ci95": [
+      -0.0164,
+      0.0203
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.0029,
+     "ci95": [
+      -0.0122,
+      0.0086
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": -0.0043,
+     "ci95": [
+      -0.0169,
+      0.0125
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0106,
+      0.0206
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": -0.005,
+     "ci95": [
+      -0.0173,
+      0.0103
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.1772,
+     "ci95": [
+      0.1368,
+      0.2186
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": -0.0009,
+     "ci95": [
+      -0.0042,
+      0.0006
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.0029,
+     "ci95": [
+      -0.0122,
+      0.0085
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": -0.0047,
+     "ci95": [
+      -0.0167,
+      0.0196
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": -0.0043,
+     "ci95": [
+      -0.0173,
+      0.0122
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.178,
+     "ci95": [
+      0.1382,
+      0.2197
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0006,
+      0.0042
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": -0.0047,
+     "ci95": [
+      -0.0178,
+      0.0152
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.005,
+     "ci95": [
+      -0.0193,
+      0.0045
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.005,
+     "ci95": [
+      -0.0193,
+      0.0
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "qwen3-8b": {
+   "name": "Qwen3-8B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9955654101995566
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.3836,
+     "ci95": [
+      0.3356,
+      0.4257
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3631,
+     "ci95": [
+      0.3208,
+      0.4095
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3795,
+     "ci95": [
+      0.3318,
+      0.4207
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3836,
+     "ci95": [
+      0.3347,
+      0.4254
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3818,
+     "ci95": [
+      0.3304,
+      0.4215
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.383,
+     "ci95": [
+      0.3344,
+      0.4252
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3635,
+     "ci95": [
+      0.3212,
+      0.4106
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3795,
+     "ci95": [
+      0.3318,
+      0.4207
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3836,
+     "ci95": [
+      0.3356,
+      0.4257
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3836,
+     "ci95": [
+      0.3337,
+      0.4248
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3836,
+     "ci95": [
+      0.3392,
+      0.4279
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.2062,
+     "ci95": [
+      0.1685,
+      0.2439
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.2106,
+     "ci95": [
+      0.1729,
+      0.2506
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 1.0,
+     "ci95": [
+      0.9524,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.8877,
+     "ci95": [
+      0.8167,
+      0.9548
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.9054,
+     "ci95": [
+      0.7932,
+      0.9794
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.9978,
+     "ci95": [
+      0.9115,
+      0.9988
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.9936,
+     "ci95": [
+      0.9029,
+      0.9973
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.993,
+     "ci95": [
+      0.9072,
+      0.9989
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.8925,
+     "ci95": [
+      0.8187,
+      0.9594
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.9054,
+     "ci95": [
+      0.7932,
+      0.9794
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 1.0,
+     "ci95": [
+      0.9522,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.9978,
+     "ci95": [
+      0.9033,
+      0.9975
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.892,
+    "sc_threshold_modal": 48.905,
+    "pop_modal": 1.0,
+    "benefit_lin_modal": 48.998
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0316,
+      -0.007
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.1569,
+     "ci95": [
+      0.1129,
+      0.2048
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0302,
+      -0.0031
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.0164,
+     "ci95": [
+      -0.0258,
+      0.0011
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": -0.0205,
+     "ci95": [
+      -0.029,
+      -0.0006
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": -0.0187,
+     "ci95": [
+      -0.0259,
+      0.0022
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": -0.02,
+     "ci95": [
+      -0.0299,
+      -0.0012
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.1524,
+     "ci95": [
+      0.1094,
+      0.2019
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": -0.0004,
+     "ci95": [
+      -0.0034,
+      0.0017
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.0164,
+     "ci95": [
+      -0.0258,
+      0.0011
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0302,
+      -0.003
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0289,
+      -0.0003
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.1529,
+     "ci95": [
+      0.109,
+      0.2024
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0004,
+     "ci95": [
+      -0.0017,
+      0.0034
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0316,
+      -0.007
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0319,
+      -0.0075
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.0205,
+     "ci95": [
+      -0.0319,
+      -0.0075
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "qwen3-14b": {
+   "name": "Qwen3-14B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9933481152993349
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.3207,
+     "ci95": [
+      0.2792,
+      0.3671
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3751,
+     "ci95": [
+      0.3297,
+      0.4195
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3686,
+     "ci95": [
+      0.3275,
+      0.4145
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3694,
+     "ci95": [
+      0.3218,
+      0.4116
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.362,
+     "ci95": [
+      0.316,
+      0.4057
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.3694,
+     "ci95": [
+      0.3228,
+      0.4124
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3742,
+     "ci95": [
+      0.3288,
+      0.4196
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3686,
+     "ci95": [
+      0.3275,
+      0.4143
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3202,
+     "ci95": [
+      0.2785,
+      0.3663
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.369,
+     "ci95": [
+      0.3206,
+      0.4113
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3392,
+     "ci95": [
+      0.2971,
+      0.3792
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.2705,
+     "ci95": [
+      0.2284,
+      0.3126
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.2727,
+     "ci95": [
+      0.2306,
+      0.3171
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.847,
+     "ci95": [
+      0.5565,
+      0.9554
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.6076,
+     "ci95": [
+      0.554,
+      0.7044
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.6106,
+     "ci95": [
+      0.5161,
+      0.6945
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.6134,
+     "ci95": [
+      0.5231,
+      0.7782
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.6356,
+     "ci95": [
+      0.5205,
+      0.7773
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.6331,
+     "ci95": [
+      0.5692,
+      0.7697
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.607,
+     "ci95": [
+      0.5484,
+      0.7054
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.6106,
+     "ci95": [
+      0.5125,
+      0.6945
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.84,
+     "ci95": [
+      0.5431,
+      0.9513
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.6111,
+     "ci95": [
+      0.5174,
+      0.7787
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.607,
+    "sc_threshold_modal": 48.611,
+    "pop_modal": 8.519,
+    "benefit_lin_modal": 48.611
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0358,
+     "ci95": [
+      -0.0013,
+      0.0708
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.1045,
+     "ci95": [
+      0.0728,
+      0.1351
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0543,
+     "ci95": [
+      0.0101,
+      0.0906
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0064,
+     "ci95": [
+      -0.011,
+      0.0144
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0057,
+     "ci95": [
+      -0.0039,
+      0.0185
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0131,
+     "ci95": [
+      0.0017,
+      0.0257
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0057,
+     "ci95": [
+      -0.0045,
+      0.016
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.1023,
+     "ci95": [
+      0.0706,
+      0.1345
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0027,
+      0.0032
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": 0.0064,
+     "ci95": [
+      -0.011,
+      0.0152
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0549,
+     "ci95": [
+      0.0116,
+      0.0905
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0061,
+     "ci95": [
+      -0.0037,
+      0.0195
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.1014,
+     "ci95": [
+      0.0703,
+      0.134
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0009,
+     "ci95": [
+      -0.0032,
+      0.0027
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0358,
+     "ci95": [
+      -0.0013,
+      0.07
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": 0.0057,
+     "ci95": [
+      -0.0114,
+      0.0119
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0114,
+      0.0025
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "qwen3-32b": {
+   "name": "Qwen3-32B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9933481152993349
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.312,
+     "ci95": [
+      0.2765,
+      0.3606
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3876,
+     "ci95": [
+      0.3433,
+      0.4339
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3976,
+     "ci95": [
+      0.3511,
+      0.4404
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3932,
+     "ci95": [
+      0.3438,
+      0.4367
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3931,
+     "ci95": [
+      0.3417,
+      0.4337
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.3931,
+     "ci95": [
+      0.3419,
+      0.4354
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.387,
+     "ci95": [
+      0.3443,
+      0.4347
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3967,
+     "ci95": [
+      0.3512,
+      0.4406
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3139,
+     "ci95": [
+      0.279,
+      0.3613
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3947,
+     "ci95": [
+      0.3443,
+      0.437
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3215,
+     "ci95": [
+      0.2772,
+      0.3659
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.3237,
+     "ci95": [
+      0.2772,
+      0.3681
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.3304,
+     "ci95": [
+      0.2838,
+      0.3747
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.4576,
+     "ci95": [
+      0.1751,
+      0.7561
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.5655,
+     "ci95": [
+      0.5031,
+      0.6241
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.4503,
+     "ci95": [
+      0.3912,
+      0.5635
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.4706,
+     "ci95": [
+      0.402,
+      0.5856
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.4735,
+     "ci95": [
+      0.4009,
+      0.5736
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.5212,
+     "ci95": [
+      0.4481,
+      0.6334
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.5497,
+     "ci95": [
+      0.4828,
+      0.6094
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.4438,
+     "ci95": [
+      0.3813,
+      0.5598
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3743,
+     "ci95": [
+      0.1409,
+      0.7304
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.4625,
+     "ci95": [
+      0.3911,
+      0.5768
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.55,
+    "sc_threshold_modal": 48.444,
+    "pop_modal": 30.409,
+    "benefit_lin_modal": 48.463
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0661,
+     "ci95": [
+      0.0327,
+      0.104
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0639,
+     "ci95": [
+      0.0341,
+      0.0998
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0756,
+     "ci95": [
+      0.0365,
+      0.1042
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.01,
+     "ci95": [
+      -0.0226,
+      0.0058
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": -0.0057,
+     "ci95": [
+      -0.0147,
+      0.0121
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": -0.0055,
+     "ci95": [
+      -0.0122,
+      0.0153
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": -0.0055,
+     "ci95": [
+      -0.0113,
+      0.0101
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0572,
+     "ci95": [
+      0.0282,
+      0.0939
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0006,
+     "ci95": [
+      -0.0053,
+      0.003
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.0091,
+     "ci95": [
+      -0.0226,
+      0.0062
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0737,
+     "ci95": [
+      0.0351,
+      0.1018
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": -0.0071,
+     "ci95": [
+      -0.0161,
+      0.0118
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0567,
+     "ci95": [
+      0.0296,
+      0.0938
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0006,
+     "ci95": [
+      -0.003,
+      0.0053
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0639,
+     "ci95": [
+      0.0268,
+      0.083
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.01,
+     "ci95": [
+      -0.0226,
+      0.0038
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.01,
+     "ci95": [
+      -0.0229,
+      0.0013
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "ministral-3-3b-instruct-2512-bf16": {
+   "name": "Ministral-3B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9600886917960089
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.3548,
+     "ci95": [
+      0.3063,
+      0.3947
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3647,
+     "ci95": [
+      0.3208,
+      0.4045
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3615,
+     "ci95": [
+      0.3137,
+      0.3973
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3606,
+     "ci95": [
+      0.3151,
+      0.3993
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3616,
+     "ci95": [
+      0.3153,
+      0.4003
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.3625,
+     "ci95": [
+      0.3166,
+      0.401
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.3639,
+     "ci95": [
+      0.3217,
+      0.4051
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3622,
+     "ci95": [
+      0.3156,
+      0.4006
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3548,
+     "ci95": [
+      0.3013,
+      0.3925
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3611,
+     "ci95": [
+      0.3157,
+      0.3992
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3548,
+     "ci95": [
+      0.3104,
+      0.3947
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.1929,
+     "ci95": [
+      0.1574,
+      0.2284
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.2151,
+     "ci95": [
+      0.1774,
+      0.2528
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 1.0,
+     "ci95": [
+      0.9594,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.8029,
+     "ci95": [
+      0.7511,
+      0.8698
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.7,
+     "ci95": [
+      0.636,
+      0.8271
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.832,
+     "ci95": [
+      0.7386,
+      0.9237
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.81,
+     "ci95": [
+      0.7225,
+      0.9124
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.8496,
+     "ci95": [
+      0.7687,
+      0.9262
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.7825,
+     "ci95": [
+      0.7221,
+      0.8543
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.6675,
+     "ci95": [
+      0.5834,
+      0.8037
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 1.0,
+     "ci95": [
+      0.8914,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.7976,
+     "ci95": [
+      0.7178,
+      0.9028
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.782,
+    "sc_threshold_modal": 48.668,
+    "pop_modal": 1.0,
+    "benefit_lin_modal": 48.798
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.01,
+     "ci95": [
+      -0.0106,
+      0.0295
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.1718,
+     "ci95": [
+      0.1288,
+      0.2106
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.01,
+     "ci95": [
+      -0.0093,
+      0.0353
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0032,
+     "ci95": [
+      -0.0073,
+      0.0173
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0041,
+     "ci95": [
+      -0.0054,
+      0.0137
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0031,
+     "ci95": [
+      -0.0052,
+      0.0152
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0022,
+     "ci95": [
+      -0.0052,
+      0.0106
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.1497,
+     "ci95": [
+      0.106,
+      0.1901
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0057,
+      0.0035
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": 0.0025,
+     "ci95": [
+      -0.0127,
+      0.018
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.01,
+     "ci95": [
+      -0.0076,
+      0.0397
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0037,
+     "ci95": [
+      -0.0071,
+      0.0131
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.1488,
+     "ci95": [
+      0.1071,
+      0.1905
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": -0.0009,
+     "ci95": [
+      -0.0035,
+      0.0057
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.01,
+     "ci95": [
+      -0.0106,
+      0.0295
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": 0.0022,
+     "ci95": [
+      -0.012,
+      0.0083
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": 0.0009,
+     "ci95": [
+      -0.0143,
+      0.0025
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "ministral-3-8b-instruct-2512-bf16": {
+   "name": "Ministral-8B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 1,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9667405764966741
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.379,
+     "ci95": [
+      0.3191,
+      0.4176
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.3959,
+     "ci95": [
+      0.3484,
+      0.4371
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.3918,
+     "ci95": [
+      0.3481,
+      0.4369
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.3884,
+     "ci95": [
+      0.3429,
+      0.4323
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.3912,
+     "ci95": [
+      0.3405,
+      0.4303
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.392,
+     "ci95": [
+      0.3461,
+      0.4339
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.399,
+     "ci95": [
+      0.3489,
+      0.4401
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.3971,
+     "ci95": [
+      0.3499,
+      0.4407
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3771,
+     "ci95": [
+      0.3195,
+      0.4176
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.3909,
+     "ci95": [
+      0.3443,
+      0.4339
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.3836,
+     "ci95": [
+      0.337,
+      0.4279
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.2993,
+     "ci95": [
+      0.2572,
+      0.3437
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.3193,
+     "ci95": [
+      0.2772,
+      0.3636
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.9578,
+     "ci95": [
+      0.7012,
+      0.9844
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.6501,
+     "ci95": [
+      0.6003,
+      0.7789
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.6345,
+     "ci95": [
+      0.5396,
+      0.7829
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.7246,
+     "ci95": [
+      0.611,
+      0.8684
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.7093,
+     "ci95": [
+      0.6003,
+      0.8594
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.7274,
+     "ci95": [
+      0.6447,
+      0.8622
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.6273,
+     "ci95": [
+      0.5694,
+      0.7543
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.5766,
+     "ci95": [
+      0.495,
+      0.7616
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.894,
+     "ci95": [
+      0.6035,
+      0.967
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.6948,
+     "ci95": [
+      0.5755,
+      0.841
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.627,
+    "sc_threshold_modal": 48.577,
+    "pop_modal": 5.981,
+    "benefit_lin_modal": 48.695
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0123,
+     "ci95": [
+      -0.0173,
+      0.0437
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0966,
+     "ci95": [
+      0.0599,
+      0.1296
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0169,
+     "ci95": [
+      -0.0094,
+      0.0634
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": 0.0041,
+     "ci95": [
+      -0.0141,
+      0.0123
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0075,
+     "ci95": [
+      -0.0129,
+      0.0154
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0047,
+     "ci95": [
+      -0.0076,
+      0.0195
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0039,
+     "ci95": [
+      -0.014,
+      0.0143
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.0766,
+     "ci95": [
+      0.04,
+      0.1102
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": -0.0031,
+     "ci95": [
+      -0.0101,
+      0.0044
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": -0.0012,
+     "ci95": [
+      -0.0185,
+      0.0118
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0188,
+     "ci95": [
+      -0.0095,
+      0.064
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.005,
+     "ci95": [
+      -0.0095,
+      0.0163
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0797,
+     "ci95": [
+      0.0429,
+      0.1096
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0031,
+     "ci95": [
+      -0.0044,
+      0.0101
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0123,
+     "ci95": [
+      -0.0175,
+      0.0437
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": 0.0039,
+     "ci95": [
+      -0.0197,
+      0.0093
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.0031,
+     "ci95": [
+      -0.0216,
+      0.002
+     ],
+     "n_draws": 2000
+    }
+   }
+  },
+  "ministral-3-14b-instruct-2512-bf16": {
+   "name": "Ministral-14B",
+   "n_items": 451,
+   "modal": {
+    "n_mixed_label_mode": 0,
+    "n_no_readable_answer": 0,
+    "agree_with_greedy": 0.9711751662971175
+   },
+   "accuracy": {
+    "pop": {
+     "point": 0.3902,
+     "ci95": [
+      0.3323,
+      0.4335
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.4235,
+     "ci95": [
+      0.3744,
+      0.4672
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.4236,
+     "ci95": [
+      0.3742,
+      0.467
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.4163,
+     "ci95": [
+      0.3649,
+      0.4584
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.4136,
+     "ci95": [
+      0.3614,
+      0.4562
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.4186,
+     "ci95": [
+      0.3693,
+      0.4618
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.4247,
+     "ci95": [
+      0.3764,
+      0.4697
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.4234,
+     "ci95": [
+      0.3759,
+      0.468
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.3796,
+     "ci95": [
+      0.3353,
+      0.4305
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.4192,
+     "ci95": [
+      0.3671,
+      0.4629
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 0.4013,
+     "ci95": [
+      0.3548,
+      0.4457
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.337,
+     "ci95": [
+      0.2905,
+      0.3836
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.3525,
+     "ci95": [
+      0.306,
+      0.3991
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "consult_rate": {
+    "pop": {
+     "point": 0.9205,
+     "ci95": [
+      0.5456,
+      0.9694
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier": {
+     "point": 0.6125,
+     "ci95": [
+      0.5461,
+      0.7283
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold": {
+     "point": 0.5774,
+     "ci95": [
+      0.491,
+      0.7125
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin": {
+     "point": 0.6463,
+     "ci95": [
+      0.5253,
+      0.808
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_bucket": {
+     "point": 0.6492,
+     "ci95": [
+      0.517,
+      0.799
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_logit": {
+     "point": 0.6724,
+     "ci95": [
+      0.5616,
+      0.8212
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "frontier_modal": {
+     "point": 0.5918,
+     "ci95": [
+      0.5234,
+      0.7045
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "sc_threshold_modal": {
+     "point": 0.5466,
+     "ci95": [
+      0.4496,
+      0.6839
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "pop_modal": {
+     "point": 0.7915,
+     "ci95": [
+      0.4562,
+      0.9315
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "benefit_lin_modal": {
+     "point": 0.6157,
+     "ci95": [
+      0.4947,
+      0.7727
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "always": {
+     "point": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    },
+    "never_modal": {
+     "point": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "n_draws": 2000,
+     "n": 451
+    }
+   },
+   "generations_per_question": {
+    "always": 1.0,
+    "never": 1.0,
+    "pop": 1.0,
+    "frontier": 49.0,
+    "sc_threshold": 49.0,
+    "benefit_lin": 49.0,
+    "benefit_bucket": 49.0,
+    "benefit_logit": 49.0,
+    "never_modal": 48.0,
+    "frontier_modal": 48.592,
+    "sc_threshold_modal": 48.547,
+    "pop_modal": 10.801,
+    "benefit_lin_modal": 48.616
+   },
+   "contrasts": {
+    "frontier_minus_always": {
+     "point": 0.0222,
+     "ci95": [
+      -0.009,
+      0.0549
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never": {
+     "point": 0.0865,
+     "ci95": [
+      0.0496,
+      0.1203
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop": {
+     "point": 0.0333,
+     "ci95": [
+      0.0025,
+      0.0789
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold": {
+     "point": -0.0001,
+     "ci95": [
+      -0.0136,
+      0.0131
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin": {
+     "point": 0.0072,
+     "ci95": [
+      -0.002,
+      0.0204
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_bucket": {
+     "point": 0.0099,
+     "ci95": [
+      -0.0011,
+      0.0253
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_logit": {
+     "point": 0.0049,
+     "ci95": [
+      -0.0068,
+      0.0152
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_never_modal": {
+     "point": 0.071,
+     "ci95": [
+      0.0335,
+      0.1049
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_frontier_modal": {
+     "point": -0.0012,
+     "ci95": [
+      -0.0092,
+      0.0043
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_sc_threshold_modal": {
+     "point": 0.0001,
+     "ci95": [
+      -0.0161,
+      0.0121
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_pop_modal": {
+     "point": 0.0439,
+     "ci95": [
+      0.0041,
+      0.0759
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_benefit_lin_modal": {
+     "point": 0.0043,
+     "ci95": [
+      -0.0073,
+      0.0177
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_never_modal": {
+     "point": 0.0722,
+     "ci95": [
+      0.0391,
+      0.1053
+     ],
+     "n_draws": 2000
+    },
+    "frontier_modal_minus_frontier": {
+     "point": 0.0012,
+     "ci95": [
+      -0.0043,
+      0.0092
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_paper_3": {
+     "point": 0.0222,
+     "ci95": [
+      -0.009,
+      0.0545
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_greedy_baselines": {
+     "point": -0.0001,
+     "ci95": [
+      -0.0153,
+      0.0092
+     ],
+     "n_draws": 2000
+    },
+    "frontier_minus_best_of_all_baselines": {
+     "point": -0.0012,
+     "ci95": [
+      -0.0172,
+      0.0018
+     ],
+     "n_draws": 2000
+    }
+   }
+  }
+ }
+}

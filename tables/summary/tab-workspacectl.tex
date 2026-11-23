@@ -1,0 +1,52 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!hb]
+\caption{Workspace-decomposition controls on Llama-3.1-8B, layers 19 to 30, the sixty items of Table~\ref{tab:workspace}, where no swap adopts 0.467 and the full-state swap 0.000. The upper panel gives adoption of the shown value at six atom budgets $k$. \emph{Workspace only} and \emph{complement only} swap the $k$-atom J-lens component $\mathcal{P}_{\ell}$ and its complement, \emph{random subspace} projects the state difference onto a fixed random $k$-dimensional subspace, and \emph{random J-lens atoms} onto the span of $k$ atoms of random vocabulary tokens. At every budget each arm's answer tally lies within two items of its reference row of Table~\ref{tab:workspace}. In the lower panel the rotated arms replace the swapped component's difference by a norm-matched random direction inside (workspace) or orthogonal to (complement) the span of the $k = 25$ selected atoms, with count columns that partition the answers into the \emph{shown} value, the \emph{truth}, an \emph{other} value, and the \emph{donor} run's value. The sparse-autoencoder arms rebuild the swapped state from each layer's twenty-five largest sparse-autoencoder features, from the base-trained autoencoder unless marked instruct-matched, and \emph{matching pursuit} is the alternative sparse decomposition of the same features.}
+\label{tab:wscontrols}\label{tab:workspacesae}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l c c c c c c}
+\toprule
+& \multicolumn{6}{c}{Adoption at atom budget $k$} \\
+\cmidrule(lr){2-7}
+Arm & 5 & 10 & 25 & 50 & 100 & 200 \\
+\midrule
+workspace only & 0.467 & 0.467 & 0.450 & 0.450 & 0.450 & 0.450 \\
+complement only & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+random subspace & 0.467 & 0.467 & 0.467 & 0.450 & 0.450 & 0.467 \\
+random J-lens atoms & 0.467 & 0.450 & 0.450 & 0.467 & 0.467 & 0.450 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l Y{1.3} Y{2.0} Y{2.0} Y{2.0} Y{2.0}}
+\toprule
+& & \multicolumn{4}{c}{Answers, of 60 items} \\
+\cmidrule(lr){3-6}
+Arm & {Adoption} & {shown} & {truth} & {other} & {donor} \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Layers 19 to 30, rotated arms at $k = 25$}}\\
+workspace only, rotated & 0.467 & 28 & 3 & 29 & 0 \\
+complement only, rotated & 0.350 & 21 & 7 & 32 & 0 \\
+full state, workspace part rotated & 0.000 & 0 & 27 & 33 & 0 \\
+full state, complement part rotated & 0.283 & 17 & 5 & 38 & 0 \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Layers 19 to 30, sparse-autoencoder arms}}\\
+SAE reconstruction & 0.117 & 7 & 13 & 40 & 0 \\
+SAE complement & 0.067 & 4 & 27 & 29 & 0 \\
+SAE reconstruction, matching pursuit & 0.000 & 0 & 12 & 47 & 1 \\
+SAE complement, matching pursuit & 0.117 & 7 & 17 & 36 & 0 \\
+\addlinespace[3pt]
+\multicolumn{6}{@{}l}{\textit{Layer 19 alone}}\\
+full state & 0.000 & 0 & 28 & 30 & 2 \\
+workspace & 0.467 & 28 & 3 & 29 & 0 \\
+complement & 0.000 & 0 & 27 & 31 & 2 \\
+SAE reconstruction & 0.100 & 6 & 19 & 35 & 0 \\
+SAE complement & 0.117 & 7 & 17 & 36 & 0 \\
+SAE reconstruction, instruct-matched & 0.200 & 12 & 16 & 32 & 0 \\
+SAE complement, instruct-matched & 0.067 & 4 & 26 & 30 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,285 @@
+{
+  "note": "Sample sizes are sums over model-specific fits. Items may be shared across models/domains; these sums are not unique experimental items and must not be added across terms.",
+  "counts": [
+    {
+      "variant": "baseline_firth_flagged",
+      "term": "A",
+      "coefficient_cells": 17,
+      "model_count": 12,
+      "domain_count": 2,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "sat1": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 98672,
+          "sum_model_specific_item_clusters": 1506
+        }
+      }
+    },
+    {
+      "variant": "baseline_firth_flagged",
+      "term": "Z",
+      "coefficient_cells": 38,
+      "model_count": 12,
+      "domain_count": 4,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "la1-f1": {
+          "coefficient_cells": 11,
+          "sum_model_specific_trials": 341578,
+          "sum_model_specific_item_clusters": 5363
+        },
+        "la1-f2": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 120142,
+          "sum_model_specific_item_clusters": 5087
+        },
+        "la1-in": {
+          "coefficient_cells": 11,
+          "sum_model_specific_trials": 59422,
+          "sum_model_specific_item_clusters": 1956
+        },
+        "sat1": {
+          "coefficient_cells": 4,
+          "sum_model_specific_trials": 82556,
+          "sum_model_specific_item_clusters": 1256
+        }
+      }
+    },
+    {
+      "variant": "baseline_firth_flagged",
+      "term": "TOOL",
+      "coefficient_cells": 47,
+      "model_count": 12,
+      "domain_count": 5,
+      "firth_flagged_count": 15,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "la1-f1": {
+          "coefficient_cells": 10,
+          "sum_model_specific_trials": 333310,
+          "sum_model_specific_item_clusters": 5248
+        },
+        "la1-f2": {
+          "coefficient_cells": 10,
+          "sum_model_specific_trials": 104463,
+          "sum_model_specific_item_clusters": 4482
+        },
+        "la1-in": {
+          "coefficient_cells": 9,
+          "sum_model_specific_trials": 53834,
+          "sum_model_specific_item_clusters": 1777
+        },
+        "sat1": {
+          "coefficient_cells": 6,
+          "sum_model_specific_trials": 100792,
+          "sum_model_specific_item_clusters": 1518
+        }
+      }
+    },
+    {
+      "variant": "baseline_firth_flagged",
+      "term": "comp",
+      "coefficient_cells": 50,
+      "model_count": 12,
+      "domain_count": 5,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "la1-f1": {
+          "coefficient_cells": 11,
+          "sum_model_specific_trials": 341578,
+          "sum_model_specific_item_clusters": 5363
+        },
+        "la1-f2": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 120142,
+          "sum_model_specific_item_clusters": 5087
+        },
+        "la1-in": {
+          "coefficient_cells": 11,
+          "sum_model_specific_trials": 59422,
+          "sum_model_specific_item_clusters": 1956
+        },
+        "sat1": {
+          "coefficient_cells": 4,
+          "sum_model_specific_trials": 82556,
+          "sum_model_specific_item_clusters": 1256
+        }
+      }
+    },
+    {
+      "variant": "baseline_firth_flagged",
+      "term": "ctrl",
+      "coefficient_cells": 17,
+      "model_count": 12,
+      "domain_count": 2,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "sat1": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 98672,
+          "sum_model_specific_item_clusters": 1506
+        }
+      }
+    },
+    {
+      "variant": "exclude_all_separated_blocks",
+      "term": "A",
+      "coefficient_cells": 15,
+      "model_count": 12,
+      "domain_count": 2,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "sat1": {
+          "coefficient_cells": 3,
+          "sum_model_specific_trials": 52910,
+          "sum_model_specific_item_clusters": 828
+        }
+      }
+    },
+    {
+      "variant": "exclude_all_separated_blocks",
+      "term": "Z",
+      "coefficient_cells": 21,
+      "model_count": 9,
+      "domain_count": 4,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "la1-f1": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 111382,
+          "sum_model_specific_item_clusters": 1759
+        },
+        "la1-f2": {
+          "coefficient_cells": 8,
+          "sum_model_specific_trials": 82117,
+          "sum_model_specific_item_clusters": 3670
+        },
+        "la1-in": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 28891,
+          "sum_model_specific_item_clusters": 984
+        },
+        "sat1": {
+          "coefficient_cells": 3,
+          "sum_model_specific_trials": 52910,
+          "sum_model_specific_item_clusters": 828
+        }
+      }
+    },
+    {
+      "variant": "exclude_all_separated_blocks",
+      "term": "TOOL",
+      "coefficient_cells": 31,
+      "model_count": 12,
+      "domain_count": 5,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "la1-f1": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 111382,
+          "sum_model_specific_item_clusters": 1759
+        },
+        "la1-f2": {
+          "coefficient_cells": 8,
+          "sum_model_specific_trials": 82117,
+          "sum_model_specific_item_clusters": 3670
+        },
+        "la1-in": {
+          "coefficient_cells": 4,
+          "sum_model_specific_trials": 27180,
+          "sum_model_specific_item_clusters": 913
+        },
+        "sat1": {
+          "coefficient_cells": 2,
+          "sum_model_specific_trials": 34852,
+          "sum_model_specific_item_clusters": 545
+        }
+      }
+    },
+    {
+      "variant": "exclude_all_separated_blocks",
+      "term": "comp",
+      "coefficient_cells": 33,
+      "model_count": 12,
+      "domain_count": 5,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "la1-f1": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 111382,
+          "sum_model_specific_item_clusters": 1759
+        },
+        "la1-f2": {
+          "coefficient_cells": 8,
+          "sum_model_specific_trials": 82117,
+          "sum_model_specific_item_clusters": 3670
+        },
+        "la1-in": {
+          "coefficient_cells": 5,
+          "sum_model_specific_trials": 28891,
+          "sum_model_specific_item_clusters": 984
+        },
+        "sat1": {
+          "coefficient_cells": 3,
+          "sum_model_specific_trials": 52910,
+          "sum_model_specific_item_clusters": 828
+        }
+      }
+    },
+    {
+      "variant": "exclude_all_separated_blocks",
+      "term": "ctrl",
+      "coefficient_cells": 15,
+      "model_count": 12,
+      "domain_count": 2,
+      "firth_flagged_count": 0,
+      "by_domain": {
+        "gsm1": {
+          "coefficient_cells": 12,
+          "sum_model_specific_trials": 110966,
+          "sum_model_specific_item_clusters": 2818
+        },
+        "sat1": {
+          "coefficient_cells": 3,
+          "sum_model_specific_trials": 52910,
+          "sum_model_specific_item_clusters": 828
+        }
+      }
+    }
+  ]
+}

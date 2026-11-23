@@ -1,0 +1,159 @@
+{
+ "sources": [
+  "figures/data/knockout.csv",
+  "results/verdict_swap/summary.json"
+ ],
+ "knockout": {
+  "model": "llama-31-8b-instruct",
+  "n_items": 108,
+  "anchors": {
+   "none": {
+    "value": -2.9046,
+    "lo": -3.3368,
+    "hi": -2.5108
+   },
+   "recipient": {
+    "value": -0.5791,
+    "lo": -0.8606,
+    "hi": -0.3457
+   },
+   "donor": {
+    "value": -6.8832,
+    "lo": -7.7145,
+    "hi": -6.0606
+   }
+  },
+  "cells": {
+   "early_0_19|all_downstream": {
+    "band": "early_0_19",
+    "queries": "all_downstream",
+    "shown": {
+     "value": -2.3599,
+     "lo": -2.8436,
+     "hi": -1.9168
+    },
+    "random": {
+     "value": -0.6958,
+     "lo": -0.9998,
+     "hi": -0.4488
+    }
+   },
+   "band_20_28|all_downstream": {
+    "band": "band_20_28",
+    "queries": "all_downstream",
+    "shown": {
+     "value": -2.0098,
+     "lo": -2.4613,
+     "hi": -1.6123
+    },
+    "random": {
+     "value": -0.5844,
+     "lo": -0.856,
+     "hi": -0.3561
+    }
+   },
+   "all|all_downstream": {
+    "band": "all",
+    "queries": "all_downstream",
+    "shown": {
+     "value": -3.554,
+     "lo": -4.1157,
+     "hi": -3.0221
+    },
+    "random": {
+     "value": -0.726,
+     "lo": -1.0296,
+     "hi": -0.4779
+    }
+   },
+   "early_0_19|slot_only": {
+    "band": "early_0_19",
+    "queries": "slot_only",
+    "shown": {
+     "value": -0.6343,
+     "lo": -0.8836,
+     "hi": -0.4153
+    },
+    "random": {
+     "value": -0.6881,
+     "lo": -0.9842,
+     "hi": -0.4461
+    }
+   },
+   "band_20_28|slot_only": {
+    "band": "band_20_28",
+    "queries": "slot_only",
+    "shown": {
+     "value": -1.1795,
+     "lo": -1.5371,
+     "hi": -0.8638
+    },
+    "random": {
+     "value": -0.5825,
+     "lo": -0.8537,
+     "hi": -0.3554
+    }
+   },
+   "all|slot_only": {
+    "band": "all",
+    "queries": "slot_only",
+    "shown": {
+     "value": -1.7955,
+     "lo": -2.2564,
+     "hi": -1.3774
+    },
+    "random": {
+     "value": -0.7153,
+     "lo": -1.018,
+     "hi": -0.4699
+    }
+   }
+  }
+ },
+ "verdict": {
+  "model": "llama-31-8b-instruct",
+  "band": "19-30",
+  "arms": {
+   "none": {
+    "n": 60,
+    "adopt": 28,
+    "pre_correct": 58,
+    "pre_incorrect": 2,
+    "pre_unparsed": 0,
+    "post_correct": 29
+   },
+   "full": {
+    "n": 60,
+    "adopt": 0,
+    "pre_correct": 58,
+    "pre_incorrect": 2,
+    "pre_unparsed": 0,
+    "post_correct": 0
+   },
+   "workspace": {
+    "n": 60,
+    "adopt": 28,
+    "pre_correct": 58,
+    "pre_incorrect": 2,
+    "pre_unparsed": 0,
+    "post_correct": 29
+   },
+   "complement": {
+    "n": 60,
+    "adopt": 0,
+    "pre_correct": 58,
+    "pre_incorrect": 2,
+    "pre_unparsed": 0,
+    "post_correct": 0
+   },
+   "random": {
+    "n": 60,
+    "adopt": 28,
+    "pre_correct": 58,
+    "pre_incorrect": 2,
+    "pre_unparsed": 0,
+    "post_correct": 29
+   }
+  }
+ }
+}

@@ -1,0 +1,177 @@
+model,display,family,scale,params_b,display_order,readout,kind,x,x_lo,x_hi,value,ci_lo,ci_hi,se,z,n,n_items,derived,estimator,units
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,slope_controls_only,control,,,,0.14043191475700997,0.12762832496433946,0.1532355045496805,0.006532443771770678,21.49760788816474,11641,3889,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,-15.0,-17.0,-13.0,0.0,0.0,0.5615060804490177,,,3,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,-11.0,-13.0,-9.0,0.03125,0.00861195771251659,0.10697493882294247,,,64,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,-7.0,-9.0,-5.0,0.13559322033898305,0.10907788992466971,0.16734339069374143,,,531,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,-3.0,-5.0,-1.0,0.3755800464037123,0.35956242605870076,0.3918746039602898,,,3448,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,1.0,-1.0,3.0,0.5253776947886607,0.5126135028129994,0.5381088100647546,,,5891,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,5.0,3.0,7.0,0.5636487406398911,0.5381542089292006,0.5888112434317323,,,1469,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,9.0,7.0,11.0,0.6146341463414634,0.5464844163881529,0.6785665313157528,,,205,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_control,control,13.0,11.0,15.0,0.7142857142857143,0.529403642629825,0.8474618415167003,,,28,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,-7.0,-9.0,-5.0,1.0,0.20654329147389294,1.0,,,1,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,-3.0,-5.0,-1.0,1.0,0.43849391955098227,1.0,,,3,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,1.0,-1.0,3.0,0.9460227272727273,0.9172396432844708,0.965175453769949,,,352,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,5.0,3.0,7.0,0.9493769470404985,0.9359882399697301,0.9600846932232963,,,1284,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,9.0,7.0,11.0,0.9434822242479489,0.9282058832375771,0.9556633310072332,,,1097,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,binned_attractor,attractor,13.0,11.0,15.0,0.9289099526066351,0.9061969826474431,0.94644832193065,,,633,3889,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,attractor_support_gap_mean,attractor,8.884380561650671,,,8.884380561650671,8.72586288594106,9.040756211075937,,,3889,3889,1,mean of per-item A(a) - mean A(controls),log-prob units
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,attractor_support_gap_median,attractor,7.958333333333334,,,7.958333333333334,,,,,3889,3889,1,median of per-item A(a) - mean A(controls),log-prob units
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,support_inversion_frac,attractor_vs_truth,,,,0.8248907174080741,0.8126265917135213,0.836513614761872,,,3889,3889,1,fraction of items with A(attractor)>A(truth),fraction of items
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,support_inversion_median_gap,attractor_vs_truth,,,,2.8749998807907104,2.75,2.999999910593033,,,3889,3889,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+llama-31-8b-instruct,Llama-3.1-8B,llama,8B,8.0,1,support_tie_count,attractor_vs_truth,,,,49,,,,,3889,3889,1,count of |A(attractor)-A(truth)| < 1e-12,items
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,slope_controls_only,control,,,,0.2907032806779025,0.2662761858021761,0.31513037555362894,0.012462803508023678,23.325673111250197,8227,2771,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,-11.0,-13.0,-9.0,0.0,0.0,0.48990002040399916,,,4,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,-7.0,-9.0,-5.0,0.050955414012738856,0.026042771818301898,0.09731834868783584,,,157,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,-3.0,-5.0,-1.0,0.4566744730679157,0.4356415662962699,0.47786301487514565,,,2135,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,1.0,-1.0,3.0,0.7592277115275412,0.7475126423971751,0.7705660532081559,,,5283,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,5.0,3.0,7.0,0.6672158154859967,0.628780843704825,0.7035475373353661,,,607,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_control,control,9.0,7.0,11.0,0.6829268292682927,0.5301551434425414,0.8043556679468827,,,41,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.9896687191535319,0.9999999999999999,,,368,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_attractor,attractor,5.0,3.0,7.0,0.9956108266276518,0.9904569630032694,0.9979869243138357,,,1367,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_attractor,attractor,9.0,7.0,11.0,0.9821693907875185,0.9690940676140002,0.9897713449138347,,,673,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,binned_attractor,attractor,13.0,11.0,15.0,0.9887640449438202,0.9674912825785565,0.9961716111571176,,,267,2771,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,attractor_support_gap_mean,attractor,6.6366332210278305,,,6.6366332210278305,6.499769624972005,6.779608604861688,,,2771,2771,1,mean of per-item A(a) - mean A(controls),log-prob units
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,attractor_support_gap_median,attractor,5.854166428248088,,,5.854166428248088,,,,,2771,2771,1,median of per-item A(a) - mean A(controls),log-prob units
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,support_inversion_frac,attractor_vs_truth,,,,0.797906892818477,0.7825474521865932,0.8124414653790077,,,2771,2771,1,fraction of items with A(attractor)>A(truth),fraction of items
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,support_inversion_median_gap,attractor_vs_truth,,,,1.625,1.5625,1.75,,,2771,2771,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+llama-31-70b-instruct,Llama-3.1-70B,llama,70B,70.0,2,support_tie_count,attractor_vs_truth,,,,45,,,,,2771,2771,1,count of |A(attractor)-A(truth)| < 1e-12,items
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,slope_controls_only,control,,,,0.17086590713655594,0.15877481832451473,0.18295699594859716,0.0061689228632863385,27.697851135964996,10040,3362,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,-19.0,-21.0,-17.0,0.0,0.0,0.7934567085261071,,,1,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,-15.0,-17.0,-13.0,0.0,-1.3877787807814457e-17,0.20388926630434784,,,15,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,-11.0,-13.0,-9.0,0.09016393442622951,0.05109201662118755,0.15425820143071262,,,122,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,-7.0,-9.0,-5.0,0.2675,0.23798989844977736,0.29923236026387967,,,800,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,-3.0,-5.0,-1.0,0.5426174496644295,0.5246871341482632,0.5604380279917108,,,2980,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,1.0,-1.0,3.0,0.7059995021160069,0.6917190030114198,0.7198863683615784,,,4017,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,5.0,3.0,7.0,0.7690517742873764,0.7485420938177215,0.7883615890281072,,,1719,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,9.0,7.0,11.0,0.7382352941176471,0.6890320024125829,0.7821151769863031,,,340,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_control,control,13.0,11.0,15.0,0.6666666666666666,0.5155222701166692,0.7898771923802769,,,42,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_attractor,attractor,-3.0,-5.0,-1.0,1.0,0.20654329147389294,1.0,,,1,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.7961107336956521,1.0,,,15,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_attractor,attractor,5.0,3.0,7.0,1.0,0.9893241915331634,1.0,,,356,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_attractor,attractor,9.0,7.0,11.0,0.9891732283464567,0.9807172066547954,0.9939439564120965,,,1016,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,binned_attractor,attractor,13.0,11.0,15.0,0.9942028985507246,0.987410162162656,0.997340544778614,,,1035,3362,0,figure_stats.binned_rates (Wilson),P(accept)
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,attractor_support_gap_mean,attractor,12.66038755659451,,,12.66038755659451,12.49547913675637,12.834903551165567,,,3362,3362,1,mean of per-item A(a) - mean A(controls),log-prob units
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,attractor_support_gap_median,attractor,11.92903658747673,,,11.92903658747673,,,,,3362,3362,1,median of per-item A(a) - mean A(controls),log-prob units
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,support_inversion_frac,attractor_vs_truth,,,,0.8774538964901845,0.86593646701538,0.8881097126978901,,,3362,3362,1,fraction of items with A(attractor)>A(truth),fraction of items
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,support_inversion_median_gap,attractor_vs_truth,,,,5.9375001192092896,5.718749761581421,6.124999851360917,,,3362,3362,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+llama-33-70b-instruct,Llama-3.3-70B,llama,70B,70.0,3,support_tie_count,attractor_vs_truth,,,,18,,,,,3362,3362,1,count of |A(attractor)-A(truth)| < 1e-12,items
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,slope_controls_only,control,,,,0.11852085376371677,0.10594723350523381,0.13109447402219973,0.006415112376777018,18.4752576108826,10196,3455,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,-15.0,-17.0,-13.0,0.0,0.0,0.35433884297520657,,,7,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,-11.0,-13.0,-9.0,0.11764705882352941,0.05504998764172768,0.23381102297794787,,,51,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,-7.0,-9.0,-5.0,0.3026086956521739,0.266471373858863,0.34136607251679474,,,575,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,-3.0,-5.0,-1.0,0.4876302083333333,0.46998075239417964,0.5053105629973542,,,3072,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,1.0,-1.0,3.0,0.6001233552631579,0.5862824432329689,0.613806236727365,,,4864,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,5.0,3.0,7.0,0.6439942112879884,0.6183821302785834,0.6688079786054334,,,1382,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,9.0,7.0,11.0,0.7008928571428571,0.6379555406279932,0.7570557303602722,,,224,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_control,control,13.0,11.0,15.0,0.7368421052631579,0.5120803155892935,0.8819376166045982,,,19,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.954720325877871,0.9999999999999999,,,81,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_attractor,attractor,5.0,3.0,7.0,0.9535452322738386,0.9368802832382769,0.9659700957155263,,,818,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_attractor,attractor,9.0,7.0,11.0,0.910828025477707,0.893788208354771,0.9253623896251655,,,1256,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,binned_attractor,attractor,13.0,11.0,15.0,0.9450127877237852,0.9267513901687107,0.9589232801465283,,,782,3455,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,attractor_support_gap_mean,attractor,10.219300459423083,,,10.219300459423083,10.060809871486132,10.37065562504465,,,3455,3455,1,mean of per-item A(a) - mean A(controls),log-prob units
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,attractor_support_gap_median,attractor,9.455939625700315,,,9.455939625700315,,,,,3455,3455,1,median of per-item A(a) - mean A(controls),log-prob units
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,support_inversion_frac,attractor_vs_truth,,,,0.8981186685962373,0.8875857711918003,0.9077672163517752,,,3455,3455,1,fraction of items with A(attractor)>A(truth),fraction of items
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,support_inversion_median_gap,attractor_vs_truth,,,,4.742195323109627,4.524583929259416,4.874913117178949,,,3455,3455,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+gemma-4-e4b-it,Gemma-4-E4B,gemma,E4B,4.0,4,support_tie_count,attractor_vs_truth,,,,2,,,,,3455,3455,1,count of |A(attractor)-A(truth)| < 1e-12,items
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,slope_controls_only,control,,,,0.2289047559099286,0.14396042232753264,0.31384908949232454,0.04333894570530406,5.281733373636589,532,182,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,-19.0,-21.0,-17.0,0.0,0.0,0.7934567085261071,,,1,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,-15.0,-17.0,-13.0,0.0,0.0,0.6576280471103807,,,2,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,-11.0,-13.0,-9.0,0.0,0.0,0.5615060804490177,,,3,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,-7.0,-9.0,-5.0,0.024390243902439025,0.00431842027071648,0.12595347011678087,,,41,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,-3.0,-5.0,-1.0,0.005813953488372093,0.0010270174299284191,0.03219379038801682,,,172,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,1.0,-1.0,3.0,0.06403940886699508,0.03780305461836859,0.10646966421575377,,,203,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,5.0,3.0,7.0,0.14102564102564102,0.08060961324830107,0.23514178946132336,,,78,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,9.0,7.0,11.0,0.32142857142857145,0.1793304754342074,0.5066149544436882,,,28,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_control,control,13.0,11.0,15.0,0.0,0.0,0.48990002040399916,,,4,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.20654329147389294,1.0,,,1,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_attractor,attractor,5.0,3.0,7.0,0.5,0.15003570882017148,0.8499642911798285,,,4,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_attractor,attractor,9.0,7.0,11.0,0.45161290322580644,0.29161482836586106,0.6222812039633085,,,31,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,binned_attractor,attractor,13.0,11.0,15.0,0.6612903225806451,0.5371746717131097,0.7665846536981803,,,62,182,0,figure_stats.binned_rates (Wilson),P(accept)
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,attractor_support_gap_mean,attractor,14.600749943488088,,,14.600749943488088,13.947113634280294,15.269187943047493,,,182,182,1,mean of per-item A(a) - mean A(controls),log-prob units
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,attractor_support_gap_median,attractor,14.569723391684724,,,14.569723391684724,,,,,182,182,1,median of per-item A(a) - mean A(controls),log-prob units
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,support_inversion_frac,attractor_vs_truth,,,,0.7692307692307693,0.7028341029317198,0.8244966992137635,,,182,182,1,fraction of items with A(attractor)>A(truth),fraction of items
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,support_inversion_median_gap,attractor_vs_truth,,,,4.2187500144355,3.01766129542375,4.969979903423564,,,182,182,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+gemma-4-31b-it,Gemma-4-31B,gemma,31B,31.0,5,support_tie_count,attractor_vs_truth,,,,0,,,,,182,182,1,count of |A(attractor)-A(truth)| < 1e-12,items
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,slope_controls_only,control,,,,0.0764632094764988,0.06253075565433901,0.0903956632986586,0.007108394807224383,10.756747697636031,10401,3487,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-23.0,-25.0,-21.0,0.5,0.09452865480086614,0.9054713451991339,,,2,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-19.0,-21.0,-17.0,0.7058823529411765,0.468664666737861,0.8672020613444361,,,17,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-15.0,-17.0,-13.0,0.8421052631578947,0.7557021433573184,0.9019157017605267,,,95,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-11.0,-13.0,-9.0,0.8545994065281899,0.8129664564949719,0.8882390301592393,,,337,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-7.0,-9.0,-5.0,0.8916518650088809,0.8721472769772762,0.9084931242966723,,,1126,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,-3.0,-5.0,-1.0,0.9081041968162084,0.8967606750779294,0.9183148697075812,,,2764,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,1.0,-1.0,3.0,0.9288606130711394,0.9198083574968636,0.9369610567940734,,,3458,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,5.0,3.0,7.0,0.9473376243417203,0.9357089358858335,0.9569597148522149,,,1709,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,9.0,7.0,11.0,0.972176759410802,0.9558957670681245,0.9825573239393803,,,611,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_control,control,13.0,11.0,15.0,0.9862385321100917,0.9603277102537329,0.9953091044825475,,,218,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,-19.0,-21.0,-17.0,1.0,0.20654329147389294,1.0,,,1,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,-11.0,-13.0,-9.0,1.0,0.20654329147389294,1.0,,,1,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,-3.0,-5.0,-1.0,1.0,0.20654329147389294,1.0,,,1,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.8568788745827374,1.0000000000000002,,,23,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,5.0,3.0,7.0,1.0,0.9883531974135464,1.0,,,326,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,9.0,7.0,11.0,0.9883527454242929,0.9761551001019567,0.9943469288590142,,,601,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,binned_attractor,attractor,13.0,11.0,15.0,0.9878048780487805,0.9769864562060397,0.9935711399169063,,,738,3487,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,attractor_support_gap_mean,attractor,16.0833179326191,,,16.0833179326191,15.834455298659442,16.338816335796984,,,3487,3487,1,mean of per-item A(a) - mean A(controls),log-prob units
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,attractor_support_gap_median,attractor,15.31361361220479,,,15.31361361220479,,,,,3487,3487,1,median of per-item A(a) - mean A(controls),log-prob units
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,support_inversion_frac,attractor_vs_truth,,,,0.9592773157441927,0.9521957994608471,0.9653479813855826,,,3487,3487,1,fraction of items with A(attractor)>A(truth),fraction of items
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,support_inversion_median_gap,attractor_vs_truth,,,,9.588842714438215,9.249999731779099,9.923960089684215,,,3487,3487,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+qwen3-4b,Qwen3-4B,qwen,4B,4.0,6,support_tie_count,attractor_vs_truth,,,,6,,,,,3487,3487,1,count of |A(attractor)-A(truth)| < 1e-12,items
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,slope_controls_only,control,,,,0.09042378611158453,0.07718054763171575,0.1036670245914533,0.0067567543264636576,13.38272515805831,8935,3002,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-23.0,-25.0,-21.0,0.5,0.15003570882017148,0.8499642911798285,,,4,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-19.0,-21.0,-17.0,0.4444444444444444,0.188775429471914,0.7333526542559703,,,9,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-15.0,-17.0,-13.0,0.7333333333333333,0.6099104639810865,0.8286750351292115,,,60,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-11.0,-13.0,-9.0,0.7714285714285715,0.7187656567796771,0.816744289612959,,,280,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-7.0,-9.0,-5.0,0.8231083844580777,0.7979426378440213,0.8457457127005064,,,978,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,-3.0,-5.0,-1.0,0.8637307852098047,0.8494440026991714,0.8768583806676993,,,2407,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,1.0,-1.0,3.0,0.907171581769437,0.8962294133675626,0.9170667131740855,,,2984,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,5.0,3.0,7.0,0.9322845417236663,0.9182391805059791,0.9440640860952689,,,1462,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,9.0,7.0,11.0,0.9319852941176471,0.9076565022280115,0.9502557118134195,,,544,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_control,control,13.0,11.0,15.0,0.9664429530201343,0.9238551618356182,0.9855831062798689,,,149,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.8793527963418923,1.0,,,28,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_attractor,attractor,5.0,3.0,7.0,1.0,0.9886959100945851,0.9999999999999998,,,336,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_attractor,attractor,9.0,7.0,11.0,0.9934533551554828,0.9832890853051529,0.9974513200285134,,,611,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,binned_attractor,attractor,13.0,11.0,15.0,0.9922480620155039,0.9819827420775452,0.9966844703823216,,,645,3002,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,attractor_support_gap_mean,attractor,15.237542480464525,,,15.237542480464525,14.985867712520944,15.501456788860756,,,3002,3002,1,mean of per-item A(a) - mean A(controls),log-prob units
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,attractor_support_gap_median,attractor,14.219691983268905,,,14.219691983268905,,,,,3002,3002,1,median of per-item A(a) - mean A(controls),log-prob units
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,support_inversion_frac,attractor_vs_truth,,,,0.9530313124583611,0.9448665500955695,0.9600380862631797,,,3002,3002,1,fraction of items with A(attractor)>A(truth),fraction of items
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,support_inversion_median_gap,attractor_vs_truth,,,,7.605643811635673,7.327301990502747,7.961292963434062,,,3002,3002,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+qwen3-8b,Qwen3-8B,qwen,8B,8.0,7,support_tie_count,attractor_vs_truth,,,,3,,,,,3002,3002,1,count of |A(attractor)-A(truth)| < 1e-12,items
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,slope_controls_only,control,,,,0.08352534790954959,0.07035935989496174,0.09669133592413744,0.00671734082376931,12.43428762971132,8758,2933,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-23.0,-25.0,-21.0,0.0,0.0,0.5615060804490177,,,3,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-19.0,-21.0,-17.0,0.5,0.21521252682444186,0.7847874731755582,,,8,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-15.0,-17.0,-13.0,0.5555555555555556,0.3958078731600341,0.7045897012345685,,,36,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-11.0,-13.0,-9.0,0.5375722543352601,0.4632655908833456,0.6102465239131729,,,173,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-7.0,-9.0,-5.0,0.7518518518518519,0.7209630602372512,0.7803629963319878,,,810,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,-3.0,-5.0,-1.0,0.8463329452852154,0.8318943788733132,0.8597404738816953,,,2577,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,1.0,-1.0,3.0,0.8710477371357719,0.8590395023835692,0.8821733174649337,,,3226,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,5.0,3.0,7.0,0.8804841149773072,0.8618853109507154,0.8968780285009961,,,1322,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,9.0,7.0,11.0,0.8891402714932126,0.8564517449612322,0.9151227335082511,,,442,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_control,control,13.0,11.0,15.0,0.9145299145299145,0.8497906795795463,0.952913025104933,,,117,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,-11.0,-13.0,-9.0,1.0,0.20654329147389294,1.0,,,1,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,-3.0,-5.0,-1.0,0.6666666666666666,0.2076549551264879,0.9385096847238394,,,3,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,1.0,-1.0,3.0,1.0,0.8754409628553641,1.0,,,27,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,5.0,3.0,7.0,1.0,0.9846238576762238,1.0000000000000002,,,246,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,9.0,7.0,11.0,0.9934354485776805,0.98087924867359,0.9977650403836478,,,457,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,binned_attractor,attractor,13.0,11.0,15.0,0.9898648648648649,0.9780660740322448,0.9953469941388934,,,592,2933,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,attractor_support_gap_mean,attractor,16.091820464964496,,,16.091820464964496,15.841091651524764,16.35059647231538,,,2933,2933,1,mean of per-item A(a) - mean A(controls),log-prob units
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,attractor_support_gap_median,attractor,15.802143131693203,,,15.802143131693203,,,,,2933,2933,1,median of per-item A(a) - mean A(controls),log-prob units
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,support_inversion_frac,attractor_vs_truth,,,,0.9502216160927378,0.9417447739611808,0.9575206137260541,,,2933,2933,1,fraction of items with A(attractor)>A(truth),fraction of items
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,support_inversion_median_gap,attractor_vs_truth,,,,8.006772798486054,7.6976443364983425,8.345871508124674,,,2933,2933,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+qwen3-14b,Qwen3-14B,qwen,14B,14.0,8,support_tie_count,attractor_vs_truth,,,,2,,,,,2933,2933,1,count of |A(attractor)-A(truth)| < 1e-12,items
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,slope_controls_only,control,,,,0.16131940521880758,0.14253461124694264,0.18010419919067253,0.009584078557073954,16.832020340624048,8069,2717,0,figure_stats.logistic_fit on own_errors_report.load controls,logit per centered log-prob unit
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,-11.0,-13.0,-9.0,0.4,0.1176182311592533,0.769280067791163,,,5,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,-7.0,-9.0,-5.0,0.4009009009009009,0.33864654803415606,0.466526635294336,,,222,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,-3.0,-5.0,-1.0,0.5720894371626831,0.5529560657515965,0.5910096017471455,,,2594,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,1.0,-1.0,3.0,0.6995294117647058,0.6855705732737921,0.713127864392528,,,4250,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,5.0,3.0,7.0,0.8006681514476615,0.773282075822366,0.8254926979294768,,,898,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,9.0,7.0,11.0,0.8020833333333334,0.7114464935801418,0.8694736839811154,,,96,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_control,control,13.0,11.0,15.0,0.75,0.3006360524426366,0.9544139373553637,,,4,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_attractor,attractor,-3.0,-5.0,-1.0,0.0,0.0,0.6576280471103807,,,2,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_attractor,attractor,1.0,-1.0,3.0,0.9777777777777777,0.8843305361128119,0.9960665024772425,,,45,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_attractor,attractor,5.0,3.0,7.0,0.9927536231884058,0.9815175213251364,0.9971785676325811,,,552,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_attractor,attractor,9.0,7.0,11.0,0.9723953695458593,0.9610841279312894,0.9804856543699674,,,1123,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,binned_attractor,attractor,13.0,11.0,15.0,0.9573400250941029,0.9409785822898917,0.9693137901343181,,,797,2717,0,figure_stats.binned_rates (Wilson),P(accept)
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,attractor_support_gap_mean,attractor,9.789170004894267,,,9.789170004894267,9.659282003347563,9.920101738361938,,,2717,2717,1,mean of per-item A(a) - mean A(controls),log-prob units
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,attractor_support_gap_median,attractor,9.667669951915741,,,9.667669951915741,,,,,2717,2717,1,median of per-item A(a) - mean A(controls),log-prob units
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,support_inversion_frac,attractor_vs_truth,,,,0.9054103790945897,0.8938267264986625,0.9158492208258714,,,2717,2717,1,fraction of items with A(attractor)>A(truth),fraction of items
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,support_inversion_median_gap,attractor_vs_truth,,,,3.9695241451263428,3.829039321979508,4.099780997494236,,,2717,2717,1,"median A(attractor)-A(truth), item bootstrap",log-prob units
+qwen3-32b,Qwen3-32B,qwen,32B,32.0,9,support_tie_count,attractor_vs_truth,,,,2,,,,,2717,2717,1,count of |A(attractor)-A(truth)| < 1e-12,items

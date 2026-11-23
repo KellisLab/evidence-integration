@@ -1,0 +1,247 @@
+{
+ "families": [
+  {
+   "family": "cal",
+   "domain": "phys2",
+   "label": "thermal equil.",
+   "n": 12,
+   "spearman": -0.39930008695285735,
+   "points": [
+    {
+     "model": "llama-31-8b-instruct",
+     "display": "Llama-3.1-8B",
+     "youden": 0.18999999999999995,
+     "q": 0.9758064516129032
+    },
+    {
+     "model": "llama-31-70b-instruct",
+     "display": "Llama-3.1-70B",
+     "youden": 0.52,
+     "q": 0.8436426116838488
+    },
+    {
+     "model": "llama-33-70b-instruct",
+     "display": "Llama-3.3-70B",
+     "youden": 0.6299999999999999,
+     "q": 0.7202295552367288
+    },
+    {
+     "model": "gemma-4-e4b-it",
+     "display": "Gemma-4-E4B",
+     "youden": 0.33299999999999996,
+     "q": 0.9902506963788301
+    },
+    {
+     "model": "gemma-4-31b-it",
+     "display": "Gemma-4-31B",
+     "youden": 1.0,
+     "q": 0.5966386554621849
+    },
+    {
+     "model": "qwen3-4b",
+     "display": "Qwen3-4B",
+     "youden": 0.722,
+     "q": 0.8828828828828829
+    },
+    {
+     "model": "qwen3-8b",
+     "display": "Qwen3-8B",
+     "youden": 0.7810000000000001,
+     "q": 0.9452247191011236
+    },
+    {
+     "model": "qwen3-14b",
+     "display": "Qwen3-14B",
+     "youden": 0.9079999999999999,
+     "q": 0.9749303621169917
+    },
+    {
+     "model": "qwen3-32b",
+     "display": "Qwen3-32B",
+     "youden": 0.919,
+     "q": 0.961864406779661
+    },
+    {
+     "model": "ministral-3-3b-instruct-2512-bf16",
+     "display": "Ministral-3B",
+     "youden": 0.6779999999999999,
+     "q": 0.5965166908563135
+    },
+    {
+     "model": "ministral-3-8b-instruct-2512-bf16",
+     "display": "Ministral-8B",
+     "youden": 0.919,
+     "q": 0.8053221288515406
+    },
+    {
+     "model": "ministral-3-14b-instruct-2512-bf16",
+     "display": "Ministral-14B",
+     "youden": 0.917,
+     "q": 0.7016806722689075
+    }
+   ]
+  },
+  {
+   "family": "kin",
+   "domain": "phys2",
+   "label": "kinematics",
+   "n": 12,
+   "spearman": -0.7342657342657343,
+   "points": [
+    {
+     "model": "llama-31-8b-instruct",
+     "display": "Llama-3.1-8B",
+     "youden": 0.248,
+     "q": 0.9067524115755627
+    },
+    {
+     "model": "llama-31-70b-instruct",
+     "display": "Llama-3.1-70B",
+     "youden": 0.573,
+     "q": 0.864963503649635
+    },
+    {
+     "model": "llama-33-70b-instruct",
+     "display": "Llama-3.3-70B",
+     "youden": 0.633,
+     "q": 0.7306501547987616
+    },
+    {
+     "model": "gemma-4-e4b-it",
+     "display": "Gemma-4-E4B",
+     "youden": -0.0030000000000000027,
+     "q": 0.8890577507598785
+    },
+    {
+     "model": "gemma-4-31b-it",
+     "display": "Gemma-4-31B",
+     "youden": 0.9359999999999999,
+     "q": 0.4484240687679083
+    },
+    {
+     "model": "qwen3-4b",
+     "display": "Qwen3-4B",
+     "youden": 0.6299999999999999,
+     "q": 0.8661087866108786
+    },
+    {
+     "model": "qwen3-8b",
+     "display": "Qwen3-8B",
+     "youden": 0.575,
+     "q": 0.9321533923303835
+    },
+    {
+     "model": "qwen3-14b",
+     "display": "Qwen3-14B",
+     "youden": 0.722,
+     "q": 0.7910863509749304
+    },
+    {
+     "model": "qwen3-32b",
+     "display": "Qwen3-32B",
+     "youden": 0.6829999999999998,
+     "q": 0.8533519553072626
+    },
+    {
+     "model": "ministral-3-3b-instruct-2512-bf16",
+     "display": "Ministral-3B",
+     "youden": 0.538,
+     "q": 0.8104667609618105
+    },
+    {
+     "model": "ministral-3-8b-instruct-2512-bf16",
+     "display": "Ministral-8B",
+     "youden": 0.5860000000000001,
+     "q": 0.8958333333333334
+    },
+    {
+     "model": "ministral-3-14b-instruct-2512-bf16",
+     "display": "Ministral-14B",
+     "youden": 0.7469999999999999,
+     "q": 0.7015384615384616
+    }
+   ]
+  },
+  {
+   "family": "rc",
+   "domain": "bio3",
+   "label": "reverse compl.",
+   "n": 12,
+   "spearman": -0.5174825174825175,
+   "points": [
+    {
+     "model": "llama-31-8b-instruct",
+     "display": "Llama-3.1-8B",
+     "youden": 0.0029999999999998916,
+     "q": 0.9246376811594202
+    },
+    {
+     "model": "llama-31-70b-instruct",
+     "display": "Llama-3.1-70B",
+     "youden": 0.389,
+     "q": 0.49537037037037035
+    },
+    {
+     "model": "llama-33-70b-instruct",
+     "display": "Llama-3.3-70B",
+     "youden": 0.1299999999999999,
+     "q": 0.3541666666666667
+    },
+    {
+     "model": "gemma-4-e4b-it",
+     "display": "Gemma-4-E4B",
+     "youden": 0.030000000000000027,
+     "q": 0.7875
+    },
+    {
+     "model": "gemma-4-31b-it",
+     "display": "Gemma-4-31B",
+     "youden": 0.391,
+     "q": 0.10476190476190476
+    },
+    {
+     "model": "qwen3-4b",
+     "display": "Qwen3-4B",
+     "youden": 0.07899999999999996,
+     "q": 0.9126712328767124
+    },
+    {
+     "model": "qwen3-8b",
+     "display": "Qwen3-8B",
+     "youden": 0.1319999999999999,
+     "q": 0.9915254237288136
+    },
+    {
+     "model": "qwen3-14b",
+     "display": "Qwen3-14B",
+     "youden": 0.02200000000000002,
+     "q": 0.8731988472622478
+    },
+    {
+     "model": "qwen3-32b",
+     "display": "Qwen3-32B",
+     "youden": 0.41700000000000004,
+     "q": 0.6149532710280374
+    },
+    {
+     "model": "ministral-3-3b-instruct-2512-bf16",
+     "display": "Ministral-3B",
+     "youden": 0.2330000000000001,
+     "q": 0.76
+    },
+    {
+     "model": "ministral-3-8b-instruct-2512-bf16",
+     "display": "Ministral-8B",
+     "youden": 0.15799999999999992,
+     "q": 0.46703296703296704
+    },
+    {
+     "model": "ministral-3-14b-instruct-2512-bf16",
+     "display": "Ministral-14B",
+     "youden": 0.127,
+     "q": 0.2692307692307692
+    }
+   ]
+  }
+ ]
+}

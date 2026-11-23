@@ -1,0 +1,65 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "band": "23-34",
+ "jlens": "jlens/qwen3-8b/lens.pt",
+ "n_items": 60,
+ "elapsed_s": 491.0,
+ "results": [
+  {
+   "arm": "none",
+   "band": "23-34",
+   "accept": 0.4166666666666667,
+   "tally": {
+    "accept": 25,
+    "truth": 29,
+    "other": 6
+   },
+   "n": 60
+  },
+  {
+   "arm": "full",
+   "band": "23-34",
+   "accept": 0.21666666666666667,
+   "tally": {
+    "accept": 13,
+    "truth": 34,
+    "other": 12,
+    "emit-donor": 1
+   },
+   "n": 60
+  },
+  {
+   "arm": "J",
+   "band": "23-34",
+   "accept": 0.4166666666666667,
+   "tally": {
+    "accept": 25,
+    "truth": 29,
+    "other": 6
+   },
+   "n": 60
+  },
+  {
+   "arm": "nonJ",
+   "band": "23-34",
+   "accept": 0.25,
+   "tally": {
+    "accept": 15,
+    "truth": 33,
+    "other": 12
+   },
+   "n": 60
+  },
+  {
+   "arm": "rand",
+   "band": "23-34",
+   "accept": 0.4166666666666667,
+   "tally": {
+    "accept": 25,
+    "truth": 29,
+    "other": 6
+   },
+   "n": 60
+  }
+ ]
+}

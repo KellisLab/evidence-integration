@@ -1,0 +1,8 @@
+channel,key,label,value,x,layer,note
+attractor,peak,largest difference,-3.2355,-1,26,most negative = shown value promoted
+attractor,control_residue,max |difference| before the differing token,4.2e-05,,,14 of 462 cells exactly zero; causal attention forbids a real effect here
+attractor,embedding_row,"max |difference| at layer 0, excluding the differing token",0.0,,0,"embeddings of identical tokens are bit-identical, so this row is exactly zero away from the differing column"
+truth,peak,largest difference,0.3555,-9,32,most negative = shown value promoted
+truth,control_residue,max |difference| before the differing token,2.9e-05,,,14 of 462 cells exactly zero; causal attention forbids a real effect here
+truth,embedding_row,"max |difference| at layer 0, excluding the differing token",0.0,,0,"embeddings of identical tokens are bit-identical, so this row is exactly zero away from the differing column"
+,differing_token_offset,offset of the token the two prompts differ in,-9,-9,,0 = the answer slot
