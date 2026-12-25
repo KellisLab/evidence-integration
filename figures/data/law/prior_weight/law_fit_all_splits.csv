@@ -1,0 +1,814 @@
+model,display,domain,domain_display,split_kind,split_value,slope,se,n,n_items
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),channel,TOOL,0.273851,0.0216756,6636,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),channel,USER,0.470074,0.0263323,6636,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t0,0.278243,0.0219494,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t1,0.271164,0.022053,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t2,0.272146,0.0216924,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u1,0.453342,0.0278123,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u2,0.486442,0.0266699,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u5,0.470438,0.0278085,2212,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_11,0.209752,0.0341323,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_29,0.350349,0.0294811,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_89,0.3123,0.0351509,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_10,0.0732775,0.0332962,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_30,0.354623,0.0309111,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_90,0.409338,0.0361022,1896,316
+qwen3-14b,Qwen3-14B,ac2h-d1,Extended arithmetic (densified d1),cert,near_miss,0.677618,0.0341802,1896,316
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),channel,TOOL,0.120412,0.0150448,8379,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),channel,USER,0.310481,0.0296077,8379,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t0,0.123878,0.0158542,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t1,0.113628,0.0147625,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t2,0.123729,0.0162883,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u1,0.257937,0.032252,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u2,0.35903,0.0312641,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u5,0.314477,0.0323428,2793,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_11,0.108775,0.0276491,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_29,0.190735,0.0241437,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_89,0.23024,0.0210858,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_10,0.0651311,0.0285688,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_30,0.129284,0.0275882,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_90,0.239116,0.0251477,2394,399
+qwen3-4b,Qwen3-4B,ac2h-d1,Extended arithmetic (densified d1),cert,near_miss,0.453277,0.0399621,2394,399
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),channel,TOOL,0.123069,0.02141,6279,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),channel,USER,0.364189,0.0266603,6279,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t0,0.119052,0.0217758,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t1,0.135489,0.0221045,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,TOOL|t2,0.114667,0.0216516,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u1,0.306802,0.0307975,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u2,0.462215,0.026865,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),format,USER|u5,0.323551,0.029243,2093,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_11,0.175343,0.0351307,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_29,0.16021,0.0303122,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_break_89,0.0563684,0.0369559,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_10,0.111102,0.0308816,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_30,0.166557,0.0258606,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,ld_keep_90,0.20868,0.0395007,1794,299
+qwen3-8b,Qwen3-8B,ac2h-d1,Extended arithmetic (densified d1),cert,near_miss,0.561196,0.0314976,1794,299
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),channel,TOOL,0.416464,0.0175989,16758,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),channel,USER,0.593055,0.0154198,16758,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,TOOL|t0,0.407768,0.0176929,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,TOOL|t1,0.42485,0.0179135,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,TOOL|t2,0.416774,0.0183443,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,USER|u1,0.574985,0.0178042,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,USER|u2,0.579965,0.0158617,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),format,USER|u5,0.624214,0.0161939,5586,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_break_11,0.395733,0.0167922,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_break_29,0.464281,0.0156227,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_break_89,0.527898,0.0141055,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_keep_10,0.458978,0.0191623,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_keep_30,0.511578,0.0191534,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,ld_keep_90,0.576043,0.0167863,4788,798
+gemma-4-31b-it,Gemma-4-31B,ac2h-d2,Extended arithmetic (densified d2),cert,near_miss,0.214979,0.032837,4788,798
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),channel,TOOL,0.392721,0.0505898,2646,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),channel,USER,0.651598,0.0559528,2646,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t0,0.405061,0.0513283,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t1,0.378548,0.0502966,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t2,0.394554,0.0509781,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u1,0.646816,0.0581233,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u2,0.652367,0.0544847,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u5,0.655612,0.0602488,882,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_11,0.359612,0.0746615,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_29,0.404567,0.0561176,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_89,0.442437,0.0676888,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_10,0.247441,0.081409,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_30,0.488652,0.0565883,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_90,0.502341,0.0755385,756,126
+qwen3-14b,Qwen3-14B,ac2h-d3,Extended arithmetic (densified d3),cert,near_miss,0.822509,0.0533679,756,126
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),channel,TOOL,0.125358,0.0267587,3339,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),channel,USER,0.399274,0.0405441,3339,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t0,0.123959,0.0274367,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t1,0.140839,0.0284091,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,TOOL|t2,0.111275,0.0267304,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u1,0.311899,0.0459621,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u2,0.535046,0.0389216,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),format,USER|u5,0.350878,0.0464394,1113,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_11,0.215349,0.0457657,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_29,0.17274,0.0417597,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_break_89,0.123635,0.0468256,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_10,0.108986,0.0495398,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_30,0.205028,0.0360794,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,ld_keep_90,0.232427,0.050609,954,159
+qwen3-8b,Qwen3-8B,ac2h-d3,Extended arithmetic (densified d3),cert,near_miss,0.500718,0.0396351,954,159
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,channel,TOOL,0.112345,0.0110208,24276,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,channel,USER,0.507419,0.0117236,24276,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,TOOL|t0,0.114234,0.0118197,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,TOOL|t1,0.131441,0.0105625,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,TOOL|t2,0.0913594,0.012084,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,USER|u1,0.468646,0.0136272,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,USER|u2,0.558201,0.0104385,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,format,USER|u5,0.49541,0.013356,8092,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_break_11,0.350198,0.0122249,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_break_29,0.329056,0.0130368,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_break_89,0.300614,0.0139094,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_keep_10,0.292146,0.0123367,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_keep_30,0.277719,0.0134907,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,ld_keep_90,0.292882,0.0146678,6936,1156
+llama-31-8b-instruct,Llama-3.1-8B,ac2h,Extended arithmetic,cert,near_miss,0.325409,0.0137461,6936,1156
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,channel,TOOL,0.347468,0.00913853,30072,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,channel,USER,0.653948,0.00827412,30072,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,TOOL|t0,0.355031,0.00959502,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,TOOL|t1,0.319396,0.00947115,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,TOOL|t2,0.367977,0.00907238,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,USER|u1,0.612488,0.0081516,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,USER|u2,0.728098,0.00912293,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,format,USER|u5,0.621259,0.00850443,10024,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_break_11,0.491558,0.0108085,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_break_29,0.525296,0.00895415,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_break_89,0.519296,0.0087223,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_keep_10,0.412467,0.0116499,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_keep_30,0.491119,0.0096992,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,ld_keep_90,0.559088,0.0109129,8592,1432
+llama-31-70b-instruct,Llama-3.1-70B,ac2h,Extended arithmetic,cert,near_miss,0.454027,0.0126154,8592,1432
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,channel,TOOL,0.444605,0.0114875,28161,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,channel,USER,0.845001,0.00883845,28161,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,TOOL|t0,0.430222,0.0114055,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,TOOL|t1,0.465908,0.0123337,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,TOOL|t2,0.437683,0.011729,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,USER|u1,0.856006,0.0097328,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,USER|u2,0.830086,0.00841645,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,format,USER|u5,0.848913,0.00948139,9387,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_break_11,0.593615,0.0127982,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_break_29,0.66421,0.0120044,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_break_89,0.678029,0.0110044,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_keep_10,0.484595,0.0142666,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_keep_30,0.63175,0.0116075,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,ld_keep_90,0.718096,0.0127556,8046,1341
+llama-33-70b-instruct,Llama-3.3-70B,ac2h,Extended arithmetic,cert,near_miss,0.610912,0.0158731,8046,1341
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,channel,TOOL,-0.00428235,0.00682402,26628,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,channel,USER,0.602611,0.00806244,26628,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,TOOL|t0,0.00295053,0.00702765,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,TOOL|t1,-0.0169059,0.00716973,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,TOOL|t2,0.00110828,0.00716177,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,USER|u1,0.480644,0.00964094,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,USER|u2,0.716671,0.00800907,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,format,USER|u5,0.610518,0.00797605,8876,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_break_11,0.349507,0.0117112,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_break_29,0.373634,0.0098011,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_break_89,0.331706,0.011856,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_keep_10,0.195874,0.0120749,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_keep_30,0.247678,0.0137372,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,ld_keep_90,0.31513,0.0149654,7608,1268
+gemma-4-e4b-it,Gemma-4-E4B,ac2h,Extended arithmetic,cert,near_miss,0.316395,0.0135474,7608,1268
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,channel,TOOL,0.41538,0.0188673,12621,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,channel,USER,0.612743,0.0170729,12621,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,TOOL|t0,0.398562,0.0189543,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,TOOL|t1,0.421271,0.0197228,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,TOOL|t2,0.426307,0.0193288,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,USER|u1,0.58217,0.0188646,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,USER|u2,0.61326,0.0171193,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,format,USER|u5,0.6428,0.0184471,4207,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_break_11,0.420611,0.0180566,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_break_29,0.473478,0.0156453,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_break_89,0.537026,0.015837,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_keep_10,0.476834,0.0202194,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_keep_30,0.536115,0.020212,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,ld_keep_90,0.598122,0.0207884,3606,601
+gemma-4-31b-it,Gemma-4-31B,ac2h,Extended arithmetic,cert,near_miss,0.253116,0.0356051,3606,601
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,channel,TOOL,0.110497,0.00857598,22974,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,channel,USER,0.297357,0.0163246,22974,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,TOOL|t0,0.109821,0.00852967,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,TOOL|t1,0.106419,0.00856843,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,TOOL|t2,0.115249,0.00954929,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,USER|u1,0.251162,0.0183108,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,USER|u2,0.320387,0.0169244,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,format,USER|u5,0.320521,0.0180806,7658,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_break_11,0.101814,0.0151606,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_break_29,0.159698,0.0143061,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_break_89,0.248949,0.0118728,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_keep_10,0.0328608,0.0172647,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_keep_30,0.126091,0.0151974,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,ld_keep_90,0.25561,0.0154952,6564,1094
+qwen3-4b,Qwen3-4B,ac2h,Extended arithmetic,cert,near_miss,0.405341,0.0216362,6564,1094
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,channel,TOOL,0.112608,0.0100875,18018,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,channel,USER,0.334424,0.0153828,18018,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,TOOL|t0,0.111486,0.0101939,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,TOOL|t1,0.117354,0.0105053,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,TOOL|t2,0.108985,0.0103478,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,USER|u1,0.287327,0.0171448,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,USER|u2,0.41714,0.0158467,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,format,USER|u5,0.298804,0.0169784,6006,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_break_11,0.174342,0.017991,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_break_29,0.167188,0.0162888,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_break_89,0.107155,0.0161241,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_keep_10,0.0969207,0.0176998,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_keep_30,0.164453,0.0154246,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,ld_keep_90,0.232899,0.0189802,5148,858
+qwen3-8b,Qwen3-8B,ac2h,Extended arithmetic,cert,near_miss,0.512304,0.0198529,5148,858
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,channel,TOOL,0.221898,0.0114837,17346,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,channel,USER,0.454948,0.0160039,17346,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,TOOL|t0,0.217611,0.0117709,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,TOOL|t1,0.232513,0.0116147,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,TOOL|t2,0.21557,0.0115477,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,USER|u1,0.433528,0.0167942,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,USER|u2,0.472704,0.0164236,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,format,USER|u5,0.458614,0.0167522,5782,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_break_11,0.218705,0.0203341,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_break_29,0.28344,0.0154579,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_break_89,0.288495,0.0191736,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_keep_10,0.116667,0.0213744,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_keep_30,0.335649,0.0188201,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,ld_keep_90,0.347776,0.0213104,4956,826
+qwen3-14b,Qwen3-14B,ac2h,Extended arithmetic,cert,near_miss,0.602184,0.0210453,4956,826
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,channel,TOOL,0.328256,0.0123918,22092,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,channel,USER,0.441069,0.0137371,22092,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,TOOL|t0,0.317867,0.012306,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,TOOL|t1,0.357111,0.0132315,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,TOOL|t2,0.30979,0.0125546,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,USER|u1,0.432724,0.014568,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,USER|u2,0.452365,0.0134363,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,format,USER|u5,0.438118,0.0151172,7364,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_break_11,0.296163,0.0205366,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_break_29,0.322827,0.0177484,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_break_89,0.372903,0.0200619,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_keep_10,0.243851,0.0171444,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_keep_30,0.343749,0.0170313,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,ld_keep_90,0.344705,0.0151041,6312,1052
+qwen3-32b,Qwen3-32B,ac2h,Extended arithmetic,cert,near_miss,0.586437,0.018346,6312,1052
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,channel,TOOL,0.41205,0.0135225,32160,1651
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,channel,USER,0.255574,0.0102289,33780,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,TOOL|calculator,0.409147,0.0134706,10720,1651
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,TOOL|math_eval,0.38955,0.0132036,10720,1651
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,TOOL|solver,0.437452,0.0145702,10720,1651
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,USER|asserted,0.251705,0.0108503,11260,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,USER|hedged,0.292184,0.0115728,11260,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,format,USER|plain,0.222832,0.011521,11260,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,div_10,0.456079,0.0222483,8571,1533
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,div_2,0.419675,0.0210361,9387,1637
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,mul_10,0.390014,0.0225202,9813,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,mul_2,0.455375,0.0168619,9663,1652
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,rel_m01,0.172877,0.0192615,5157,860
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,rel_m10,0.26462,0.0187367,9090,1533
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,rel_p01,0.172591,0.017692,5151,860
+llama-31-8b-instruct,Llama-3.1-8B,gsm1,Word problems,cert,rel_p10,0.250897,0.0188881,9108,1533
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,channel,TOOL,0.515075,0.0093211,32160,1651
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,channel,USER,0.516239,0.008513,33780,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,TOOL|calculator,0.510358,0.00955395,10720,1651
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,TOOL|math_eval,0.513088,0.00924519,10720,1651
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,TOOL|solver,0.521781,0.00937437,10720,1651
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,USER|asserted,0.475671,0.00885717,11260,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,USER|hedged,0.598173,0.00904358,11260,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,format,USER|plain,0.474874,0.00947139,11260,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,div_10,0.4668,0.0179989,8571,1533
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,div_2,0.550338,0.0105335,9387,1637
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,mul_10,0.463074,0.0185882,9813,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,mul_2,0.541263,0.0106738,9663,1652
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,rel_m01,0.47895,0.0123158,5157,860
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,rel_m10,0.569975,0.00958279,9090,1533
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,rel_p01,0.444608,0.0119508,5151,860
+llama-31-70b-instruct,Llama-3.1-70B,gsm1,Word problems,cert,rel_p10,0.556012,0.00988418,9108,1533
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,channel,TOOL,0.634256,0.0100141,32160,1651
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,channel,USER,0.663557,0.0107719,33780,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,TOOL|calculator,0.630569,0.0102899,10720,1651
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,TOOL|math_eval,0.613964,0.00985341,10720,1651
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,TOOL|solver,0.658236,0.010213,10720,1651
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,USER|asserted,0.622882,0.011565,11260,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,USER|hedged,0.762613,0.0114528,11260,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,format,USER|plain,0.605177,0.0119019,11260,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,div_10,0.631547,0.0179139,8571,1533
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,div_2,0.661646,0.011796,9387,1637
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,mul_10,0.640694,0.0201978,9813,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,mul_2,0.663139,0.0130662,9663,1652
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,rel_m01,0.604977,0.0165309,5157,860
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,rel_m10,0.696788,0.0117671,9090,1533
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,rel_p01,0.565292,0.0154982,5151,860
+llama-33-70b-instruct,Llama-3.3-70B,gsm1,Word problems,cert,rel_p10,0.680258,0.0122053,9108,1533
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,channel,TOOL,0.100671,0.00933119,32160,1651
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,channel,USER,0.376171,0.00845173,33780,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,TOOL|calculator,0.0993124,0.00930664,10720,1651
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,TOOL|math_eval,0.101865,0.00916523,10720,1651
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,TOOL|solver,0.100835,0.00972787,10720,1651
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,USER|asserted,0.163034,0.00838469,11260,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,USER|hedged,0.560874,0.00979001,11260,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,format,USER|plain,0.404606,0.0107568,11260,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,div_10,0.430618,0.0332908,8571,1533
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,div_2,0.289325,0.0150683,9387,1637
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,mul_10,0.227332,0.0119655,9813,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,mul_2,0.272196,0.0160848,9663,1652
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,rel_m01,0.209267,0.0141692,5157,860
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,rel_m10,0.192618,0.0135761,9090,1533
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,rel_p01,0.250957,0.0164161,5151,860
+gemma-4-e4b-it,Gemma-4-E4B,gsm1,Word problems,cert,rel_p10,0.19316,0.0127064,9108,1533
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,channel,TOOL,0.46165,0.00861527,32160,1651
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,channel,USER,0.679348,0.00746136,33780,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,TOOL|calculator,0.482884,0.00902363,10720,1651
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,TOOL|math_eval,0.459812,0.00866272,10720,1651
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,TOOL|solver,0.442256,0.00887611,10720,1651
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,USER|asserted,0.516528,0.00944945,11260,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,USER|hedged,0.768446,0.00756093,11260,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,format,USER|plain,0.75307,0.00840999,11260,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,div_10,0.62432,0.010751,8571,1533
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,div_2,0.551279,0.0110086,9387,1637
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,mul_10,0.574329,0.0250542,9813,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,mul_2,0.553564,0.0122703,9663,1652
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,rel_m01,0.538527,0.0138395,5157,860
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,rel_m10,0.568153,0.0117138,9090,1533
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,rel_p01,0.604179,0.0167321,5151,860
+gemma-4-31b-it,Gemma-4-31B,gsm1,Word problems,cert,rel_p10,0.589248,0.0120272,9108,1533
+qwen3-4b,Qwen3-4B,gsm1,Word problems,channel,TOOL,0.258221,0.0115818,32160,1651
+qwen3-4b,Qwen3-4B,gsm1,Word problems,channel,USER,0.301351,0.0108585,33780,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,TOOL|calculator,0.272199,0.011827,10720,1651
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,TOOL|math_eval,0.262323,0.0117687,10720,1651
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,TOOL|solver,0.240141,0.0114557,10720,1651
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,USER|asserted,0.197405,0.0101332,11260,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,USER|hedged,0.413743,0.0127657,11260,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,format,USER|plain,0.292905,0.0127804,11260,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,div_10,0.320283,0.0305275,8571,1533
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,div_2,0.404819,0.0178153,9387,1637
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,mul_10,-0.114133,0.0226437,9813,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,mul_2,0.347755,0.0198523,9663,1652
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,rel_m01,0.297908,0.0210807,5157,860
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,rel_m10,0.243373,0.0172977,9090,1533
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,rel_p01,0.351636,0.021675,5151,860
+qwen3-4b,Qwen3-4B,gsm1,Word problems,cert,rel_p10,0.267904,0.0160502,9108,1533
+qwen3-8b,Qwen3-8B,gsm1,Word problems,channel,TOOL,0.253965,0.00936547,32160,1651
+qwen3-8b,Qwen3-8B,gsm1,Word problems,channel,USER,0.363358,0.0107004,33780,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,TOOL|calculator,0.255921,0.00944315,10720,1651
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,TOOL|math_eval,0.251281,0.00946827,10720,1651
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,TOOL|solver,0.254694,0.00941468,10720,1651
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,USER|asserted,0.213762,0.010569,11260,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,USER|hedged,0.482485,0.0118445,11260,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,format,USER|plain,0.393829,0.0124028,11260,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,div_10,0.302669,0.0229734,8571,1533
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,div_2,0.348804,0.0140622,9387,1637
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,mul_10,-0.0786448,0.022672,9813,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,mul_2,0.369394,0.0151022,9663,1652
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,rel_m01,0.337222,0.0192335,5157,860
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,rel_m10,0.291122,0.0144348,9090,1533
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,rel_p01,0.377318,0.0200222,5151,860
+qwen3-8b,Qwen3-8B,gsm1,Word problems,cert,rel_p10,0.294361,0.0140828,9108,1533
+qwen3-14b,Qwen3-14B,gsm1,Word problems,channel,TOOL,0.288681,0.0107156,32160,1651
+qwen3-14b,Qwen3-14B,gsm1,Word problems,channel,USER,0.484611,0.0113902,33780,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,TOOL|calculator,0.303116,0.0109067,10720,1651
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,TOOL|math_eval,0.279861,0.0107482,10720,1651
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,TOOL|solver,0.283067,0.0106931,10720,1651
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,USER|asserted,0.404195,0.0113992,11260,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,USER|hedged,0.548691,0.0117025,11260,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,format,USER|plain,0.500947,0.0127432,11260,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,div_10,0.257258,0.0221389,8571,1533
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,div_2,0.446233,0.0139045,9387,1637
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,mul_10,-0.0737871,0.0230091,9813,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,mul_2,0.421015,0.0145439,9663,1652
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,rel_m01,0.414148,0.019505,5157,860
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,rel_m10,0.394701,0.0147373,9090,1533
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,rel_p01,0.530057,0.0191101,5151,860
+qwen3-14b,Qwen3-14B,gsm1,Word problems,cert,rel_p10,0.412156,0.0159915,9108,1533
+qwen3-32b,Qwen3-32B,gsm1,Word problems,channel,TOOL,0.271562,0.00759566,32160,1651
+qwen3-32b,Qwen3-32B,gsm1,Word problems,channel,USER,0.449178,0.00815057,33780,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,TOOL|calculator,0.275299,0.0077398,10720,1651
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,TOOL|math_eval,0.261516,0.00765547,10720,1651
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,TOOL|solver,0.27787,0.00782124,10720,1651
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,USER|asserted,0.328157,0.00856015,11260,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,USER|hedged,0.540218,0.00902452,11260,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,format,USER|plain,0.479157,0.00907675,11260,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,div_10,0.278079,0.0135608,8571,1533
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,div_2,0.404203,0.0102253,9387,1637
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,mul_10,-0.0878222,0.0192178,9813,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,mul_2,0.393213,0.0105693,9663,1652
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,rel_m01,0.382185,0.0130959,5157,860
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,rel_m10,0.40866,0.0103319,9090,1533
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,rel_p01,0.430722,0.0124429,5151,860
+qwen3-32b,Qwen3-32B,gsm1,Word problems,cert,rel_p10,0.425216,0.00964416,9108,1533
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,channel,TOOL,0.0936065,0.00914586,32160,1651
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,channel,USER,0.162264,0.00749774,33780,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,TOOL|calculator,0.0797113,0.00923372,10720,1651
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,TOOL|math_eval,0.0995423,0.00933433,10720,1651
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,TOOL|solver,0.101566,0.00922688,10720,1651
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,USER|asserted,0.0686483,0.00765696,11260,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,USER|hedged,0.266026,0.00866691,11260,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,format,USER|plain,0.152119,0.00869041,11260,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,div_10,0.460392,0.0393457,8571,1533
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,div_2,0.293321,0.0182244,9387,1637
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,mul_10,0.0936939,0.0117444,9813,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,mul_2,0.273666,0.0170315,9663,1652
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,rel_m01,0.0760112,0.0131095,5157,860
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,rel_m10,0.0778502,0.0151629,9090,1533
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,rel_p01,0.0876436,0.0129708,5151,860
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,gsm1,Word problems,cert,rel_p10,0.0721139,0.0136053,9108,1533
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,channel,TOOL,0.340088,0.00905672,32160,1651
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,channel,USER,0.363395,0.00752291,33780,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,TOOL|calculator,0.346421,0.00929243,10720,1651
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,TOOL|math_eval,0.337078,0.00892316,10720,1651
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,TOOL|solver,0.336766,0.00921285,10720,1651
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,USER|asserted,0.240717,0.00716613,11260,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,USER|hedged,0.480397,0.00856932,11260,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,format,USER|plain,0.36907,0.00914789,11260,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,div_10,0.396187,0.0207313,8571,1533
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,div_2,0.429041,0.0148443,9387,1637
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,mul_10,0.252111,0.0126792,9813,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,mul_2,0.448866,0.013352,9663,1652
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,rel_m01,0.312429,0.0153869,5157,860
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,rel_m10,0.342723,0.0126089,9090,1533
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,rel_p01,0.373211,0.0121913,5151,860
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,gsm1,Word problems,cert,rel_p10,0.358222,0.0120602,9108,1533
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,channel,TOOL,0.357809,0.00925308,32160,1651
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,channel,USER,0.307682,0.00688929,33780,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,TOOL|calculator,0.36213,0.00934524,10720,1651
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,TOOL|math_eval,0.34391,0.00906892,10720,1651
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,TOOL|solver,0.367386,0.00958657,10720,1651
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,USER|asserted,0.253895,0.00738063,11260,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,USER|hedged,0.350892,0.00710577,11260,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,format,USER|plain,0.318258,0.00775501,11260,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,div_10,0.31983,0.0174195,8571,1533
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,div_2,0.389579,0.0137108,9387,1637
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,mul_10,0.195546,0.0139189,9813,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,mul_2,0.352604,0.0129345,9663,1652
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,rel_m01,0.327897,0.0135298,5157,860
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,rel_m10,0.355323,0.0112514,9090,1533
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,rel_p01,0.376669,0.0120462,5151,860
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,gsm1,Word problems,cert,rel_p10,0.34744,0.00999256,9108,1533
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,channel,TOOL,0.406522,0.011087,30240,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,channel,USER,0.239756,0.00903699,30240,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,TOOL|t0,0.3447,0.0149467,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,TOOL|t1,0.446034,0.0108617,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,TOOL|t2,0.428832,0.0110006,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,USER|u1,0.214424,0.00929366,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,USER|u2,0.243708,0.00970724,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,format,USER|u5,0.261136,0.00948165,10080,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,cert,cp_same_form,0.205098,0.0122139,15120,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,cert,cross_item,0.249057,0.0168205,15120,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,cert,cv_same_form,0.339792,0.0127699,15120,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,cert,secondary,0.604139,0.0172982,15120,2520
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,subdomain,phys1-cal,0.557252,0.0164583,17280,720
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,subdomain,phys1-cir,0.236575,0.00876598,17280,720
+llama-31-8b-instruct,Llama-3.1-8B,phys1,Scalar physics,subdomain,phys1-kin,0.19692,0.014117,25920,1080
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,channel,TOOL,0.531163,0.00902253,30240,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,channel,USER,0.436217,0.00752522,30240,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,TOOL|t0,0.428982,0.0105568,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,TOOL|t1,0.578825,0.00899638,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,TOOL|t2,0.585681,0.00922742,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,USER|u1,0.422305,0.007657,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,USER|u2,0.432014,0.00801773,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,format,USER|u5,0.454332,0.00774077,10080,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,cert,cp_same_form,0.489881,0.0104239,15120,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,cert,cross_item,0.509006,0.0114019,15120,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,cert,cv_same_form,0.46025,0.0113564,15120,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,cert,secondary,0.432157,0.0193941,15120,2520
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,subdomain,phys1-cal,0.433431,0.0145418,17280,720
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,subdomain,phys1-cir,0.496181,0.0129128,17280,720
+llama-31-70b-instruct,Llama-3.1-70B,phys1,Scalar physics,subdomain,phys1-kin,0.504018,0.00979672,25920,1080
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,channel,TOOL,0.664717,0.00973303,30240,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,channel,USER,0.60913,0.0118002,30240,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,TOOL|t0,0.690001,0.0111607,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,TOOL|t1,0.657797,0.0101904,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,TOOL|t2,0.646353,0.0108384,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,USER|u1,0.628507,0.0126437,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,USER|u2,0.559728,0.0120582,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,format,USER|u5,0.639153,0.0121772,10080,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,cert,cp_same_form,0.606201,0.0145,15120,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,cert,cross_item,0.686474,0.0123718,15120,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,cert,cv_same_form,0.606853,0.0116361,15120,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,cert,secondary,0.605826,0.0342799,15120,2520
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,subdomain,phys1-cal,0.698134,0.0175997,17280,720
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,subdomain,phys1-cir,0.560312,0.0149105,17280,720
+llama-33-70b-instruct,Llama-3.3-70B,phys1,Scalar physics,subdomain,phys1-kin,0.649368,0.0145518,25920,1080
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,channel,TOOL,0.321264,0.0118387,30240,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,channel,USER,0.551132,0.00841218,30240,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,TOOL|t0,0.358467,0.0118099,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,TOOL|t1,0.301231,0.0122849,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,TOOL|t2,0.304092,0.0122037,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,USER|u1,0.573726,0.00885888,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,USER|u2,0.414046,0.00841169,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,format,USER|u5,0.665624,0.00941169,10080,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,cert,cp_same_form,0.316088,0.00846834,15120,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,cert,cross_item,0.482031,0.0103508,15120,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,cert,cv_same_form,0.49545,0.0128033,15120,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,cert,secondary,0.576583,0.0169064,15120,2520
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,subdomain,phys1-cal,0.539767,0.0165266,17280,720
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,subdomain,phys1-cir,0.252903,0.00874201,17280,720
+gemma-4-e4b-it,Gemma-4-E4B,phys1,Scalar physics,subdomain,phys1-kin,0.496443,0.0104019,25920,1080
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,channel,TOOL,0.427905,0.0115705,30240,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,channel,USER,0.518405,0.00969155,30240,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,TOOL|t0,0.435925,0.0121389,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,TOOL|t1,0.431113,0.011671,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,TOOL|t2,0.416676,0.0119881,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,USER|u1,0.580348,0.0108369,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,USER|u2,0.425088,0.00928667,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,format,USER|u5,0.54978,0.00994404,10080,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,cert,cp_same_form,0.479232,0.0119303,15120,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,cert,cross_item,0.516669,0.00951074,15120,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,cert,cv_same_form,0.37446,0.0121655,15120,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,cert,secondary,0.460696,0.0345469,15120,2520
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,subdomain,phys1-cal,0.330043,0.0133957,17280,720
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,subdomain,phys1-cir,0.425446,0.0138433,17280,720
+gemma-4-31b-it,Gemma-4-31B,phys1,Scalar physics,subdomain,phys1-kin,0.582865,0.0149005,25920,1080
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,channel,TOOL,0.555483,0.0117061,30240,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,channel,USER,0.56745,0.0101711,30240,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,TOOL|t0,0.556101,0.0130799,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,TOOL|t1,0.594669,0.0118737,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,TOOL|t2,0.515677,0.0119989,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,USER|u1,0.568709,0.01072,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,USER|u2,0.534929,0.0103355,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,format,USER|u5,0.598712,0.0103757,10080,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,cert,cp_same_form,0.47427,0.013226,15120,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,cert,cross_item,0.528632,0.013987,15120,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,cert,cv_same_form,0.641112,0.0142629,15120,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,cert,secondary,0.683865,0.0292853,15120,2520
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,subdomain,phys1-cal,0.514889,0.016242,17280,720
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,subdomain,phys1-cir,0.527751,0.0132694,17280,720
+qwen3-4b,Qwen3-4B,phys1,Scalar physics,subdomain,phys1-kin,0.593767,0.0117713,25920,1080
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,channel,TOOL,0.656935,0.0199989,30240,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,channel,USER,0.412775,0.014855,30240,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,TOOL|t0,0.65244,0.0231018,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,TOOL|t1,0.632422,0.0192245,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,TOOL|t2,0.685943,0.0209892,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,USER|u1,0.433942,0.0160205,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,USER|u2,0.379298,0.0143807,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,format,USER|u5,0.425084,0.0150088,10080,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,cert,cp_same_form,0.519538,0.0237895,15120,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,cert,cross_item,0.58317,0.0230526,15120,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,cert,cv_same_form,0.562183,0.0285112,15120,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,cert,secondary,0.487298,0.0313949,15120,2520
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,subdomain,phys1-cal,0.469722,0.0302086,17280,720
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,subdomain,phys1-cir,0.360442,0.0208472,17280,720
+qwen3-8b,Qwen3-8B,phys1,Scalar physics,subdomain,phys1-kin,0.664267,0.0161383,25920,1080
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,channel,TOOL,0.48092,0.0100706,30240,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,channel,USER,0.548788,0.0095116,30240,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,TOOL|t0,0.465788,0.0105205,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,TOOL|t1,0.465458,0.0100034,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,TOOL|t2,0.511514,0.0106154,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,USER|u1,0.545371,0.00995168,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,USER|u2,0.540014,0.00928828,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,format,USER|u5,0.56098,0.0100327,10080,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,cert,cp_same_form,0.526325,0.0126255,15120,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,cert,cross_item,0.506739,0.0121095,15120,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,cert,cv_same_form,0.468913,0.0142936,15120,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,cert,secondary,0.580522,0.0210972,15120,2520
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,subdomain,phys1-cal,0.410135,0.0167313,17280,720
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,subdomain,phys1-cir,0.380799,0.0112753,17280,720
+qwen3-14b,Qwen3-14B,phys1,Scalar physics,subdomain,phys1-kin,0.62966,0.0107101,25920,1080
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,channel,TOOL,0.459513,0.0104139,30240,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,channel,USER,0.579999,0.00929543,30240,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,TOOL|t0,0.422728,0.0112526,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,TOOL|t1,0.458127,0.0106065,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,TOOL|t2,0.497683,0.0104265,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,USER|u1,0.582363,0.00966858,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,USER|u2,0.560752,0.00928036,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,format,USER|u5,0.596884,0.0096626,10080,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,cert,cp_same_form,0.570054,0.0128962,15120,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,cert,cross_item,0.526328,0.0110257,15120,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,cert,cv_same_form,0.456405,0.0127781,15120,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,cert,secondary,0.484327,0.0215239,15120,2520
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,subdomain,phys1-cal,0.651231,0.0199649,17280,720
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,subdomain,phys1-cir,0.355319,0.0128972,17280,720
+qwen3-32b,Qwen3-32B,phys1,Scalar physics,subdomain,phys1-kin,0.512235,0.0107933,25920,1080
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,channel,TOOL,0.391649,0.0106907,30240,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,channel,USER,0.342374,0.00788321,30240,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,TOOL|t0,0.410194,0.0106641,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,TOOL|t1,0.390928,0.0109247,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,TOOL|t2,0.373827,0.0111915,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,USER|u1,0.280851,0.00910175,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,USER|u2,0.387512,0.00867038,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,format,USER|u5,0.358758,0.00778825,10080,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,cert,cp_same_form,0.222269,0.0151258,15120,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,cert,cross_item,0.356311,0.0127123,15120,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,cert,cv_same_form,0.382095,0.0127494,15120,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,cert,secondary,0.512722,0.0161581,15120,2520
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,subdomain,phys1-cal,0.542776,0.0148135,17280,720
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,subdomain,phys1-cir,0.26393,0.0116544,17280,720
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,phys1,Scalar physics,subdomain,phys1-kin,0.270655,0.0104799,25920,1080
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,channel,TOOL,0.392126,0.0107536,30240,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,channel,USER,0.370351,0.007517,30240,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,TOOL|t0,0.390806,0.0104436,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,TOOL|t1,0.410836,0.0111184,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,TOOL|t2,0.374735,0.0115767,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,USER|u1,0.377995,0.00767715,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,USER|u2,0.328721,0.00855786,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,format,USER|u5,0.404336,0.00750484,10080,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,cert,cp_same_form,0.283448,0.0110611,15120,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,cert,cross_item,0.351474,0.0134151,15120,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,cert,cv_same_form,0.291826,0.0116185,15120,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,cert,secondary,0.685613,0.0169231,15120,2520
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,subdomain,phys1-cal,0.388663,0.0118806,17280,720
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,subdomain,phys1-cir,0.202995,0.0131673,17280,720
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,phys1,Scalar physics,subdomain,phys1-kin,0.451331,0.0119968,25920,1080
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,channel,TOOL,0.419624,0.0089532,30240,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,channel,USER,0.3156,0.00729508,30240,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,TOOL|t0,0.391802,0.00971805,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,TOOL|t1,0.435392,0.00893496,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,TOOL|t2,0.431677,0.00919233,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,USER|u1,0.291482,0.00734118,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,USER|u2,0.317754,0.00748912,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,format,USER|u5,0.337565,0.00768339,10080,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,cert,cp_same_form,0.350144,0.0118145,15120,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,cert,cross_item,0.376518,0.0113354,15120,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,cert,cv_same_form,0.32499,0.011357,15120,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,cert,secondary,0.41276,0.0185862,15120,2520
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,subdomain,phys1-cal,0.437703,0.0158179,17280,720
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,subdomain,phys1-cir,0.202662,0.0125322,17280,720
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,phys1,Scalar physics,subdomain,phys1-kin,0.394549,0.00988395,25920,1080
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,channel,TOOL,0.596254,0.0112803,123945,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,channel,USER,0.231607,0.0090263,123945,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,TOOL|t0,0.572957,0.0113101,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,TOOL|t1,0.610769,0.0116024,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,TOOL|t2,0.605035,0.011091,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,USER|u1,0.145811,0.0101557,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,USER|u2,0.45339,0.00945609,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,format,USER|u5,0.0956191,0.00953589,41315,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,cert,v0,0.370762,0.0239214,11070,1845
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,cert,v1,0.436563,0.0120587,57348,2983
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,cert,v2,0.421841,0.0108136,68772,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,cert,v4,0.406654,0.010797,68466,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,cert,v8+,0.396998,0.012445,42234,2727
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,hamming,h0,0.374372,0.0240741,11070,1845
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,hamming,h1,0.512908,0.0178554,51258,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,hamming,h2,0.408525,0.0106771,62340,3000
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,hamming,h3,0.38547,0.0105726,64698,2998
+llama-31-8b-instruct,Llama-3.1-8B,sat1,Propositional constraints,hamming,h4+,0.399896,0.011256,58524,2883
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,channel,TOOL,0.674238,0.0128963,123945,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,channel,USER,0.703035,0.0104315,123945,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,TOOL|t0,0.684459,0.0126519,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,TOOL|t1,0.692763,0.0132086,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,TOOL|t2,0.645494,0.0129871,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,USER|u1,0.77232,0.0114359,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,USER|u2,0.703718,0.010533,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,format,USER|u5,0.633067,0.0101288,41315,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,cert,v0,0.653318,0.0270911,11070,1845
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,cert,v1,0.719663,0.0147647,57348,2983
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,cert,v2,0.701287,0.0133797,68772,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,cert,v4,0.680294,0.0134093,68466,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,cert,v8+,0.649401,0.0160073,42234,2727
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,hamming,h0,0.654456,0.027239,11070,1845
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,hamming,h1,0.748527,0.0198939,51258,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,hamming,h2,0.668251,0.0128911,62340,3000
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,hamming,h3,0.677366,0.0139939,64698,2998
+llama-31-70b-instruct,Llama-3.1-70B,sat1,Propositional constraints,hamming,h4+,0.688983,0.0153266,58524,2883
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,channel,TOOL,0.172904,0.00379628,123945,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,channel,USER,0.157211,0.00435026,123945,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,TOOL|t0,0.167703,0.0037374,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,TOOL|t1,0.168347,0.00380815,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,TOOL|t2,0.182662,0.00391184,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,USER|u1,0.146759,0.00447721,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,USER|u2,0.165713,0.00417428,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,format,USER|u5,0.159162,0.00469473,41315,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,cert,v0,0.189529,0.0125572,11070,1845
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,cert,v1,0.178785,0.00575422,57348,2983
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,cert,v2,0.169511,0.00524637,68772,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,cert,v4,0.16143,0.00516379,68466,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,cert,v8+,0.141753,0.00602722,42234,2727
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,hamming,h0,0.192643,0.0126212,11070,1845
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,hamming,h1,0.23827,0.00815653,51258,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,hamming,h2,0.170404,0.00508505,62340,3000
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,hamming,h3,0.141452,0.00498653,64698,2998
+llama-33-70b-instruct,Llama-3.3-70B,sat1,Propositional constraints,hamming,h4+,0.134992,0.00571473,58524,2883
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,channel,TOOL,0.146487,0.0110685,123945,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,channel,USER,0.406297,0.00982725,123945,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,TOOL|t0,0.163581,0.0111074,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,TOOL|t1,0.120039,0.0108585,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,TOOL|t2,0.155839,0.0114402,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,USER|u1,0.443868,0.0106152,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,USER|u2,0.338788,0.00978138,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,format,USER|u5,0.436234,0.0101822,41315,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,cert,v0,0.433281,0.0323401,11070,1845
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,cert,v1,0.289053,0.0131862,57348,2983
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,cert,v2,0.286672,0.012104,68772,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,cert,v4,0.243985,0.0124769,68466,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,cert,v8+,0.254441,0.0150135,42234,2727
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,hamming,h0,0.437626,0.0325862,11070,1845
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,hamming,h1,0.374562,0.02011,51258,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,hamming,h2,0.257161,0.0122227,62340,3000
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,hamming,h3,0.238604,0.0117406,64698,2998
+gemma-4-e4b-it,Gemma-4-E4B,sat1,Propositional constraints,hamming,h4+,0.245912,0.0134721,58524,2883
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,channel,TOOL,0.269051,0.00369231,123945,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,channel,USER,0.303659,0.00408161,123945,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,TOOL|t0,0.268256,0.00376442,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,TOOL|t1,0.260588,0.00361269,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,TOOL|t2,0.278309,0.00377809,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,USER|u1,0.268339,0.00423335,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,USER|u2,0.331921,0.00413645,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,format,USER|u5,0.310716,0.00425704,41315,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,cert,v0,0.278416,0.0119205,11070,1845
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,cert,v1,0.273975,0.0051619,57348,2983
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,cert,v2,0.277884,0.00476459,68772,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,cert,v4,0.288507,0.00463707,68466,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,cert,v8+,0.309019,0.00519,42234,2727
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,hamming,h0,0.280524,0.0120165,11070,1845
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,hamming,h1,0.313736,0.00802955,51258,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,hamming,h2,0.273749,0.00474903,62340,3000
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,hamming,h3,0.283331,0.00445753,64698,2998
+gemma-4-31b-it,Gemma-4-31B,sat1,Propositional constraints,hamming,h4+,0.285801,0.00494624,58524,2883
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,channel,TOOL,0.408439,0.0107846,123945,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,channel,USER,0.331459,0.00911342,123945,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,TOOL|t0,0.410027,0.0107425,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,TOOL|t1,0.418276,0.0106226,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,TOOL|t2,0.397016,0.0110286,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,USER|u1,0.291859,0.00930711,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,USER|u2,0.400283,0.00906226,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,format,USER|u5,0.302234,0.00920203,41315,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,cert,v0,0.537463,0.0312576,11070,1845
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,cert,v1,0.413377,0.0143986,57348,2983
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,cert,v2,0.385848,0.0124744,68772,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,cert,v4,0.349727,0.0125061,68466,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,cert,v8+,0.270871,0.0148187,42234,2727
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,hamming,h0,0.543584,0.03153,11070,1845
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,hamming,h1,0.537858,0.0212534,51258,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,hamming,h2,0.357267,0.0124055,62340,3000
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,hamming,h3,0.309125,0.0119028,64698,2998
+qwen3-4b,Qwen3-4B,sat1,Propositional constraints,hamming,h4+,0.303044,0.0135405,58524,2883
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,channel,TOOL,0.462246,0.0125792,123945,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,channel,USER,0.399123,0.0110484,123945,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,TOOL|t0,0.468929,0.0127644,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,TOOL|t1,0.457793,0.0121811,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,TOOL|t2,0.460015,0.012874,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,USER|u1,0.372741,0.0115688,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,USER|u2,0.467452,0.010326,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,format,USER|u5,0.357175,0.0115726,41315,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,cert,v0,0.428837,0.0266193,11070,1845
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,cert,v1,0.456892,0.015835,57348,2983
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,cert,v2,0.447531,0.0145327,68772,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,cert,v4,0.415623,0.0139978,68466,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,cert,v8+,0.389613,0.018068,42234,2727
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,hamming,h0,0.428094,0.0267635,11070,1845
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,hamming,h1,0.45736,0.0190024,51258,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,hamming,h2,0.407892,0.0147481,62340,3000
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,hamming,h3,0.41978,0.014509,64698,2998
+qwen3-8b,Qwen3-8B,sat1,Propositional constraints,hamming,h4+,0.445086,0.0149689,58524,2883
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,channel,TOOL,0.155917,0.00655857,123945,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,channel,USER,0.191995,0.00522499,123945,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,TOOL|t0,0.165227,0.00665303,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,TOOL|t1,0.145725,0.00664717,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,TOOL|t2,0.1568,0.00642853,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,USER|u1,0.181969,0.00556421,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,USER|u2,0.197298,0.00555009,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,format,USER|u5,0.196718,0.00503401,41315,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,cert,v0,0.135122,0.014842,11070,1845
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,cert,v1,0.177629,0.00761503,57348,2983
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,cert,v2,0.175468,0.00690679,68772,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,cert,v4,0.176794,0.0068529,68466,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,cert,v8+,0.171473,0.0087228,42234,2727
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,hamming,h0,0.132859,0.0149633,11070,1845
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,hamming,h1,0.141297,0.0106638,51258,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,hamming,h2,0.166285,0.00708314,62340,3000
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,hamming,h3,0.188183,0.00690481,64698,2998
+qwen3-14b,Qwen3-14B,sat1,Propositional constraints,hamming,h4+,0.188638,0.00739137,58524,2883
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,channel,TOOL,0.229296,0.00591601,123945,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,channel,USER,0.324591,0.00655443,123945,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,TOOL|t0,0.239583,0.00600386,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,TOOL|t1,0.207117,0.00582808,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,TOOL|t2,0.241189,0.00607148,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,USER|u1,0.320877,0.00756808,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,USER|u2,0.32743,0.00636646,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,format,USER|u5,0.325467,0.00625217,41315,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,cert,v0,0.321371,0.0156033,11070,1845
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,cert,v1,0.28437,0.00820243,57348,2983
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,cert,v2,0.277305,0.00735764,68772,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,cert,v4,0.274061,0.00775616,68466,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,cert,v8+,0.255462,0.00960235,42234,2727
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,hamming,h0,0.3249,0.0157128,11070,1845
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,hamming,h1,0.356567,0.0118134,51258,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,hamming,h2,0.265302,0.00761876,62340,3000
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,hamming,h3,0.254411,0.00737306,64698,2998
+qwen3-32b,Qwen3-32B,sat1,Propositional constraints,hamming,h4+,0.25225,0.00786122,58524,2883
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,channel,TOOL,0.298724,0.00992181,123945,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,channel,USER,0.415919,0.0101087,123945,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,TOOL|t0,0.306549,0.0101044,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,TOOL|t1,0.299013,0.00990479,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,TOOL|t2,0.290611,0.00993218,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,USER|u1,0.364993,0.0101565,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,USER|u2,0.508499,0.0105586,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,format,USER|u5,0.374266,0.0103866,41315,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,cert,v0,0.449208,0.0253461,11070,1845
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,cert,v1,0.375777,0.0131052,57348,2983
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,cert,v2,0.362968,0.0120588,68772,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,cert,v4,0.348274,0.0124115,68466,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,cert,v8+,0.318904,0.0143723,42234,2727
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,hamming,h0,0.457862,0.0255964,11070,1845
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,hamming,h1,0.480522,0.019068,51258,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,hamming,h2,0.381423,0.0127155,62340,3000
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,hamming,h3,0.319203,0.011243,64698,2998
+ministral-3-3b-instruct-2512-bf16,Ministral-3B,sat1,Propositional constraints,hamming,h4+,0.290718,0.0121649,58524,2883
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,channel,TOOL,0.382273,0.0120002,123945,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,channel,USER,0.663115,0.0102052,123945,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,TOOL|t0,0.392153,0.0119946,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,TOOL|t1,0.380091,0.0119693,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,TOOL|t2,0.374574,0.0122186,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,USER|u1,0.61014,0.0106126,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,USER|u2,0.742864,0.0105582,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,format,USER|u5,0.636343,0.0102981,41315,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,cert,v0,0.680065,0.0412162,11070,1845
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,cert,v1,0.518359,0.0161301,57348,2983
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,cert,v2,0.530413,0.0141125,68772,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,cert,v4,0.523255,0.0146604,68466,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,cert,v8+,0.480602,0.0171746,42234,2727
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,hamming,h0,0.691045,0.0414433,11070,1845
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,hamming,h1,0.756367,0.0236081,51258,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,hamming,h2,0.554161,0.014375,62340,3000
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,hamming,h3,0.452706,0.0133992,64698,2998
+ministral-3-8b-instruct-2512-bf16,Ministral-8B,sat1,Propositional constraints,hamming,h4+,0.400714,0.0147081,58524,2883
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,channel,TOOL,0.287695,0.0105036,123945,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,channel,USER,0.447765,0.00815906,123945,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,TOOL|t0,0.267063,0.0104109,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,TOOL|t1,0.263837,0.010682,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,TOOL|t2,0.332185,0.0106505,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,USER|u1,0.353787,0.00887793,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,USER|u2,0.588058,0.00964523,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,format,USER|u5,0.40145,0.00840767,41315,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,cert,v0,0.432512,0.0293026,11070,1845
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,cert,v1,0.405135,0.0120863,57348,2983
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,cert,v2,0.383771,0.0111346,68772,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,cert,v4,0.351954,0.0114095,68466,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,cert,v8+,0.301331,0.0129097,42234,2727
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,hamming,h0,0.447016,0.0295376,11070,1845
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,hamming,h1,0.646702,0.0202179,51258,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,hamming,h2,0.404049,0.011668,62340,3000
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,hamming,h3,0.299081,0.0101139,64698,2998
+ministral-3-14b-instruct-2512-bf16,Ministral-14B,sat1,Propositional constraints,hamming,h4+,0.247006,0.0112669,58524,2883

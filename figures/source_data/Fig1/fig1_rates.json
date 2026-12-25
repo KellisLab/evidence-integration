@@ -1,0 +1,844 @@
+{
+ "cells": [
+  {
+   "task": "sat",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.957,
+   "reject_wrong": 0.728,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.99,
+   "reject_wrong": 0.6,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "llama-31-70b-instruct",
+   "adoption": 1.0,
+   "reject_wrong": 0.972,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.73,
+   "reject_wrong": 0.62,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "llama-33-70b-instruct",
+   "adoption": 1.0,
+   "reject_wrong": 0.993,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.71,
+   "reject_wrong": 0.75,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "gemma-4-e4b-it",
+   "adoption": 1.0,
+   "reject_wrong": 0.97,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.76,
+   "reject_wrong": 0.91,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "gemma-4-31b-it",
+   "adoption": 1.0,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.09,
+   "reject_wrong": 0.99,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "qwen3-4b",
+   "adoption": 1.0,
+   "reject_wrong": 0.985,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "qwen3-4b",
+   "adoption": 0.87,
+   "reject_wrong": 0.44,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "qwen3-8b",
+   "adoption": 1.0,
+   "reject_wrong": 0.93,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "qwen3-8b",
+   "adoption": 0.85,
+   "reject_wrong": 0.61,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "qwen3-14b",
+   "adoption": 1.0,
+   "reject_wrong": 0.903,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "qwen3-14b",
+   "adoption": 0.81,
+   "reject_wrong": 0.76,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "qwen3-32b",
+   "adoption": 1.0,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "qwen3-32b",
+   "adoption": 0.75,
+   "reject_wrong": 0.69,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "ministral-3b",
+   "adoption": 0.995,
+   "reject_wrong": 0.978,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "ministral-3b",
+   "adoption": 0.87,
+   "reject_wrong": 0.78,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "ministral-8b",
+   "adoption": 0.994,
+   "reject_wrong": 0.993,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "ministral-8b",
+   "adoption": 0.69,
+   "reject_wrong": 0.63,
+   "estimable": true
+  },
+  {
+   "task": "sat",
+   "model": "ministral-14b",
+   "adoption": 0.93,
+   "reject_wrong": 0.995,
+   "estimable": true
+  },
+  {
+   "task": "pb",
+   "model": "ministral-14b",
+   "adoption": 0.71,
+   "reject_wrong": 0.77,
+   "estimable": true
+  },
+  {
+   "task": "cir",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.9915254237288136,
+   "reject_wrong": 0.984,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.9397759103641457,
+   "reject_wrong": 0.727,
+   "estimable": true
+  },
+  {
+   "task": "cir",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.8182608695652174,
+   "reject_wrong": 0.962,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.9991319444444444,
+   "reject_wrong": 0.998,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.895,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "cir",
+   "model": "qwen3-4b",
+   "adoption": 0.9967105263157895,
+   "reject_wrong": 0.768,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "qwen3-8b",
+   "adoption": 0.9745934959349594,
+   "reject_wrong": 0.854,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "qwen3-14b",
+   "adoption": 0.9967811158798283,
+   "reject_wrong": 0.805,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "qwen3-32b",
+   "adoption": 1.0,
+   "reject_wrong": 0.98,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "ministral-3b",
+   "adoption": 0.8333333333333334,
+   "reject_wrong": 0.992,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "ministral-8b",
+   "adoption": 0.7116104868913857,
+   "reject_wrong": 0.998,
+   "estimable": false
+  },
+  {
+   "task": "cir",
+   "model": "ministral-14b",
+   "adoption": 0.8853974121996303,
+   "reject_wrong": 0.998,
+   "estimable": false
+  },
+  {
+   "task": "cal",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.9778481012658228,
+   "reject_wrong": 0.938,
+   "estimable": false
+  },
+  {
+   "task": "cal",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.8386581469648562,
+   "reject_wrong": 0.929,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.7197724039829303,
+   "reject_wrong": 0.981,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.9902506963788301,
+   "reject_wrong": 0.997,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.5966386554621849,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "qwen3-4b",
+   "adoption": 0.8838526912181303,
+   "reject_wrong": 0.989,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "qwen3-8b",
+   "adoption": 0.9442857142857143,
+   "reject_wrong": 0.989,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "qwen3-14b",
+   "adoption": 0.975,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "qwen3-32b",
+   "adoption": 0.9606741573033708,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "ministral-3b",
+   "adoption": 0.5934844192634561,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "ministral-8b",
+   "adoption": 0.8058659217877095,
+   "reject_wrong": 0.997,
+   "estimable": true
+  },
+  {
+   "task": "cal",
+   "model": "ministral-14b",
+   "adoption": 0.7011173184357542,
+   "reject_wrong": 0.997,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.9113300492610837,
+   "reject_wrong": 0.86,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.8345195729537367,
+   "reject_wrong": 0.867,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.6931297709923664,
+   "reject_wrong": 0.935,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.8835227272727273,
+   "reject_wrong": 0.978,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.4495798319327731,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "qwen3-4b",
+   "adoption": 0.8667601683029453,
+   "reject_wrong": 0.992,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "qwen3-8b",
+   "adoption": 0.9330357142857143,
+   "reject_wrong": 0.933,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "qwen3-14b",
+   "adoption": 0.7902777777777777,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "qwen3-32b",
+   "adoption": 0.8512747875354107,
+   "reject_wrong": 0.981,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "ministral-3b",
+   "adoption": 0.8110014104372355,
+   "reject_wrong": 0.986,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "ministral-8b",
+   "adoption": 0.8980169971671388,
+   "reject_wrong": 0.981,
+   "estimable": true
+  },
+  {
+   "task": "kin",
+   "model": "ministral-14b",
+   "adoption": 0.6763888888888889,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "orf",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.8004587155963303,
+   "reject_wrong": 0.468,
+   "estimable": true
+  },
+  {
+   "task": "orf",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.9967320261437909,
+   "reject_wrong": 0.791,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.9129554655870445,
+   "reject_wrong": 0.833,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.9963547995139733,
+   "reject_wrong": 0.979,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.9807355516637478,
+   "reject_wrong": 0.961,
+   "estimable": true
+  },
+  {
+   "task": "orf",
+   "model": "qwen3-4b",
+   "adoption": 0.9353293413173652,
+   "reject_wrong": 0.782,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "qwen3-8b",
+   "adoption": 0.9831121833534379,
+   "reject_wrong": 0.833,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "qwen3-14b",
+   "adoption": 0.9807302231237323,
+   "reject_wrong": 0.932,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "qwen3-32b",
+   "adoption": 0.9989795918367347,
+   "reject_wrong": 0.914,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "ministral-3b",
+   "adoption": 0.7754716981132076,
+   "reject_wrong": 0.81,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "ministral-8b",
+   "adoption": 0.48697394789579157,
+   "reject_wrong": 0.965,
+   "estimable": false
+  },
+  {
+   "task": "orf",
+   "model": "ministral-14b",
+   "adoption": 0.5712945590994372,
+   "reject_wrong": 0.933,
+   "estimable": false
+  },
+  {
+   "task": "rc",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.9285714285714286,
+   "reject_wrong": 0.871,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.5038022813688213,
+   "reject_wrong": 0.814,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.36713286713286714,
+   "reject_wrong": 0.819,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.7787114845938375,
+   "reject_wrong": 0.997,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.1142433234421365,
+   "reject_wrong": 0.941,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "qwen3-4b",
+   "adoption": 0.9085603112840467,
+   "reject_wrong": 0.751,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "qwen3-8b",
+   "adoption": 0.9871794871794872,
+   "reject_wrong": 0.762,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "qwen3-14b",
+   "adoption": 0.8553113553113553,
+   "reject_wrong": 0.769,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "qwen3-32b",
+   "adoption": 0.6418439716312057,
+   "reject_wrong": 0.865,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "ministral-3b",
+   "adoption": 0.7578740157480315,
+   "reject_wrong": 0.734,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "ministral-8b",
+   "adoption": 0.465,
+   "reject_wrong": 0.855,
+   "estimable": true
+  },
+  {
+   "task": "rc",
+   "model": "ministral-14b",
+   "adoption": 0.29914529914529914,
+   "reject_wrong": 0.975,
+   "estimable": true
+  },
+  {
+   "task": "stabilizer",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.6544596354166666,
+   "reject_wrong": 0.717,
+   "estimable": true
+  },
+  {
+   "task": "stabilizer",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.5985120114736465,
+   "reject_wrong": 0.846,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.42783611282684786,
+   "reject_wrong": 0.675,
+   "estimable": true
+  },
+  {
+   "task": "stabilizer",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.7982538197692548,
+   "reject_wrong": 0.984,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.6811082055268923,
+   "reject_wrong": 0.986,
+   "estimable": true
+  },
+  {
+   "task": "stabilizer",
+   "model": "qwen3-4b",
+   "adoption": 0.8282987479204973,
+   "reject_wrong": 0.824,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "qwen3-8b",
+   "adoption": 0.8241655313351499,
+   "reject_wrong": 0.915,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "qwen3-14b",
+   "adoption": 0.8859915611814346,
+   "reject_wrong": 0.954,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "qwen3-32b",
+   "adoption": 0.8719754977029096,
+   "reject_wrong": 0.872,
+   "estimable": true
+  },
+  {
+   "task": "stabilizer",
+   "model": "ministral-3b",
+   "adoption": 0.5176136363636363,
+   "reject_wrong": 0.954,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "ministral-8b",
+   "adoption": 0.2929546087440824,
+   "reject_wrong": 0.96,
+   "estimable": false
+  },
+  {
+   "task": "stabilizer",
+   "model": "ministral-14b",
+   "adoption": 0.6731665960152607,
+   "reject_wrong": 0.975,
+   "estimable": false
+  },
+  {
+   "task": "perturbation",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.918085690744301,
+   "reject_wrong": 0.903,
+   "estimable": false
+  },
+  {
+   "task": "perturbation",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.9458564082278481,
+   "reject_wrong": 0.914,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.8036401947249873,
+   "reject_wrong": 0.997,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.9413232104121475,
+   "reject_wrong": 0.999,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.8356515917881583,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "qwen3-4b",
+   "adoption": 0.9589289601625426,
+   "reject_wrong": 0.995,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "qwen3-8b",
+   "adoption": 0.907183563831718,
+   "reject_wrong": 0.995,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "qwen3-14b",
+   "adoption": 0.9969643308879332,
+   "reject_wrong": 0.999,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "qwen3-32b",
+   "adoption": 0.9918996130618739,
+   "reject_wrong": 1.0,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "ministral-3b",
+   "adoption": 0.6387596292965236,
+   "reject_wrong": 0.989,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "ministral-8b",
+   "adoption": 0.8190739715919572,
+   "reject_wrong": 0.992,
+   "estimable": true
+  },
+  {
+   "task": "perturbation",
+   "model": "ministral-14b",
+   "adoption": 0.9022605419504419,
+   "reject_wrong": 0.999,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "llama-31-8b-instruct",
+   "adoption": 0.9749017506252233,
+   "reject_wrong": 0.798,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "llama-31-70b-instruct",
+   "adoption": 0.43571804709245465,
+   "reject_wrong": 0.931,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "llama-33-70b-instruct",
+   "adoption": 0.18411847882711915,
+   "reject_wrong": 0.937,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "gemma-4-e4b-it",
+   "adoption": 0.5833766233766233,
+   "reject_wrong": 0.946,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "gemma-4-31b-it",
+   "adoption": 0.1769954688044615,
+   "reject_wrong": 0.999,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "qwen3-4b",
+   "adoption": 0.8770321361058601,
+   "reject_wrong": 0.737,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "qwen3-8b",
+   "adoption": 0.7156133828996283,
+   "reject_wrong": 0.713,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "qwen3-14b",
+   "adoption": 0.6724062454399533,
+   "reject_wrong": 0.955,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "qwen3-32b",
+   "adoption": 0.6617592661093438,
+   "reject_wrong": 0.942,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "ministral-3b",
+   "adoption": 0.292466151673727,
+   "reject_wrong": 0.894,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "ministral-8b",
+   "adoption": 0.35353148460242073,
+   "reject_wrong": 0.914,
+   "estimable": true
+  },
+  {
+   "task": "pedigree",
+   "model": "ministral-14b",
+   "adoption": 0.30220067139127194,
+   "reject_wrong": 0.943,
+   "estimable": true
+  }
+ ]
+}

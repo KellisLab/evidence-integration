@@ -1,0 +1,180 @@
+{
+  "baseline": "Exact hierarchy_table_firth.py firth_flagged construction including not_estimable exclusions.",
+  "sensitivity": "Remove every term from each fit_frontier block with LP separation!=none, not only the flagged or infinite coefficient cells.",
+  "frontier_blocks": 57,
+  "excluded_blocks": [
+    {
+      "model": "gemma-4-31b-it",
+      "domain": "la1-f2",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "gemma-4-31b-it",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "gemma-4-31b-it",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "gemma-4-e4b-it",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "gemma-4-e4b-it",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "llama-31-70b-instruct",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "llama-31-8b-instruct",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "llama-31-8b-instruct",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "llama-33-70b-instruct",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "ministral-3-14b-instruct-2512-bf16",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "ministral-3-8b-instruct-2512-bf16",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-14b",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-14b",
+      "domain": "la1-f2",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-14b",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-32b",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-32b",
+      "domain": "la1-f2",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-32b",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-32b",
+      "domain": "sat1",
+      "separation": "complete"
+    },
+    {
+      "model": "qwen3-4b",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-4b",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-8b",
+      "domain": "la1-f1",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-8b",
+      "domain": "la1-f2",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-8b",
+      "domain": "la1-in",
+      "separation": "quasi-complete"
+    },
+    {
+      "model": "qwen3-8b",
+      "domain": "sat1",
+      "separation": "quasi-complete"
+    }
+  ],
+  "remaining_blocks": 33,
+  "baseline_nonestimable_removals": [
+    [
+      "llama-31-8b-instruct",
+      "la1-f1",
+      "Z"
+    ],
+    [
+      "llama-31-8b-instruct",
+      "sat1",
+      "A"
+    ],
+    [
+      "llama-31-8b-instruct",
+      "sat1",
+      "TOOL"
+    ],
+    [
+      "llama-31-8b-instruct",
+      "sat1",
+      "Z"
+    ],
+    [
+      "llama-31-8b-instruct",
+      "sat1",
+      "comp"
+    ],
+    [
+      "llama-31-8b-instruct",
+      "sat1",
+      "ctrl"
+    ],
+    [
+      "qwen3-32b",
+      "sat1",
+      "A"
+    ],
+    [
+      "qwen3-32b",
+      "sat1",
+      "TOOL"
+    ]
+  ],
+  "estimator": "hierarchy_fit.collect and fit_term, unchanged; identified CI width<=10, finite positive SE; REML125starts, bounds logvariance[-16,8], components<1e-6 reported0.",
+  "sampling_variance": "((CIhi-CIlo)/(2*1.959964))**2, fixed known per-cell variances from stored bootstrap intervals.",
+  "units": "Shared coefficients in adoption-logit units per native predictor unit; TOOL is tool versus user log-odds; A per sequence-support nat; comp per competence unit; Z and ctrl retain domain-native scales. Variance components are squared coefficient units; SE/CI are conditional GLS given fitted variance components, not a new bootstrap.",
+  "execution": "Local aggregate linear algebra only, single BLAS thread. No raw-data logistic refits, bootstrap or inference.",
+  "environment": {
+    "python": "3.14.10 (main, Oct 25 2026, 17:12:00) [Clang 21.0.0 (clang-2100.4.1.1)]",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O"
+  }
+}

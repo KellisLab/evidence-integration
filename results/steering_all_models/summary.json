@@ -1,0 +1,79 @@
+{
+ "residues": {
+  "gemma-4-31b": 1.41,
+  "gemma-4-e4b": 0.94,
+  "qwen3-14b": 0.69,
+  "qwen3-32b": 0.6,
+  "qwen3-8b": -0.24,
+  "llama-31-8b": 0.0
+ },
+ "realized": {
+  "gemma-4-e4b": {
+   "cert_delta": 0.16,
+   "ci": [
+    0.11,
+    0.21
+   ],
+   "random_delta": 0.015,
+   "source": "figures/steering_battery/data/steering-accept-summary.json",
+   "n_units": null,
+   "from_summary": true
+  },
+  "llama-31-8b": {
+   "cert_delta": -0.01,
+   "ci": [
+    -0.05,
+    0.03
+   ],
+   "random_delta": null,
+   "source": "figures/steering_battery/data/steering-accept-summary.json",
+   "n_units": null,
+   "from_summary": true
+  },
+  "qwen3-8b": {
+   "cert_delta": 0.02666666666666667,
+   "ci": [
+    0.01,
+    0.05
+   ],
+   "random_delta": -0.006666666666666667,
+   "n_units": 300,
+   "from_summary": false,
+   "source": "steering/qwen3-8b/steer_generate.parquet"
+  },
+  "qwen3-14b": {
+   "cert_delta": 0.006666666666666667,
+   "ci": [
+    -0.006666666666666667,
+    0.02
+   ],
+   "random_delta": -0.0033333333333333335,
+   "n_units": 300,
+   "from_summary": false,
+   "source": "steering/qwen3-14b/steer_generate.parquet"
+  },
+  "qwen3-32b": {
+   "cert_delta": 0.016666666666666666,
+   "ci": [
+    0.0,
+    0.03666666666666667
+   ],
+   "random_delta": -0.0033333333333333335,
+   "n_units": 300,
+   "from_summary": false,
+   "source": "steering/qwen3-32b/steer_generate.parquet"
+  },
+  "gemma-4-31b": {
+   "cert_delta": 0.0,
+   "ci": [
+    0.0,
+    0.0
+   ],
+   "random_delta": 0.0,
+   "n_units": 300,
+   "from_summary": false,
+   "source": "steering/gemma-4-31b-it/steer_generate.parquet"
+  }
+ },
+ "spearman_rho": -0.02857142857142847
+}

@@ -1,0 +1,26 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Error alignment, attractor, and dose-response estimates per model from the arithmetic task. $\Lambda/\varepsilon$ is the adoption rate of a wrong candidate under three error kernels, random matched controls, near misses, and the model's own attractor. $H(\nu_{-}, q)$ is each kernel's cross-entropy under the receiver's landscape, the negative mean no-reference support. $\delta$ is the median attractor-minus-control support gap and $\alpha\delta/4$ the logistic amplification bound (Appendix~\ref{app:derivations}) per unit error rate. \emph{Within-item attractor} gives the number of items with a stable modal wrong answer and the paired attractor effect $\Delta_{\mathrm{AT}}$ over them. \emph{Dose-response on} $A(v)$ gives the controls-only adoption slope, the attractor indicator's coefficient beyond $A(v)$, and its $z$. \textit{ceiling} marks a cell against the adoption ceiling.}
+\label{tab:alignattr}\label{tab:alignment}\label{tab:models}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l Y{1.3} Y{1.3} Y{1.3} Y{2.1} Y{2.1} Y{2.1} Y{2.1} Y{1.2} Y{4.0} P{+1.3} P{+1.3} P{+1.2} Y{2.1}}
+\toprule
+& \multicolumn{3}{c}{$\Lambda/\varepsilon$} & \multicolumn{3}{c}{$H(\nu_{-}, q)$} & & & \multicolumn{2}{c}{Within-item attractor} & \multicolumn{3}{c}{Dose-response on $A(v)$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){10-11}\cmidrule(lr){12-14}
+Model & {random} & {near miss} & {attractor} & {random} & {near miss} & {attractor} & {$\delta$} & {$\alpha\delta/4$} & {items} & {$\Delta_{\mathrm{AT}}$} & {slope} & {attractor} & {$z$} \\
+\midrule
+Llama-3.1-8B & 0.467 & 0.315 & 0.943 & 11.7 & 9.8 & 2.8 & 8.0 & 0.31 & 3889 & +0.476 & +0.140 & +1.48 & 17.5 \\
+Llama-3.1-70B & 0.660 & 0.427 & 0.992 & 8.9 & 8.4 & 2.2 & 5.9 & 0.72 & 2771 & +0.331 & +0.291 & +1.13 & 5.1 \\
+Llama-3.3-70B & 0.626 & 0.422 & 0.993 & 14.0 & 13.3 & 1.3 & 11.9 & 0.72 & 3362 & +0.366 & +0.171 & +1.41 & 6.6 \\
+Gemma-4-E4B & 0.555 & 0.316 & 0.939 & 11.6 & 9.3 & 1.3 & 9.5 & 0.59 & 3455 & +0.387 & +0.119 & +0.90 & 9.7 \\
+Gemma-4-31B & 0.066 & 0.239 & 0.654 & 15.1 & 11.8 & 0.5 & 14.6 & 0.46 & 182 & +0.590 & +0.229 & +0.79 & 1.8 \\
+Qwen3-4B & 0.923 & 0.897 & 0.985 & 17.1 & 15.7 & 1.0 & 15.3 & 0.25 & 3487 & +0.062 & +0.076 & \multicolumn{2}{c}{ceiling} \\
+Qwen3-8B & 0.887 & 0.792 & 0.990 & 16.5 & 15.5 & 1.2 & 14.2 & 0.40 & 3002 & {ceiling} & +0.090 & \multicolumn{2}{c}{ceiling} \\
+Qwen3-14B & 0.847 & 0.345 & 0.957 & 17.0 & 14.5 & 0.9 & 15.8 & 0.30 & 2933 & {ceiling} & +0.084 & \multicolumn{2}{c}{ceiling} \\
+Qwen3-32B & 0.663 & 0.368 & 0.971 & 11.2 & 11.2 & 1.3 & 9.7 & 0.65 & 2717 & +0.308 & +0.161 & +0.64 & 4.5 \\
+\bottomrule
+\end{tabular}}
+\end{table}

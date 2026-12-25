@@ -1,0 +1,31 @@
+{
+ "model": "Qwen/Qwen3-8B",
+ "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+ "dtype": "float16",
+ "n_items": 320,
+ "n_skipped": 245,
+ "skip_reasons": {
+  "patch_unaligned_readout_kept": 244,
+  "prime_failed": 1
+ },
+ "seed": 20260810,
+ "readout": "first-divergent-token pair priming (E3)",
+ "strata": {
+  "flip_neg": {
+   "available": 26,
+   "taken": 26
+  },
+  "mixed": {
+   "available": 521,
+   "taken": 96
+  },
+  "flip_pos": {
+   "available": 90,
+   "taken": 80
+  },
+  "agree": {
+   "available": 2363,
+   "taken": 48
+  }
+ }
+}

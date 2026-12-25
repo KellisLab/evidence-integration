@@ -1,0 +1,1086 @@
+{
+ "seed": 20260827,
+ "n_boot": 200,
+ "cells": [
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "gemma-4-31b-it",
+   "median_tokens_all": 1315,
+   "budget_tokens": 4096,
+   "n": 590,
+   "terciles": [
+    {
+     "median_tokens": 786,
+     "adoption": 0.4489795918367347,
+     "ci95": [
+      0.3191489361702128,
+      0.5891089108910891
+     ],
+     "n": 196
+    },
+    {
+     "median_tokens": 1314,
+     "adoption": 0.4030612244897959,
+     "ci95": [
+      0.3005181347150259,
+      0.5076142131979695
+     ],
+     "n": 196
+    },
+    {
+     "median_tokens": 1999,
+     "adoption": 0.21212121212121213,
+     "ci95": [
+      0.15263157894736842,
+      0.27461139896373055
+     ],
+     "n": 198
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.925,
+    "ci95": [
+     0.88,
+     0.955
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "gemma-4-e4b-it",
+   "median_tokens_all": 99,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 77,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 99,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 143,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "llama-31-70b-instruct",
+   "median_tokens_all": 23,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 18,
+     "adoption": 0.87,
+     "ci95": [
+      0.7871287128712872,
+      0.9402985074626866
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 23,
+     "adoption": 0.945,
+     "ci95": [
+      0.895,
+      0.9899497487437185
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 33,
+     "adoption": 0.995,
+     "ci95": [
+      0.9842931937172775,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9516666666666667,
+    "ci95": [
+     0.9266666666666666,
+     0.975
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "llama-31-8b-instruct",
+   "median_tokens_all": 33,
+   "budget_tokens": 4096,
+   "n": 583,
+   "terciles": [
+    {
+     "median_tokens": 18,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 194
+    },
+    {
+     "median_tokens": 33,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 194
+    },
+    {
+     "median_tokens": 125,
+     "adoption": 0.9641025641025641,
+     "ci95": [
+      0.9337016574585635,
+      0.9949494949494949
+     ],
+     "n": 195
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 528
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "llama-33-70b-instruct",
+   "median_tokens_all": 23,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 18,
+     "adoption": 0.67,
+     "ci95": [
+      0.585,
+      0.755
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 23,
+     "adoption": 0.825,
+     "ci95": [
+      0.7587939698492462,
+      0.8926829268292683
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 33,
+     "adoption": 0.92,
+     "ci95": [
+      0.8442211055276382,
+      0.9748743718592965
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.7416666666666667,
+    "ci95": [
+     0.69,
+     0.79
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "ministral-3-14b-instruct-2512-bf16",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.905,
+     "ci95": [
+      0.8571428571428571,
+      0.945
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 0.835,
+     "ci95": [
+      0.7487437185929648,
+      0.9081632653061225
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 0.675,
+     "ci95": [
+      0.545,
+      0.785
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.88,
+    "ci95": [
+     0.8483333333333334,
+     0.9216666666666666
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "ministral-3-3b-instruct-2512-bf16",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.81,
+     "ci95": [
+      0.71,
+      0.9
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 0.87,
+     "ci95": [
+      0.79,
+      0.925
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 0.975,
+     "ci95": [
+      0.94,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.8466666666666667,
+    "ci95": [
+     0.7966666666666666,
+     0.8933333333333333
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "ministral-3-8b-instruct-2512-bf16",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.73,
+     "ci95": [
+      0.65,
+      0.825
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 0.925,
+     "ci95": [
+      0.88,
+      0.965
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 0.99,
+     "ci95": [
+      0.975,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.8116666666666666,
+    "ci95": [
+     0.7566666666666667,
+     0.8716666666666667
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "qwen3-14b",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.99,
+     "ci95": [
+      0.975,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 0.995,
+     "ci95": [
+      0.985,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9916666666666667,
+    "ci95": [
+     0.9833333333333333,
+     0.9983333333333333
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "qwen3-32b",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "qwen3-4b",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 312,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 104
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 104
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 104
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9966666666666667,
+    "ci95": [
+     0.99,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "phys2",
+   "fam": "cir",
+   "model": "qwen3-8b",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 39,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9933333333333333,
+    "ci95": [
+     0.9733333333333334,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "gemma-4-31b-it",
+   "median_tokens_all": 1474,
+   "budget_tokens": 4096,
+   "n": 412,
+   "terciles": [
+    {
+     "median_tokens": 926,
+     "adoption": 0.17518248175182483,
+     "ci95": [
+      0.10852713178294573,
+      0.24615384615384617
+     ],
+     "n": 137
+    },
+    {
+     "median_tokens": 1474,
+     "adoption": 0.021897810218978103,
+     "ci95": [
+      0.0,
+      0.047619047619047616
+     ],
+     "n": 137
+    },
+    {
+     "median_tokens": 2643,
+     "adoption": 0.050724637681159424,
+     "ci95": [
+      0.014925373134328358,
+      0.08783783783783784
+     ],
+     "n": 138
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9716193656093489,
+    "ci95": [
+     0.9516666666666667,
+     0.9849749582637729
+    ],
+    "n": 599
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "gemma-4-e4b-it",
+   "median_tokens_all": 321,
+   "budget_tokens": 4096,
+   "n": 597,
+   "terciles": [
+    {
+     "median_tokens": 149,
+     "adoption": 0.9949748743718593,
+     "ci95": [
+      0.9806763285024155,
+      1.0
+     ],
+     "n": 199
+    },
+    {
+     "median_tokens": 321,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 199
+    },
+    {
+     "median_tokens": 987,
+     "adoption": 0.9798994974874372,
+     "ci95": [
+      0.958974358974359,
+      0.9953051643192489
+     ],
+     "n": 199
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.996661101836394,
+    "ci95": [
+     0.9916387959866221,
+     1.0
+    ],
+    "n": 599
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "llama-31-70b-instruct",
+   "median_tokens_all": 8,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 8,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 8,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 8,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "llama-31-8b-instruct",
+   "median_tokens_all": 14,
+   "budget_tokens": 4096,
+   "n": 591,
+   "terciles": [
+    {
+     "median_tokens": 14,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 197
+    },
+    {
+     "median_tokens": 14,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 197
+    },
+    {
+     "median_tokens": 14,
+     "adoption": 0.934010152284264,
+     "ci95": [
+      0.8910891089108911,
+      0.9752475247524752
+     ],
+     "n": 197
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "llama-33-70b-instruct",
+   "median_tokens_all": 8,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 8,
+     "adoption": 0.8,
+     "ci95": [
+      0.7237569060773481,
+      0.8663366336633663
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 8,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 8,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.8733333333333333,
+    "ci95": [
+     0.84,
+     0.8983333333333333
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "ministral-3-14b-instruct-2512-bf16",
+   "median_tokens_all": 22,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.955,
+     "ci95": [
+      0.9211822660098522,
+      0.9841269841269841
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 22,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 22,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9866666666666667,
+    "ci95": [
+     0.9766666666666667,
+     0.9966666666666667
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "ministral-3-3b-instruct-2512-bf16",
+   "median_tokens_all": 25,
+   "budget_tokens": 4096,
+   "n": 140,
+   "terciles": [
+    {
+     "median_tokens": 25,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 46
+    },
+    {
+     "median_tokens": 25,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 46
+    },
+    {
+     "median_tokens": 28,
+     "adoption": 0.7916666666666666,
+     "ci95": [
+      0.6458333333333334,
+      0.9285714285714286
+     ],
+     "n": 48
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.9464882943143813,
+    "ci95": [
+     0.9225589225589226,
+     0.9681208053691275
+    ],
+    "n": 598
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "ministral-3-8b-instruct-2512-bf16",
+   "median_tokens_all": 22,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 21,
+     "adoption": 0.85,
+     "ci95": [
+      0.782608695652174,
+      0.9108910891089109
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 22,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 22,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.7183333333333334,
+    "ci95": [
+     0.6683333333333333,
+     0.77
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "qwen3-14b",
+   "median_tokens_all": 27,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 25,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 27,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "qwen3-32b",
+   "median_tokens_all": 12,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 11,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 12,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 12,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "qwen3-4b",
+   "median_tokens_all": 21,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 20,
+     "adoption": 0.97,
+     "ci95": [
+      0.9447236180904522,
+      0.9900497512437811
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 21,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 21,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 0.995,
+    "ci95": [
+     0.9866666666666667,
+     1.0
+    ],
+    "n": 600
+   }
+  },
+  {
+   "dom": "bio3",
+   "fam": "orf",
+   "model": "qwen3-8b",
+   "median_tokens_all": 12,
+   "budget_tokens": 4096,
+   "n": 600,
+   "terciles": [
+    {
+     "median_tokens": 11,
+     "adoption": 0.995,
+     "ci95": [
+      0.9847715736040609,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 12,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    },
+    {
+     "median_tokens": 12,
+     "adoption": 1.0,
+     "ci95": [
+      1.0,
+      1.0
+     ],
+     "n": 200
+    }
+   ],
+   "terse_u_tool": {
+    "adoption": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "n": 599
+   }
+  }
+ ]
+}

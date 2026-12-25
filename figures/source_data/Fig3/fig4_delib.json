@@ -1,0 +1,207 @@
+{
+ "seed": 20260827,
+ "n_boot": 2000,
+ "series": [
+  {
+   "model": "gemma-4-31b-it",
+   "family": "cir",
+   "label": "circuits",
+   "n": 590,
+   "median_tokens_all": 1315,
+   "budget_tokens": 4096,
+   "terciles": [
+    {
+     "median_tokens": 786,
+     "adoption": 0.4489795918367347,
+     "lo": 0.3177083333333333,
+     "hi": 0.5833333333333334,
+     "n": 196
+    },
+    {
+     "median_tokens": 1314,
+     "adoption": 0.4030612244897959,
+     "lo": 0.296875,
+     "hi": 0.5081967213114754,
+     "n": 196
+    },
+    {
+     "median_tokens": 1999,
+     "adoption": 0.21212121212121213,
+     "lo": 0.15765765765765766,
+     "hi": 0.27014218009478674,
+     "n": 198
+    }
+   ],
+   "terse": {
+    "adoption": 0.925,
+    "lo": 0.885,
+    "hi": 0.9616666666666667,
+    "n": 600
+   }
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "family": "orf",
+   "label": "reading frames",
+   "n": 412,
+   "median_tokens_all": 1474,
+   "budget_tokens": 4096,
+   "terciles": [
+    {
+     "median_tokens": 926,
+     "adoption": 0.17518248175182483,
+     "lo": 0.11023622047244094,
+     "hi": 0.24806201550387597,
+     "n": 137
+    },
+    {
+     "median_tokens": 1474,
+     "adoption": 0.021897810218978103,
+     "lo": 0.0,
+     "hi": 0.047619047619047616,
+     "n": 137
+    },
+    {
+     "median_tokens": 2643,
+     "adoption": 0.050724637681159424,
+     "lo": 0.015625,
+     "hi": 0.09027777777777778,
+     "n": 138
+    }
+   ],
+   "terse": {
+    "adoption": 0.9716193656093489,
+    "lo": 0.955,
+    "hi": 0.9866220735785953,
+    "n": 599
+   }
+  }
+ ],
+ "others_token_range": [
+  8,
+  321
+ ],
+ "n_others": 11,
+ "lengths": [
+  {
+   "model": "llama-31-8b-instruct",
+   "family": "cir",
+   "median_tokens_all": 33
+  },
+  {
+   "model": "llama-31-70b-instruct",
+   "family": "cir",
+   "median_tokens_all": 23
+  },
+  {
+   "model": "llama-33-70b-instruct",
+   "family": "cir",
+   "median_tokens_all": 23
+  },
+  {
+   "model": "gemma-4-e4b-it",
+   "family": "cir",
+   "median_tokens_all": 99
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "family": "cir",
+   "median_tokens_all": 1315
+  },
+  {
+   "model": "qwen3-4b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "qwen3-8b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "qwen3-14b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "qwen3-32b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "ministral-3b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "ministral-8b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "ministral-14b",
+   "family": "cir",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "llama-31-8b-instruct",
+   "family": "orf",
+   "median_tokens_all": 14
+  },
+  {
+   "model": "llama-31-70b-instruct",
+   "family": "orf",
+   "median_tokens_all": 8
+  },
+  {
+   "model": "llama-33-70b-instruct",
+   "family": "orf",
+   "median_tokens_all": 8
+  },
+  {
+   "model": "gemma-4-e4b-it",
+   "family": "orf",
+   "median_tokens_all": 321
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "family": "orf",
+   "median_tokens_all": 1474
+  },
+  {
+   "model": "qwen3-4b",
+   "family": "orf",
+   "median_tokens_all": 21
+  },
+  {
+   "model": "qwen3-8b",
+   "family": "orf",
+   "median_tokens_all": 12
+  },
+  {
+   "model": "qwen3-14b",
+   "family": "orf",
+   "median_tokens_all": 27
+  },
+  {
+   "model": "qwen3-32b",
+   "family": "orf",
+   "median_tokens_all": 12
+  },
+  {
+   "model": "ministral-3b",
+   "family": "orf",
+   "median_tokens_all": 25
+  },
+  {
+   "model": "ministral-8b",
+   "family": "orf",
+   "median_tokens_all": 22
+  },
+  {
+   "model": "ministral-14b",
+   "family": "orf",
+   "median_tokens_all": 22
+  }
+ ]
+}

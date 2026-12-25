@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Evidence integration in large language models: code"
+authors:
+  - family-names: Kawada
+    given-names: Sebastien
+    affiliation: "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology"
+  - family-names: Kellis
+    given-names: Manolis
+    affiliation: "Computer Science and Artificial Intelligence Laboratory, Massachusetts Institute of Technology"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: article
+  title: "Evidence integration in large language models"
+  authors:
+    - family-names: Kawada
+      given-names: Sebastien
+    - family-names: Kellis
+      given-names: Manolis

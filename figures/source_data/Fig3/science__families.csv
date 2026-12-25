@@ -1,0 +1,6 @@
+code,label,group
+cir,Circuits,Physical systems
+cal,Thermal equilibrium,Physical systems
+kin,Kinematics,Physical systems
+orf,Reading frames,Molecular sequences
+rc,Reverse complement,Molecular sequences

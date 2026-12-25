@@ -1,0 +1,333 @@
+{
+  "design": {
+    "target": "held-out item prediction of raw answer-slot prefix margin M in nats; scored through last value token, no newline/EOS",
+    "primary_metric": "MSE; paired difference MSE(unit)-MSE(free), positive favors free prior weight",
+    "models": [
+      "llama-31-8b-instruct",
+      "llama-31-70b-instruct",
+      "llama-33-70b-instruct",
+      "gemma-4-e4b-it",
+      "gemma-4-31b-it",
+      "qwen3-4b",
+      "qwen3-8b",
+      "qwen3-14b",
+      "qwen3-32b"
+    ],
+    "conditions": [
+      "ld_keep_10",
+      "ld_keep_30",
+      "ld_keep_90",
+      "ld_break_11",
+      "ld_break_29",
+      "ld_break_89",
+      "near_miss"
+    ],
+    "formats": [
+      "TOOL|t0",
+      "TOOL|t1",
+      "TOOL|t2",
+      "USER|u1",
+      "USER|u2",
+      "USER|u5"
+    ],
+    "folds": 5,
+    "split_seeds": [
+      20261108,
+      20261109,
+      20261110
+    ],
+    "primary_split_seed": 20261108,
+    "bootstrap_draws": 2000,
+    "nuisance": "same item\u00d7format and condition\u00d7format FE in both training fits; constrain training item effects to within-format mean zero; set unseen item effect to zero; no test centering or FE estimation",
+    "bootstrap": "paired multinomial item weights, full training refit each draw, fixed fold assignment for all duplicate copies; primary split only; extra seeds are split sensitivity",
+    "fixed_weight": "one",
+    "exclusion": "original seven-rung finite scored rows with finite prior joins; retain all parse statuses; fail on incomplete 42-row item grid rather than silently drop",
+    "reference_sha256": "eed0adcae1b8e02114090d4d97f379d18b91d27b169ea3802647a96068e7ddb4",
+    "selftests": {
+      "algebra_equals_FWL": true,
+      "sse_equals_direct": true,
+      "test_outcome_perturbation_leaves_train_fit_unchanged": true
+    },
+    "environment": {
+      "python": "3.14.6",
+      "numpy": "2.4.6",
+      "polars": "1.43.2",
+      "threads": {
+        "OMP_NUM_THREADS": "3",
+        "OPENBLAS_NUM_THREADS": "3",
+        "MKL_NUM_THREADS": "3",
+        "POLARS_MAX_THREADS": "1"
+      }
+    },
+    "aggregate_primary": "equal model mean of held-out item MSE; report item-count-weighted companion",
+    "bootstrap_shared_items": {
+      "union_items": 6609,
+      "seed": 2026110801,
+      "weights_sha256": "457a6c46d7365e356798f25a8e71cc9a7414bd52f35ce5f5c538975dba13cbca",
+      "ids_sha256": "57b520e9b00386dbae750b61fd0106035c7bc11d992c83e068015290409608fb",
+      "description": "Resample union item IDs once per draw; same item receives same weight across models; each model refits its own train terms and normalizes its own loss. Membership and hash folds remain fixed."
+    }
+  },
+  "models": [
+    {
+      "model": "llama-31-8b-instruct",
+      "display": "Llama-3.1-8B",
+      "n_items": 1156,
+      "n_rows": 48552,
+      "beta": 0.309881762513972,
+      "mse_free": 15.25194002022092,
+      "mse_unit": 27.192373193347596,
+      "rmse_free": 3.9053732241900927,
+      "rmse_unit": 5.2146306861893486,
+      "mae_free": 3.0746528030071745,
+      "mae_unit": 4.12776818498964,
+      "delta_mse": 11.940433173126678,
+      "delta_mse_ci95": [
+        11.009550020350162,
+        12.891408796426346
+      ],
+      "relative_mse_reduction": 0.4391096388765292
+    },
+    {
+      "model": "llama-31-70b-instruct",
+      "display": "Llama-3.1-70B",
+      "n_items": 1432,
+      "n_rows": 60144,
+      "beta": 0.5007080318412946,
+      "mse_free": 9.784177468402746,
+      "mse_unit": 14.343737387937121,
+      "rmse_free": 3.127966986463052,
+      "rmse_unit": 3.7873126868450036,
+      "mae_free": 2.483878883448748,
+      "mae_unit": 2.9085166225070225,
+      "delta_mse": 4.559559919534376,
+      "delta_mse_ci95": [
+        4.101407846161512,
+        5.033614807845847
+      ],
+      "relative_mse_reduction": 0.31787809524238086
+    },
+    {
+      "model": "llama-33-70b-instruct",
+      "display": "Llama-3.3-70B",
+      "n_items": 1341,
+      "n_rows": 56322,
+      "beta": 0.6448029852728678,
+      "mse_free": 44.05520898195811,
+      "mse_unit": 49.93477612671134,
+      "rmse_free": 6.637409809704242,
+      "rmse_unit": 7.066454282503449,
+      "mae_free": 5.278817166557044,
+      "mae_unit": 5.459072002186225,
+      "delta_mse": 5.879567144753238,
+      "delta_mse_ci95": [
+        4.669695784955227,
+        7.179568025295432
+      ],
+      "relative_mse_reduction": 0.11774493851406509
+    },
+    {
+      "model": "gemma-4-e4b-it",
+      "display": "Gemma-4-E4B",
+      "n_items": 1268,
+      "n_rows": 53256,
+      "beta": 0.29916446355085546,
+      "mse_free": 15.247185128873342,
+      "mse_unit": 22.33510463576424,
+      "rmse_free": 3.9047644140041715,
+      "rmse_unit": 4.726003029597446,
+      "mae_free": 3.035849201765143,
+      "mae_unit": 3.720086082368981,
+      "delta_mse": 7.087919506890898,
+      "delta_mse_ci95": [
+        6.647490715624173,
+        7.542357747855591
+      ],
+      "relative_mse_reduction": 0.3173443609277441
+    },
+    {
+      "model": "gemma-4-31b-it",
+      "display": "Gemma-4-31B",
+      "n_items": 601,
+      "n_rows": 25242,
+      "beta": 0.514061575752711,
+      "mse_free": 39.85366123051113,
+      "mse_unit": 47.79843380416618,
+      "rmse_free": 6.312975624102403,
+      "rmse_unit": 6.913641139382792,
+      "mae_free": 5.025071371139573,
+      "mae_unit": 5.30437612743014,
+      "delta_mse": 7.944772573655052,
+      "delta_mse_ci95": [
+        4.907910669052165,
+        11.07066336601792
+      ],
+      "relative_mse_reduction": 0.16621407735252136
+    },
+    {
+      "model": "qwen3-4b",
+      "display": "Qwen3-4B",
+      "n_items": 1094,
+      "n_rows": 45948,
+      "beta": 0.2039266843414636,
+      "mse_free": 61.25820370925103,
+      "mse_unit": 101.4683072381131,
+      "rmse_free": 7.826762019459326,
+      "rmse_unit": 10.07314783164196,
+      "mae_free": 5.866979196411588,
+      "mae_unit": 8.005358426325465,
+      "delta_mse": 40.21010352886208,
+      "delta_mse_ci95": [
+        36.585025394865134,
+        44.00849149042452
+      ],
+      "relative_mse_reduction": 0.3962823922399932
+    },
+    {
+      "model": "qwen3-8b",
+      "display": "Qwen3-8B",
+      "n_items": 858,
+      "n_rows": 36036,
+      "beta": 0.22351601504959287,
+      "mse_free": 54.14110489986479,
+      "mse_unit": 83.59353940560379,
+      "rmse_free": 7.358063936924223,
+      "rmse_unit": 9.142950257198374,
+      "mae_free": 5.699231622912035,
+      "mae_unit": 7.29810800141277,
+      "delta_mse": 29.452434505739,
+      "delta_mse_ci95": [
+        26.51757261254707,
+        32.507337649446264
+      ],
+      "relative_mse_reduction": 0.3523290760884401
+    },
+    {
+      "model": "qwen3-14b",
+      "display": "Qwen3-14B",
+      "n_items": 826,
+      "n_rows": 34692,
+      "beta": 0.3384232761340103,
+      "mse_free": 52.182746974279404,
+      "mse_unit": 74.5448608954821,
+      "rmse_free": 7.223762660433924,
+      "rmse_unit": 8.633936581622667,
+      "mae_free": 5.715388380141754,
+      "mae_unit": 6.892464514690815,
+      "delta_mse": 22.362113921202702,
+      "delta_mse_ci95": [
+        19.66676841766648,
+        25.28492797261867
+      ],
+      "relative_mse_reduction": 0.2999819659272849
+    },
+    {
+      "model": "qwen3-32b",
+      "display": "Qwen3-32B",
+      "n_items": 1052,
+      "n_rows": 44184,
+      "beta": 0.3846624731444484,
+      "mse_free": 21.90105663626213,
+      "mse_unit": 23.974386844384696,
+      "rmse_free": 4.679856476032372,
+      "rmse_unit": 4.896364655985571,
+      "mae_free": 3.8355997403145947,
+      "mae_unit": 3.899705100674387,
+      "delta_mse": 2.073330208122566,
+      "delta_mse_ci95": [
+        1.2633016006099544,
+        2.8515160991804467
+      ],
+      "relative_mse_reduction": 0.08648105253245231
+    }
+  ],
+  "aggregates": [
+    {
+      "weighting": "equal_model",
+      "mse_free": 34.85280944995818,
+      "mse_unit": 49.46505772572335,
+      "rmse_free": 5.9036268047665565,
+      "rmse_unit": 7.03313996204564,
+      "delta_mse_unit_minus_free": 14.612248275765168,
+      "relative_mse_reduction": 0.29540546291865244,
+      "mae_free": 4.446163151744184,
+      "mae_unit": 5.29060611806505,
+      "ci95": {
+        "mse_free": [
+          34.2771503154852,
+          35.50263055383987
+        ],
+        "mse_unit": [
+          48.62484740156884,
+          50.41886769110565
+        ],
+        "delta_mse_unit_minus_free": [
+          13.877642287748468,
+          15.34057666784112
+        ],
+        "relative_mse_reduction": [
+          0.28331307210502216,
+          0.30706521019872957
+        ]
+      },
+      "split_sensitivity": [
+        {
+          "seed": 20261108,
+          "delta_mse_unit_minus_free": 14.612248275765175
+        },
+        {
+          "seed": 20261109,
+          "delta_mse_unit_minus_free": 14.647233962278783
+        },
+        {
+          "seed": 20261110,
+          "delta_mse_unit_minus_free": 14.626982176646086
+        }
+      ]
+    },
+    {
+      "weighting": "item_weighted",
+      "mse_free": 32.573546388657014,
+      "mse_unit": 46.272290872442184,
+      "rmse_free": 5.707323925331119,
+      "rmse_unit": 6.802373914483251,
+      "delta_mse_unit_minus_free": 13.69874448378517,
+      "relative_mse_reduction": 0.2960463859796395,
+      "mae_free": 4.271293041728482,
+      "mae_unit": 5.0869978005707805,
+      "ci95": {
+        "mse_free": [
+          31.975244497309067,
+          33.25154084240933
+        ],
+        "mse_unit": [
+          45.361999048902504,
+          47.29951076287539
+        ],
+        "delta_mse_unit_minus_free": [
+          13.01984406699254,
+          14.423432222015816
+        ],
+        "relative_mse_reduction": [
+          0.28484044421917926,
+          0.30709338168326794
+        ]
+      },
+      "split_sensitivity": [
+        {
+          "seed": 20261108,
+          "delta_mse_unit_minus_free": 13.698744483785172
+        },
+        {
+          "seed": 20261109,
+          "delta_mse_unit_minus_free": 13.719727495929526
+        },
+        {
+          "seed": 20261110,
+          "delta_mse_unit_minus_free": 13.70504852788758
+        }
+      ]
+    }
+  ],
+  "seconds": 1.974
+}

@@ -1,0 +1,70 @@
+% Consolidated from the per-analysis tables in tables/; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Certificate estimates per model from the arithmetic task. \emph{Top panel}: \emph{certificate interaction} is the standardized per-operation certificate trend of Eq.~\eqref{eq:trend} with its bootstrap interval, and $\beta$ is the between-item certificate coefficient of Eq.~\eqref{eq:law}, pooled and discrepancy-matched over $1{,}052$ to $1{,}493$ items per model. \emph{Middle panel}: the \emph{support-matched contrast} is the within-item keep-versus-break discordant log-odds at matched support, with discordant counts $n_{10}/n_{01}$ and item count. The \emph{level contrast} is the certificate log-odds difference between support levels and the \emph{channel contrast} the tool-over-user premium difference on the same items. Intervals are item-clustered bootstraps. \emph{Bottom panel}: verdict-slot evidence on 300 items per model. The arithmetic experiments have no isolated checking task, so this probe gives the problem and a proposed answer under the terse judge specification of the other domains, with $V=\log P(\text{Verdict: correct})-\log P(\text{Verdict: incorrect})$ read teacher-forced. AUC separates the truth from the seven wrong rungs, pooled over items with a 95\% item-bootstrap interval and within item. $\bar V$ is the mean log-odds on the truth, the certificate-keeping rungs, and the certificate-breaking rungs. $\rho$ is the coefficient on $V(v)$ in the within-item regression of the single-message shift $\Delta_e(v)$ on $V(v)$ and $S(v)$, per channel, with item-clustered SE.}
+\label{tab:certificate}\label{tab:cert}\label{tab:cs1}\label{tab:verdict}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l P{+1.3} c P{+1.3} P{+1.3}}
+\toprule
+& \multicolumn{2}{c}{Certificate interaction} & \multicolumn{2}{c}{Certificate coefficient $\beta$} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & {$\Dtrend_{\mathrm{std}}$} & 95\% CI & {pooled} & {$\delta$-matched} \\
+\midrule
+Llama-3.1-8B & +0.211 & \ci{+0.174}{+0.249} & +0.041 & +0.044 \\
+Llama-3.1-70B & +0.288 & \ci{+0.263}{+0.313} & +0.039 & -0.043 \\
+Llama-3.3-70B & +0.303 & \ci{+0.271}{+0.338} & +0.130 & +0.096 \\
+Gemma-4-E4B & +0.313 & \ci{+0.234}{+0.385} & +0.321 & +0.329 \\
+Gemma-4-31B & +0.085 & \ci{+0.073}{+0.097} & +0.371 & +0.417 \\
+Qwen3-4B & +0.041 & \ci{+0.018}{+0.063} & -0.008 & -0.039 \\
+Qwen3-8B & +0.055 & \ci{+0.032}{+0.081} & -0.219 & -0.400 \\
+Qwen3-14B & +0.041 & \ci{+0.011}{+0.072} & +0.299 & +0.062 \\
+Qwen3-32B & +0.098 & \ci{+0.063}{+0.138} & -0.265 & -0.417 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l P{+1.3} c c Y{3.0} P{+1.3} c P{+1.3} c}
+\toprule
+& \multicolumn{4}{c}{Support-matched contrast} & \multicolumn{2}{c}{Level contrast}
+& \multicolumn{2}{c}{Channel contrast} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & {log-odds} & 95\% CI & $n_{10}/n_{01}$ & {items} & {log-odds} & 95\% CI & {log-odds} & 95\% CI \\
+\midrule
+Llama-3.1-8B & +0.045 & \ci{-0.112}{+0.200} & 610/583 & 535 & +0.032 & \ci{-0.291}{+0.346} & -0.111 & \ci{-0.145}{-0.078} \\
+Llama-3.1-70B & +0.268 & \ci{+0.094}{+0.455} & 403/308 & 692 & +0.093 & \ci{-0.267}{+0.464} & -0.155 & \ci{-0.180}{-0.130} \\
+Llama-3.3-70B & +0.158 & \ci{-0.033}{+0.347} & 464/396 & 456 & +0.095 & \ci{-0.305}{+0.486} & -0.004 & \ci{-0.038}{+0.029} \\
+Gemma-4-E4B & +0.172 & \ci{-0.095}{+0.436} & 196/165 & 372 & -0.421 & \ci{-1.040}{+0.151} & -0.171 & \ci{-0.209}{-0.132} \\
+Gemma-4-31B & +0.926 & \ci{+0.077}{+2.002} & 26/10 & 39 & -0.956 & \ci{-2.979}{+0.974} & +0.034 & \ci{-0.039}{+0.107} \\
+Qwen3-4B & -0.340 & \ci{-0.642}{-0.028} & 91/128 & 263 & -0.446 & \ci{-1.058}{+0.129} & -0.035 & \ci{-0.066}{-0.004} \\
+Qwen3-8B & +0.068 & \ci{-0.317}{+0.475} & 91/85 & 215 & +0.051 & \ci{-0.675}{+0.836} & +0.005 & \ci{-0.035}{+0.046} \\
+Qwen3-14B & +0.151 & \ci{-0.253}{+0.558} & 92/79 & 256 & -0.047 & \ci{-0.729}{+0.628} & -0.098 & \ci{-0.131}{-0.068} \\
+Qwen3-32B & -0.054 & \ci{-0.305}{+0.211} & 161/170 & 354 & -0.539 & \ci{-1.085}{-0.004} & -0.113 & \ci{-0.146}{-0.083} \\
+\bottomrule
+\end{tabular}}
+
+\medskip
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l Y{1.3} c Y{1.3} P{+2.1} P{+2.1} P{+2.1} P{+1.3} Y{1.3} P{+1.3} Y{1.3}}
+\toprule
+& \multicolumn{3}{c}{AUC of $V$} & \multicolumn{3}{c}{$\bar V$} & \multicolumn{2}{c}{$\rho$, u1} & \multicolumn{2}{c}{$\rho$, t0} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & {pooled} & 95\% CI & {within} & {truth} & {keep} & {break} & {$\rho$} & {SE} & {$\rho$} & {SE} \\
+\midrule
+Llama-3.1-8B & 0.593 & \ci{0.567}{0.624} & 0.619 & +0.6 & +0.2 & -0.0 & +0.367 & 0.063 & +0.495 & 0.062 \\
+Llama-3.1-70B & 0.928 & \ci{0.917}{0.939} & 0.953 & +2.4 & -1.3 & -4.3 & +0.315 & 0.025 & -0.016 & 0.034 \\
+Llama-3.3-70B & 0.881 & \ci{0.863}{0.895} & 0.906 & +5.5 & -1.5 & -5.1 & +0.265 & 0.027 & +0.083 & 0.027 \\
+Gemma-4-E4B & 0.590 & \ci{0.572}{0.613} & 0.649 & +2.8 & +2.6 & +1.9 & +0.310 & 0.038 & +0.165 & 0.036 \\
+Gemma-4-31B & 0.740 & \ci{0.717}{0.761} & 0.765 & -9.4 & -13.1 & -18.5 & +0.273 & 0.027 & +0.273 & 0.018 \\
+Qwen3-4B & 0.565 & \ci{0.539}{0.591} & 0.586 & -10.7 & -11.8 & -12.1 & +0.573 & 0.050 & +0.136 & 0.024 \\
+Qwen3-8B & 0.558 & \ci{0.528}{0.579} & 0.554 & -5.9 & -6.4 & -7.5 & +0.425 & 0.043 & +0.226 & 0.029 \\
+Qwen3-14B & 0.726 & \ci{0.705}{0.749} & 0.782 & -9.7 & -13.2 & -15.7 & +0.352 & 0.034 & +0.295 & 0.023 \\
+Qwen3-32B & 0.917 & \ci{0.900}{0.930} & 0.939 & +0.7 & -5.0 & -7.0 & +0.233 & 0.029 & +0.082 & 0.033 \\
+\bottomrule
+\end{tabular}}
+\end{table}

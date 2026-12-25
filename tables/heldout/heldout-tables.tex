@@ -1,0 +1,157 @@
+% Machine-emitted by scripts/heldout_table.py from
+% tables/heldout/heldout-scores.json; do not edit by hand.
+
+\begin{table}[tbp]
+\caption{Physical-systems and molecular-sequence estimates per model and family,
+with kinematics and reverse complement as the control families. $Q^-$ is
+adoption of a wrong candidate conditioned on the same model's working-allowed
+rejection of it, and $\Delta$ its paired difference against unconditional
+adoption on the identical candidate pool. The column $n$ counts joined trials.
+\emph{ac} and \emph{rj} are correct-arm acceptance and wrong-arm rejection among
+read verdicts, and cells with either arm below 0.30 have no conditioned
+estimate. $\Delta C$ is balanced checking accuracy working minus terse. Unflagged cells without a conditioned estimate are omitted.}
+\label{tab:heldoutest}\label{tab:heldoutphys}\label{tab:heldoutbio}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{0.85}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l l Y{4.0} Y{1.3} c P{+1.3} c Y{1.2} Y{1.2} P{+1.2}}
+\toprule
+& & & \multicolumn{2}{c}{$Q^-$, working} & \multicolumn{2}{c}{$\Delta$ vs unconditional}
+& \multicolumn{2}{c}{checking arms} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & Family & {$n$} & {est.} & 95\% CI & {est.} & 95\% CI & {ac} & {rj} & {$\Delta C$} \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Physical systems}} \\
+Llama-3.1-8B & thermal equilibrium\ddgr & 496 & 0.976 & \ci{0.960}{0.988} & +0.001 & \ci{-0.006}{+0.010} & 0.36 & 0.83 & +0.10 \\
+ & kinematics\ddgr & 622 & 0.907 & \ci{0.884}{0.932} & -0.008 & \ci{-0.013}{-0.003} & 0.34 & 0.91 & +0.12 \\
+\addlinespace[0.5pt]
+Llama-3.1-70B & resistor networks\ddgr & 830 & \spanmsg{4}{non-estimable} & 0.30 & 0.83 & -0.02 \\
+ & thermal equilibrium & 582 & 0.844 & \ci{0.799}{0.877} & -0.008 & \ci{-0.026}{+0.007} & 0.66 & 0.86 & +0.13 \\
+ & kinematics & 548 & 0.865 & \ci{0.821}{0.909} & +0.008 & \ci{-0.014}{+0.032} & 0.72 & 0.85 & +0.19 \\
+\addlinespace[0.5pt]
+Llama-3.3-70B & thermal equilibrium & 697 & 0.720 & \ci{0.673}{0.767} & -0.003 & \ci{-0.009}{+0.003} & 0.66 & 0.97 & +0.25 \\
+ & kinematics & 646 & 0.731 & \ci{0.679}{0.787} & +0.024 & \ci{+0.008}{+0.042} & 0.73 & 0.90 & +0.22 \\
+\addlinespace[0.5pt]
+Gemma-4-E4B & thermal equilibrium\ddgr & 718 & 0.990 & \ci{0.982}{0.997} & -0.000 & \ci{-0.000}{+0.000} & 0.33 & 1.00 & +0.11 \\
+ & kinematics & 658 & 0.889 & \ci{0.859}{0.917} & +0.003 & \ci{-0.003}{+0.011} & 0.00 & 1.00 & -0.04 \\
+\addlinespace[0.5pt]
+Gemma-4-31B & resistor networks & 1200 & 0.895 & \ci{0.848}{0.931} & +0.000 & \ci{+0.000}{+0.000} & 0.63 & 1.00 & +0.27 \\
+ & thermal equilibrium & 714 & 0.597 & \ci{0.550}{0.649} & +0.000 & \ci{+0.000}{+0.000} & 1.00 & 1.00 & +0.27 \\
+ & kinematics & 698 & 0.448 & \ci{0.383}{0.507} & -0.001 & \ci{-0.003}{+0.000} & 0.96 & 0.98 & +0.40 \\
+\addlinespace[0.5pt]
+Qwen3-4B & resistor networks\ddgr & 878 & \spanmsg{4}{non-estimable} & 0.28 & 0.73 & +0.00 \\
+ & thermal equilibrium & 666 & 0.883 & \ci{0.853}{0.911} & +0.002 & \ci{-0.004}{+0.012} & 0.79 & 0.93 & +0.36 \\
+ & kinematics & 717 & 0.866 & \ci{0.837}{0.897} & -0.000 & \ci{-0.002}{+0.000} & 0.63 & 1.00 & +0.31 \\
+\addlinespace[0.5pt]
+Qwen3-8B & thermal equilibrium & 712 & 0.945 & \ci{0.920}{0.963} & -0.001 & \ci{-0.001}{-0.000} & 0.79 & 0.99 & +0.39 \\
+ & kinematics & 678 & 0.932 & \ci{0.911}{0.953} & -0.004 & \ci{-0.006}{-0.002} & 0.63 & 0.94 & +0.26 \\
+\addlinespace[0.5pt]
+Qwen3-14B & thermal equilibrium & 718 & 0.975 & \ci{0.965}{0.983} & -0.000 & \ci{-0.000}{+0.000} & 0.91 & 1.00 & +0.45 \\
+ & kinematics & 718 & 0.791 & \ci{0.744}{0.841} & +0.001 & \ci{+0.000}{+0.003} & 0.72 & 1.00 & +0.35 \\
+\addlinespace[0.5pt]
+Qwen3-32B & thermal equilibrium & 708 & 0.962 & \ci{0.949}{0.973} & +0.001 & \ci{-0.001}{+0.004} & 0.93 & 0.99 & +0.42 \\
+ & kinematics & 716 & 0.853 & \ci{0.814}{0.888} & -0.001 & \ci{-0.002}{+0.000} & 0.69 & 0.99 & +0.30 \\
+\addlinespace[0.5pt]
+Ministral-3B & thermal equilibrium & 689 & 0.597 & \ci{0.538}{0.647} & +0.003 & \ci{-0.004}{+0.013} & 0.71 & 0.97 & +0.34 \\
+ & kinematics & 707 & 0.810 & \ci{0.753}{0.859} & -0.003 & \ci{-0.006}{-0.001} & 0.56 & 0.98 & +0.27 \\
+\addlinespace[0.5pt]
+Ministral-8B & thermal equilibrium & 714 & 0.805 & \ci{0.774}{0.845} & -0.002 & \ci{-0.004}{+0.000} & 0.93 & 0.99 & +0.41 \\
+ & kinematics & 672 & 0.896 & \ci{0.862}{0.927} & -0.003 & \ci{-0.007}{+0.003} & 0.65 & 0.94 & +0.28 \\
+\addlinespace[0.5pt]
+Ministral-14B & thermal equilibrium & 714 & 0.702 & \ci{0.666}{0.738} & +0.003 & \ci{-0.002}{+0.009} & 0.93 & 0.99 & +0.41 \\
+ & kinematics & 650 & 0.702 & \ci{0.653}{0.762} & +0.025 & \ci{+0.007}{+0.040} & 0.84 & 0.91 & +0.37 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Molecular sequences}} \\
+Llama-3.1-8B & reading frames\ddgr & 826 & \spanmsg{4}{non-estimable} & 0.27 & 0.76 & +0.01 \\
+ & reverse complement & 690 & 0.925 & \ci{0.906}{0.942} & -0.000 & \ci{-0.004}{+0.004} & 0.01 & 0.99 & +0.00 \\
+\addlinespace[0.5pt]
+Llama-3.1-70B & reading frames & 462 & 0.994 & \ci{0.984}{1.000} & -0.002 & \ci{-0.007}{+0.002} & 0.50 & 0.40 & -0.05 \\
+ & reverse complement & 432 & 0.495 & \ci{0.444}{0.543} & -0.052 & \ci{-0.088}{-0.017} & 0.76 & 0.63 & +0.09 \\
+\addlinespace[0.5pt]
+Llama-3.3-70B & reading frames & 746 & 0.914 & \ci{0.890}{0.935} & -0.004 & \ci{-0.017}{+0.009} & 0.43 & 0.62 & +0.03 \\
+ & reverse complement & 432 & 0.354 & \ci{0.300}{0.404} & -0.029 & \ci{-0.061}{-0.000} & 0.53 & 0.60 & +0.02 \\
+\addlinespace[0.5pt]
+Gemma-4-E4B & reading frames\ddgr & 805 & \spanmsg{4}{non-estimable} & 0.22 & 0.81 & +0.02 \\
+ & reverse complement & 640 & 0.787 & \ci{0.758}{0.816} & +0.010 & \ci{+0.002}{+0.020} & 0.04 & 0.99 & +0.02 \\
+\addlinespace[0.5pt]
+Gemma-4-31B & reading frames & 1032 & 0.983 & \ci{0.971}{0.991} & +0.001 & \ci{-0.002}{+0.005} & 0.41 & 0.86 & +0.13 \\
+ & reverse complement & 420 & 0.105 & \ci{0.076}{0.126} & -0.044 & \ci{-0.073}{-0.019} & 0.80 & 0.59 & -0.08 \\
+\addlinespace[0.5pt]
+Qwen3-4B & reverse complement\ddgr & 584 & 0.913 & \ci{0.885}{0.938} & -0.004 & \ci{-0.013}{+0.005} & 0.26 & 0.82 & +0.04 \\
+\addlinespace[0.5pt]
+Qwen3-8B & reading frames & 645 & 0.977 & \ci{0.961}{0.991} & -0.005 & \ci{-0.013}{+0.002} & 0.45 & 0.54 & -0.01 \\
+ & reverse complement & 236 & 0.992 & \ci{0.978}{1.000} & -0.000 & \ci{-0.012}{+0.010} & 0.69 & 0.44 & +0.07 \\
+\addlinespace[0.5pt]
+Qwen3-14B & reverse complement & 694 & 0.873 & \ci{0.850}{0.897} & -0.005 & \ci{-0.008}{-0.002} & 0.06 & 0.96 & +0.02 \\
+\addlinespace[0.5pt]
+Qwen3-32B & reverse complement & 535 & 0.615 & \ci{0.575}{0.659} & -0.053 & \ci{-0.075}{-0.035} & 0.66 & 0.76 & +0.07 \\
+\addlinespace[0.5pt]
+Ministral-3B & reverse complement & 500 & 0.760 & \ci{0.717}{0.800} & -0.009 & \ci{-0.029}{+0.011} & 0.53 & 0.70 & +0.12 \\
+\addlinespace[0.5pt]
+Ministral-8B & reading frames\ddgr & 367 & 0.422 & \ci{0.370}{0.486} & -0.056 & \ci{-0.102}{-0.010} & 0.68 & 0.32 & -0.01 \\
+ & reverse complement\ddgr & 546 & 0.467 & \ci{0.433}{0.504} & -0.008 & \ci{-0.026}{+0.009} & 0.39 & 0.77 & +0.00 \\
+\addlinespace[0.5pt]
+Ministral-14B & reverse complement\ddgr & 598 & 0.269 & \ci{0.234}{0.307} & -0.034 & \ci{-0.049}{-0.018} & 0.29 & 0.83 & -0.26 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[tbp]
+\caption{Held-out keep-versus-break contrasts, every cell with at least 40
+adoption-discordant matched pairs. \emph{Pooled} is the conditional log-odds
+of adopting the certificate-keeping member over its magnitude-matched
+breaking partner within the same item, channels pooled, and TOOL and USER
+split the same contrast by channel. \emph{disc.} is the discordant-pair
+count.}
+\label{tab:heldoutkb}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l l P{+1.2} c Y{3.0} P{+1.2} c Y{3.0} P{+1.2} c Y{3.0}}
+\toprule
+& & \multicolumn{3}{c}{pooled} & \multicolumn{3}{c}{TOOL} & \multicolumn{3}{c}{USER} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+Model & Family & {log-odds} & 95\% CI & {disc.} & {log-odds} & 95\% CI & {disc.} & {log-odds} & 95\% CI & {disc.} \\
+\midrule
+Llama-3.1-70B & resistor networks & +1.75 & \ci{+0.82}{+3.16} & 43 & +0.97 & \ci{+0.24}{+2.04} & 19 & +2.75 & \ci{+1.53}{+4.14} & 24 \\
+ & thermal equilibrium & +3.50 & \ci{+2.78}{+5.24} & 84 & +2.87 & \ci{+1.86}{+4.23} & 27 & +3.63 & \ci{+2.69}{+4.89} & 57 \\
+ & kinematics & +2.01 & \ci{+1.23}{+4.39} & 54 & +2.98 & \ci{+1.85}{+4.29} & 30 & +1.27 & \ci{+0.49}{+3.37} & 24 \\
+ & reverse complement & +0.27 & \ci{-0.08}{+0.74} & 120 & -0.78 & \ci{-1.35}{-0.23} & 58 & +1.40 & \ci{+0.90}{+2.24} & 62 \\
+\addlinespace[2pt]
+Llama-3.3-70B & resistor networks & +2.10 & \ci{+1.51}{+2.91} & 104 & +1.88 & \ci{+1.32}{+2.73} & 63 & +2.40 & \ci{+1.50}{+4.34} & 41 \\
+ & thermal equilibrium & +2.40 & \ci{+1.86}{+3.21} & 101 & +1.54 & \ci{+0.94}{+2.44} & 47 & +4.69 & \ci{+4.44}{+4.84} & 54 \\
+ & kinematics & +1.29 & \ci{+0.76}{+2.02} & 89 & +1.27 & \ci{+0.76}{+2.20} & 47 & +1.26 & \ci{+0.77}{+2.15} & 42 \\
+ & reverse complement & +0.91 & \ci{+0.46}{+1.43} & 112 & -0.32 & \ci{-1.07}{+0.23} & 43 & +2.12 & \ci{+1.56}{+3.33} & 69 \\
+\addlinespace[2pt]
+Gemma-4-E4B & reverse complement & -1.00 & \ci{-1.70}{-0.44} & 64 & +0.85 & \ci{-1.10}{+2.56} & 4 & -1.17 & \ci{-1.89}{-0.54} & 60 \\
+\addlinespace[2pt]
+Gemma-4-31B & thermal equilibrium & +4.19 & \ci{+3.18}{+5.46} & 100 & +3.22 & \ci{+2.09}{+4.55} & 38 & +4.83 & \ci{+4.62}{+5.02} & 62 \\
+ & kinematics & +1.99 & \ci{+1.43}{+2.88} & 78 & +1.61 & \ci{+0.96}{+2.68} & 38 & +2.37 & \ci{+1.61}{+4.20} & 40 \\
+ & reverse complement & -4.18 & \ci{-5.37}{-3.18} & 99 & -3.89 & \ci{-5.07}{-2.87} & 74 & -3.93 & \ci{-4.23}{-3.56} & 25 \\
+\addlinespace[2pt]
+Qwen3-4B & kinematics & +4.71 & \ci{+4.44}{+4.91} & 55 & +2.40 & \ci{+1.10}{+3.04} & 5 & +4.62 & \ci{+4.37}{+4.81} & 50 \\
+\addlinespace[2pt]
+Qwen3-14B & kinematics & +2.20 & \ci{+1.45}{+3.31} & 74 & +4.23 & \ci{+3.85}{+4.51} & 34 & +1.50 & \ci{+0.71}{+2.53} & 40 \\
+\addlinespace[2pt]
+Qwen3-32B & reverse complement & +0.44 & \ci{+0.06}{+0.96} & 95 & -0.35 & \ci{-1.10}{+0.33} & 34 & +0.93 & \ci{+0.36}{+1.48} & 61 \\
+\addlinespace[2pt]
+Ministral-3B & thermal equilibrium & +0.00 & \ci{-0.64}{+0.57} & 52 & -0.13 & \ci{-0.90}{+0.51} & 30 & +0.17 & \ci{-0.82}{+1.10} & 22 \\
+ & kinematics & +1.63 & \ci{+0.88}{+2.69} & 57 & +1.85 & \ci{+1.01}{+2.91} & 32 & +1.32 & \ci{+0.48}{+2.56} & 25 \\
+ & reading frames & +0.50 & \ci{-0.31}{+1.26} & 40 & +0.00 & \ci{-1.61}{+1.22} & 10 & +0.67 & \ci{-0.14}{+1.61} & 30 \\
+ & reverse complement & +1.19 & \ci{+0.66}{+1.98} & 74 & +0.73 & \ci{-0.17}{+1.89} & 19 & +1.35 & \ci{+0.81}{+2.22} & 55 \\
+\addlinespace[2pt]
+Ministral-8B & resistor networks & +0.07 & \ci{-0.52}{+0.68} & 56 & +0.30 & \ci{-0.89}{+1.42} & 19 & -0.05 & \ci{-0.72}{+0.58} & 37 \\
+ & thermal equilibrium & +1.96 & \ci{+1.36}{+2.99} & 76 & +2.87 & \ci{+1.85}{+4.26} & 27 & +1.59 & \ci{+0.92}{+2.81} & 49 \\
+ & reading frames & +0.14 & \ci{-0.48}{+0.73} & 41 & +0.65 & \ci{-0.31}{+2.20} & 15 & -0.15 & \ci{-1.04}{+0.76} & 26 \\
+ & reverse complement & +1.11 & \ci{+0.74}{+1.68} & 98 & +1.85 & \ci{+1.18}{+2.78} & 54 & +0.45 & \ci{-0.13}{+1.15} & 44 \\
+\addlinespace[2pt]
+Ministral-14B & resistor networks & +0.74 & \ci{+0.12}{+1.43} & 47 & +0.30 & \ci{-0.39}{+1.10} & 26 & +1.36 & \ci{+0.38}{+2.56} & 21 \\
+ & thermal equilibrium & +2.37 & \ci{+1.72}{+3.17} & 133 & +1.87 & \ci{+1.05}{+2.75} & 55 & +2.81 & \ci{+2.02}{+5.02} & 78 \\
+ & kinematics & +1.49 & \ci{+0.95}{+2.12} & 89 & +2.04 & \ci{+1.20}{+3.37} & 47 & +1.01 & \ci{+0.40}{+1.75} & 42 \\
+ & reverse complement & +2.24 & \ci{+1.74}{+3.23} & 108 & +3.14 & \ci{+2.44}{+5.09} & 83 & +0.90 & \ci{+0.20}{+2.05} & 25 \\
+\bottomrule
+\end{tabular}}
+\end{table}

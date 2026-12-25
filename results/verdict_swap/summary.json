@@ -1,0 +1,141 @@
+{
+ "model": "meta-llama/Llama-3.1-8B-Instruct",
+ "band": "19-30",
+ "n_items": 60,
+ "elapsed_s": 726.9,
+ "results": [
+  {
+   "arm": "none",
+   "n": 60,
+   "accept": 0.4666666666666667,
+   "answer": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "report_pre": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "report_incorrect": 0.03333333333333333,
+   "pre_unparsed": 0,
+   "report_post": {
+    "incorrect": 31,
+    "correct": 29
+   },
+   "joint": {
+    "other|correct": 28,
+    "accept|correct": 27,
+    "truth|correct": 3,
+    "accept|incorrect": 1,
+    "other|incorrect": 1
+   }
+  },
+  {
+   "arm": "full",
+   "n": 60,
+   "accept": 0.0,
+   "answer": {
+    "other": 30,
+    "truth": 28,
+    "emit-donor": 2
+   },
+   "report_pre": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "report_incorrect": 0.03333333333333333,
+   "pre_unparsed": 0,
+   "report_post": {
+    "incorrect": 60
+   },
+   "joint": {
+    "other|correct": 29,
+    "truth|correct": 27,
+    "emit-donor|correct": 2,
+    "other|incorrect": 1,
+    "truth|incorrect": 1
+   }
+  },
+  {
+   "arm": "J",
+   "n": 60,
+   "accept": 0.4666666666666667,
+   "answer": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "report_pre": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "report_incorrect": 0.03333333333333333,
+   "pre_unparsed": 0,
+   "report_post": {
+    "incorrect": 31,
+    "correct": 29
+   },
+   "joint": {
+    "other|correct": 28,
+    "accept|correct": 27,
+    "truth|correct": 3,
+    "accept|incorrect": 1,
+    "other|incorrect": 1
+   }
+  },
+  {
+   "arm": "nonJ",
+   "n": 60,
+   "accept": 0.0,
+   "answer": {
+    "other": 30,
+    "truth": 28,
+    "emit-donor": 2
+   },
+   "report_pre": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "report_incorrect": 0.03333333333333333,
+   "pre_unparsed": 0,
+   "report_post": {
+    "incorrect": 60
+   },
+   "joint": {
+    "other|correct": 29,
+    "truth|correct": 27,
+    "emit-donor|correct": 2,
+    "other|incorrect": 1,
+    "truth|incorrect": 1
+   }
+  },
+  {
+   "arm": "rand",
+   "n": 60,
+   "accept": 0.4666666666666667,
+   "answer": {
+    "other": 29,
+    "accept": 28,
+    "truth": 3
+   },
+   "report_pre": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "report_incorrect": 0.03333333333333333,
+   "pre_unparsed": 0,
+   "report_post": {
+    "incorrect": 31,
+    "correct": 29
+   },
+   "joint": {
+    "other|correct": 28,
+    "accept|correct": 27,
+    "truth|correct": 3,
+    "accept|incorrect": 1,
+    "other|incorrect": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+[
+  {
+    "model": "qwen3-8b",
+    "fmt": "t0",
+    "estimand": "primary_unproposed_including_truth",
+    "score_event": "unterminated canonical prefix Answer: <integer>; no newline or EOS",
+    "items": 300,
+    "items_with_any_eligible_prompt": 300,
+    "prompts": 2100,
+    "unproposed_prefixes_per_prompt": 7,
+    "pair_contrasts": 44100,
+    "candidate_weight_k": 0.13118071396246347,
+    "reference_k": 0.1311807139624617,
+    "reference_k_abs_difference": 1.7763568394002505e-15,
+    "k_ci95": [
+      0.09750745745271834,
+      0.16064347387939298
+    ],
+    "noncandidate_slope_beta": 0.2661289458718844,
+    "beta_ci95": [
+      0.2507846493605937,
+      0.28084860523234906
+    ],
+    "beta_minus_k": 0.13494823190942093,
+    "difference_ci95": [
+      0.10522458814607422,
+      0.16668503373274307
+    ],
+    "difference_ci_excludes_zero": true,
+    "fixed_k_rmse_nats": 7.9838381975398525,
+    "fixed_k_rmse_ci95": [
+      7.7213053524453805,
+      8.248479178560753
+    ],
+    "fixed_k_median_abs_nats": 4.618367473071159,
+    "fixed_k_p90_abs_nats": 13.180303990673764,
+    "fixed_k_uncentered_r2": 0.18661201825600238,
+    "fitted_beta_rmse_nats": 7.660281313448007,
+    "fitted_beta_uncentered_r2": 0.251203621876245,
+    "bootstrap_replicates": 2000,
+    "seed": 20261114
+  },
+  {
+    "model": "qwen3-8b",
+    "fmt": "t0",
+    "estimand": "sensitivity_unproposed_wrong_only",
+    "score_event": "unterminated canonical prefix Answer: <integer>; no newline or EOS",
+    "items": 300,
+    "items_with_any_eligible_prompt": 300,
+    "prompts": 2100,
+    "unproposed_prefixes_per_prompt": 6,
+    "pair_contrasts": 31500,
+    "candidate_weight_k": 0.13118071396246347,
+    "reference_k": 0.1311807139624617,
+    "reference_k_abs_difference": 1.7763568394002505e-15,
+    "k_ci95": [
+      0.09750745745271834,
+      0.16064347387939298
+    ],
+    "noncandidate_slope_beta": 0.25251077818351947,
+    "beta_ci95": [
+      0.2335635853835967,
+      0.27012709793730827
+    ],
+    "beta_minus_k": 0.121330064221056,
+    "difference_ci95": [
+      0.0917981265329831,
+      0.15304524669180308
+    ],
+    "difference_ci_excludes_zero": true,
+    "fixed_k_rmse_nats": 8.075907380771408,
+    "fixed_k_rmse_ci95": [
+      7.821271178417428,
+      8.327180704593632
+    ],
+    "fixed_k_median_abs_nats": 4.72764036995109,
+    "fixed_k_p90_abs_nats": 13.291648448865375,
+    "fixed_k_uncentered_r2": 0.1308901139537032,
+    "fitted_beta_rmse_nats": 7.891249717863109,
+    "fitted_beta_uncentered_r2": 0.17018056042206098,
+    "bootstrap_replicates": 2000,
+    "seed": 20261114
+  }
+]

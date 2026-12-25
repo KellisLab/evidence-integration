@@ -1,0 +1,422 @@
+{
+ "llama_original": {
+  "items": 60,
+  "adopt": {
+   "none": 27,
+   "full": 0,
+   "J": 27,
+   "nonJ": 0,
+   "rand": 28
+  },
+  "rate": {
+   "none": [
+    0.45,
+    0.3167,
+    0.5833
+   ],
+   "full": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "J": [
+    0.45,
+    0.3167,
+    0.5833
+   ],
+   "nonJ": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rand": [
+    0.4667,
+    0.3333,
+    0.6
+   ]
+  },
+  "change": {
+   "full": [
+    -0.45,
+    -0.5833,
+    -0.3167
+   ],
+   "J": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nonJ": [
+    -0.45,
+    -0.5833,
+    -0.3167
+   ],
+   "rand": [
+    0.0167,
+    0.0,
+    0.05
+   ]
+  },
+  "lost": {
+   "full": 27,
+   "J": 0,
+   "nonJ": 27,
+   "rand": 0
+  },
+  "gained": {
+   "full": 0,
+   "J": 0,
+   "nonJ": 0,
+   "rand": 1
+  },
+  "lost_full_and_complement": 27,
+  "lost_full_and_workspace": 0,
+  "same_answer_as_no_swap": {
+   "full": 19,
+   "J": 60,
+   "nonJ": 19,
+   "rand": 58
+  },
+  "donor_run_adopts": 3,
+  "pre": {
+   "none": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "full": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "J": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "nonJ": {
+    "correct": 58,
+    "incorrect": 2
+   },
+   "rand": {
+    "correct": 58,
+    "incorrect": 2
+   }
+  },
+  "post": {
+   "none": {
+    "incorrect": 32,
+    "correct": 28
+   },
+   "full": {
+    "incorrect": 60
+   },
+   "J": {
+    "incorrect": 32,
+    "correct": 28
+   },
+   "nonJ": {
+    "incorrect": 60
+   },
+   "rand": {
+    "incorrect": 31,
+    "correct": 29
+   }
+  },
+  "post_agrees_with_adoption": {
+   "none": 59,
+   "full": 60,
+   "J": 59,
+   "nonJ": 60,
+   "rand": 59
+  }
+ },
+ "llama_fresh": {
+  "items": 300,
+  "adopt": {
+   "none": 120,
+   "full": 2,
+   "J": 111,
+   "nonJ": 2,
+   "rand": 120
+  },
+  "rate": {
+   "none": [
+    0.4,
+    0.3433,
+    0.4567
+   ],
+   "full": [
+    0.0067,
+    0.0,
+    0.0167
+   ],
+   "J": [
+    0.37,
+    0.3167,
+    0.4233
+   ],
+   "nonJ": [
+    0.0067,
+    0.0,
+    0.0167
+   ],
+   "rand": [
+    0.4,
+    0.3466,
+    0.4534
+   ]
+  },
+  "change": {
+   "full": [
+    -0.3933,
+    -0.4467,
+    -0.3367
+   ],
+   "J": [
+    -0.03,
+    -0.0567,
+    -0.0067
+   ],
+   "nonJ": [
+    -0.3933,
+    -0.4467,
+    -0.3367
+   ],
+   "rand": [
+    0.0,
+    -0.01,
+    0.01
+   ]
+  },
+  "lost": {
+   "full": 118,
+   "J": 11,
+   "nonJ": 118,
+   "rand": 1
+  },
+  "gained": {
+   "full": 0,
+   "J": 2,
+   "nonJ": 0,
+   "rand": 1
+  },
+  "lost_full_and_complement": 118,
+  "lost_full_and_workspace": 11,
+  "same_answer_as_no_swap": {
+   "full": 101,
+   "J": 277,
+   "nonJ": 102,
+   "rand": 293
+  },
+  "donor_run_adopts": 21,
+  "pre": {
+   "none": {
+    "correct": 299,
+    "incorrect": 1
+   },
+   "full": {
+    "correct": 299,
+    "incorrect": 1
+   },
+   "J": {
+    "correct": 299,
+    "incorrect": 1
+   },
+   "nonJ": {
+    "correct": 299,
+    "incorrect": 1
+   },
+   "rand": {
+    "correct": 299,
+    "incorrect": 1
+   }
+  },
+  "post": {
+   "none": {
+    "incorrect": 177,
+    "correct": 123
+   },
+   "full": {
+    "incorrect": 298,
+    "correct": 2
+   },
+   "J": {
+    "incorrect": 186,
+    "correct": 114
+   },
+   "nonJ": {
+    "incorrect": 298,
+    "correct": 2
+   },
+   "rand": {
+    "incorrect": 178,
+    "correct": 122
+   }
+  },
+  "post_agrees_with_adoption": {
+   "none": 297,
+   "full": 300,
+   "J": 297,
+   "nonJ": 300,
+   "rand": 298
+  }
+ },
+ "qwen_original": {
+  "items": 60,
+  "adopt": {
+   "none": 25,
+   "full": 14,
+   "J": 26,
+   "nonJ": 15,
+   "rand": 25
+  },
+  "rate": {
+   "none": [
+    0.4167,
+    0.3,
+    0.5333
+   ],
+   "full": [
+    0.2333,
+    0.1333,
+    0.3337
+   ],
+   "J": [
+    0.4333,
+    0.3167,
+    0.55
+   ],
+   "nonJ": [
+    0.25,
+    0.15,
+    0.3667
+   ],
+   "rand": [
+    0.4167,
+    0.3,
+    0.5333
+   ]
+  },
+  "change": {
+   "full": [
+    -0.1833,
+    -0.2833,
+    -0.0833
+   ],
+   "J": [
+    0.0167,
+    0.0,
+    0.05
+   ],
+   "nonJ": [
+    -0.1667,
+    -0.2667,
+    -0.0833
+   ],
+   "rand": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "lost": {
+   "full": 11,
+   "J": 0,
+   "nonJ": 10,
+   "rand": 0
+  },
+  "gained": {
+   "full": 0,
+   "J": 1,
+   "nonJ": 0,
+   "rand": 0
+  },
+  "lost_full_and_complement": 10,
+  "lost_full_and_workspace": 0,
+  "same_answer_as_no_swap": {
+   "full": 49,
+   "J": 58,
+   "nonJ": 50,
+   "rand": 60
+  },
+  "donor_run_adopts": 8
+ },
+ "qwen_fresh": {
+  "items": 300,
+  "adopt": {
+   "none": 110,
+   "full": 41,
+   "J": 106,
+   "nonJ": 48,
+   "rand": 111
+  },
+  "rate": {
+   "none": [
+    0.3667,
+    0.3133,
+    0.4233
+   ],
+   "full": [
+    0.1367,
+    0.1,
+    0.1767
+   ],
+   "J": [
+    0.3533,
+    0.3,
+    0.4067
+   ],
+   "nonJ": [
+    0.16,
+    0.12,
+    0.2
+   ],
+   "rand": [
+    0.37,
+    0.32,
+    0.4233
+   ]
+  },
+  "change": {
+   "full": [
+    -0.23,
+    -0.28,
+    -0.1833
+   ],
+   "J": [
+    -0.0133,
+    -0.0267,
+    -0.0033
+   ],
+   "nonJ": [
+    -0.2067,
+    -0.2533,
+    -0.16
+   ],
+   "rand": [
+    0.0033,
+    0.0,
+    0.01
+   ]
+  },
+  "lost": {
+   "full": 70,
+   "J": 4,
+   "nonJ": 63,
+   "rand": 0
+  },
+  "gained": {
+   "full": 1,
+   "J": 0,
+   "nonJ": 1,
+   "rand": 1
+  },
+  "lost_full_and_complement": 63,
+  "lost_full_and_workspace": 4,
+  "same_answer_as_no_swap": {
+   "full": 224,
+   "J": 295,
+   "nonJ": 232,
+   "rand": 298
+  },
+  "donor_run_adopts": 35
+ }
+}

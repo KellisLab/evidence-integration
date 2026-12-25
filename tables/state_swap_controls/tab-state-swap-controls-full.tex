@@ -1,0 +1,47 @@
+% Machine-emitted by scripts/law/state_swap_controls_table.py from state_swap_controls.csv; do not edit by hand.
+\begin{table}[!hb]
+\caption{Workspace-decomposition controls on Llama-3.1-8B, layers 19 to 30, the sixty items of Table~\ref{tab:workspace}. \emph{Workspace only} and \emph{complement only} swap the $k$-atom J-lens component $\mathcal{P}_{\ell}$ and its complement at six budgets $k$. \emph{Random subspace} projects the state difference onto a fixed random $k$-dimensional subspace and \emph{random J-lens atoms} onto the span of $k$ atoms of random vocabulary tokens. The rotated arms replace the swapped component's difference by a norm-matched random direction inside (workspace) or orthogonal to (complement) the span of the selected atoms. Count columns partition the answers into the \emph{shown} value, the \emph{truth}, an \emph{other} value, and the \emph{donor} run's value.}
+\label{tab:wscontrolsfull}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{0.95}
+\begin{tabular}{l Y{3.0} Y{1.3} Y{2.0} Y{2.0} Y{2.0} Y{2.0}}
+\toprule
+& & & \multicolumn{4}{c}{Answers, of 60 items} \\
+\cmidrule(lr){4-7}
+Arm & {$k$} & {Adoption} & {shown} & {truth} & {other} & {donor} \\
+\midrule
+no swap &  & 0.467 & 28 & 3 & 29 & 0 \\
+full state &  & 0.000 & 0 & 28 & 30 & 2 \\
+workspace only & 5 & 0.467 & 28 & 3 & 29 & 0 \\
+complement only & 5 & 0.000 & 0 & 27 & 31 & 2 \\
+random subspace & 5 & 0.467 & 28 & 3 & 29 & 0 \\
+random J-lens atoms & 5 & 0.467 & 28 & 3 & 29 & 0 \\
+workspace only & 10 & 0.467 & 28 & 3 & 29 & 0 \\
+complement only & 10 & 0.000 & 0 & 27 & 31 & 2 \\
+random subspace & 10 & 0.467 & 28 & 3 & 29 & 0 \\
+random J-lens atoms & 10 & 0.450 & 27 & 3 & 30 & 0 \\
+workspace only & 25 & 0.450 & 27 & 3 & 30 & 0 \\
+complement only & 25 & 0.000 & 0 & 27 & 32 & 1 \\
+random subspace & 25 & 0.467 & 28 & 3 & 29 & 0 \\
+random J-lens atoms & 25 & 0.450 & 27 & 3 & 30 & 0 \\
+workspace only & 50 & 0.450 & 27 & 3 & 30 & 0 \\
+complement only & 50 & 0.000 & 0 & 28 & 31 & 1 \\
+random subspace & 50 & 0.450 & 27 & 3 & 30 & 0 \\
+random J-lens atoms & 50 & 0.467 & 28 & 3 & 29 & 0 \\
+workspace only & 100 & 0.450 & 27 & 3 & 30 & 0 \\
+complement only & 100 & 0.000 & 0 & 28 & 30 & 2 \\
+random subspace & 100 & 0.450 & 27 & 3 & 30 & 0 \\
+random J-lens atoms & 100 & 0.467 & 28 & 3 & 29 & 0 \\
+workspace only & 200 & 0.450 & 27 & 3 & 30 & 0 \\
+complement only & 200 & 0.000 & 0 & 28 & 31 & 1 \\
+random subspace & 200 & 0.467 & 28 & 3 & 29 & 0 \\
+random J-lens atoms & 200 & 0.450 & 27 & 3 & 30 & 0 \\
+workspace only, rotated & 25 & 0.467 & 28 & 3 & 29 & 0 \\
+complement only, rotated & 25 & 0.350 & 21 & 7 & 32 & 0 \\
+full state, workspace part rotated & 25 & 0.000 & 0 & 27 & 33 & 0 \\
+full state, complement part rotated & 25 & 0.283 & 17 & 5 & 38 & 0 \\
+\bottomrule
+\end{tabular}
+\end{table}

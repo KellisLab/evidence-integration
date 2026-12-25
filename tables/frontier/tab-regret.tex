@@ -1,0 +1,31 @@
+% Machine-emitted by scripts/law/frontier_analysis.py from regret_arithmetic_extended.csv (weighting uniform_window); do not edit by hand.
+\begin{table}[!htbp]
+\caption{Regret of source-only rules and misspecification loss per model, from the
+fitted competence curves of Figure~\ref{fig:competence} on the frontier window, for
+a near-miss source of reliability $r = 0.8$ under a uniform competence
+distribution. \emph{always} and \emph{never} are the regrets of the two
+source-only rules relative to consulting exactly when $r > \frontier(c)$,
+and $\max_c \mathcal{L}(c)$ the largest accuracy the receiver forfeits
+relative to a rational receiver sharing its prior.}
+\label{tab:regret}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{l P{+1.2} P{+1.2} Y{1.2} Y{1.3} Y{1.3} Y{1.3}}
+\toprule
+& \multicolumn{3}{c}{Frontier $\frontier(c)$} & \multicolumn{2}{c}{Regret at $r = 0.8$} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Model & {min} & {max} & {$\frontier > 1$ from $c$} & {always} & {never} & {$\max_c \mathcal{L}(c)$} \\
+\midrule
+Llama-3.1-8B & -0.34 & +1.34 & 0.57 & 0.081 & 0.184 & 0.214 \\
+Llama-3.1-70B & -0.23 & +1.00 & 0.90 & 0.017 & 0.196 & 0.064 \\
+Llama-3.3-70B & -0.33 & +0.99 & {none} & 0.028 & 0.287 & 0.096 \\
+Gemma-4-E4B & -1.33 & +1.33 & 0.66 & 0.031 & 0.297 & 0.094 \\
+Gemma-4-31B & -0.68 & +1.48 & 0.56 & 0.095 & 0.250 & 0.258 \\
+Qwen3-4B & -0.03 & +0.95 & {none} & 0.045 & 0.269 & 0.131 \\
+Qwen3-8B & -0.09 & +1.08 & 0.80 & 0.054 & 0.273 & 0.208 \\
+Qwen3-14B & -0.52 & +0.68 & {none} & 0.000 & 0.353 & 0.000 \\
+Qwen3-32B & -0.99 & +0.95 & {none} & 0.011 & 0.353 & 0.064 \\
+\bottomrule
+\end{tabular}
+\end{table}

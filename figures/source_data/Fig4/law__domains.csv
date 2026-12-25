@@ -1,0 +1,5 @@
+code,label,models
+ac2h,Arithmetic,"[""llama-31-8b-instruct"", ""llama-31-70b-instruct"", ""llama-33-70b-instruct"", ""gemma-4-e4b-it"", ""gemma-4-31b-it"", ""qwen3-4b"", ""qwen3-8b"", ""qwen3-14b"", ""qwen3-32b""]"
+gsm1,Word problems,"[""llama-31-8b-instruct"", ""llama-31-70b-instruct"", ""llama-33-70b-instruct"", ""gemma-4-e4b-it"", ""gemma-4-31b-it"", ""qwen3-4b"", ""qwen3-8b"", ""qwen3-14b"", ""qwen3-32b"", ""ministral-3b"", ""ministral-8b"", ""ministral-14b""]"
+sat1,Propositional constraints,"[""llama-31-8b-instruct"", ""llama-31-70b-instruct"", ""llama-33-70b-instruct"", ""gemma-4-e4b-it"", ""gemma-4-31b-it"", ""qwen3-4b"", ""qwen3-8b"", ""qwen3-14b"", ""qwen3-32b"", ""ministral-3b"", ""ministral-8b"", ""ministral-14b""]"
+phys1,Physics,"[""llama-31-8b-instruct"", ""llama-31-70b-instruct"", ""llama-33-70b-instruct"", ""gemma-4-e4b-it"", ""gemma-4-31b-it"", ""qwen3-4b"", ""qwen3-8b"", ""qwen3-14b"", ""qwen3-32b"", ""ministral-3b"", ""ministral-8b"", ""ministral-14b""]"

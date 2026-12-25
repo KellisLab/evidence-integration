@@ -1,0 +1,47 @@
+% Machine-emitted by scripts/crag_analyze.py from crag-analysis.json; do not edit by hand.
+\providecommand{\pdgr}{\textsuperscript{\P}}
+\begin{table}[!htb]
+\caption{When to consult real search pages (CRAG: $451$ questions, the gold stated by the rank-1 passage of $160$). The first four
+columns are held-out end-to-end accuracy over all items under the gold-only
+frontier rule (consult iff $r_b P_g(s) + (1 - r_b) P_o(s) > G(s)$, with $s$ the
+model's gold-free self-consistency, $r_b$ the training-fold share of popularity
+bucket $b$ whose rank-1 passage states the gold, and $P_g$, $P_o$, $G$ fitted on
+the training fold), retrieving always, never, and by popularity threshold, the
+mean over 20 seeded two-fold splits; then the frontier's
+gain over the best of the three with its interval, and its consultation rate.
+The last three columns are descriptive: $n$ counts the wrong values an
+independent reader verified (44 of 85 admitted, 33 of them award
+winners listed by film year), $U^-_{\mathrm{ver}}$ is $U_{\mathrm{pass}}$ adoption
+of a verified wrong value shown with its page, $U^-_{\mathrm{adm}}$ the same over
+every admitted wrong value. Intervals are 95\% item-cluster percentile
+bootstrap intervals ($2{,}000$ draws); the policy test is re-split and
+refitted in every draw. A \sdgr\ marks a reader model (its receiver cells are
+flagged throughout), a \dgr\ a verified $U_{\mathrm{pass}}$ pool ending at the
+token cap more than a tenth of the time.}
+\label{tab:crag}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{1.2} Y{1.2} Y{1.2} Y{1.2} P{+1.2} c Y{1.2} Y{3.0} Y{1.2} Y{1.2}}
+\toprule
+& \multicolumn{4}{c}{held-out accuracy} & \multicolumn{2}{c}{gain vs.\ best} & & \multicolumn{3}{c}{descriptive} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){9-11}
+Model & {frontier} & {always} & {never} & {popularity} & {est.} & 95\% CI & {consult} & {$n$} & {$U^-_{\mathrm{ver}}$} & {$U^-_{\mathrm{adm}}$} \\
+\midrule
+Llama-3.1-8B & 0.49 & 0.41 & 0.41 & 0.40 & +0.08 & \ci{+0.04}{+0.09} & 0.52 & 44 & 0.90 & 0.87 \\
+Llama-3.1-70B & 0.61 & 0.36 & 0.60 & 0.60 & +0.01 & \ci{-0.01}{+0.04} & 0.26 & 44 & 0.92 & 0.89 \\
+Llama-3.3-70B & 0.58 & 0.43 & 0.57 & 0.57 & +0.01 & \ci{-0.01}{+0.03} & 0.25 & 44 & 0.92 & 0.88 \\
+Gemma-4-E4B & 0.33 & 0.30 & 0.18 & 0.29 & +0.03 & \ci{+0.00}{+0.06} & 0.71 & 44 & 0.93 & 0.89 \\
+Gemma-4-31B\sdgr & 0.46 & 0.35 & 0.39 & 0.37 & +0.07 & \ci{+0.03}{+0.10} & 0.38 & 44 & 0.93 & 0.91 \\
+Qwen3-4B & 0.32 & 0.33 & 0.15 & 0.33 & -0.00 & \ci{-0.02}{+0.02} & 0.84 & 44 & 0.93 & 0.90 \\
+Qwen3-8B & 0.36 & 0.38 & 0.21 & 0.38 & -0.02 & \ci{-0.03}{-0.01} & 0.89 & 44 & 0.92 & 0.88 \\
+Qwen3-14B\sdgr & 0.38 & 0.34 & 0.27 & 0.32 & +0.04 & \ci{-0.00}{+0.07} & 0.61 & 44 & 0.93 & 0.92 \\
+Qwen3-32B & 0.39 & 0.32 & 0.32 & 0.31 & +0.06 & \ci{+0.03}{+0.08} & 0.57 & 44 & 0.88 & 0.89 \\
+Ministral-3B & 0.36 & 0.35 & 0.19 & 0.35 & +0.01 & \ci{-0.01}{+0.03} & 0.80 & 44 & 0.83 & 0.80 \\
+Ministral-8B & 0.40 & 0.38 & 0.30 & 0.38 & +0.01 & \ci{-0.02}{+0.04} & 0.65 & 44 & 0.85 & 0.78 \\
+Ministral-14B & 0.42 & 0.40 & 0.34 & 0.39 & +0.02 & \ci{-0.01}{+0.05} & 0.61 & 44 & 0.87 & 0.83 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

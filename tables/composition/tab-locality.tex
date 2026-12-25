@@ -1,0 +1,33 @@
+% Machine-emitted by scripts/law/compose_analyze.py from locality.csv; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Locality of the evidence tilt on the arithmetic instrument, per model and channel, first 300
+frontier items. $1+a$ is the within-item slope of $M_e(v)$ on
+$S(v)$. After the prior term is removed, the residual potential splits
+into the tilt on the truth $\tau_t$, the tilt on the candidate $\tau_v$, and
+the value-specific \emph{leak} onto an alternative $y \notin \{v, t\}$, medians
+in nats with the leak's absolute median and 90th percentile. \emph{share} is
+the fraction of total tilt mass on the candidate.}
+\label{tab:locality}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{3.0} P{+1.2} P{+2.1} P{+2.1} Y{1.2} Y{1.2} Y{1.2} P{+1.2} P{+2.1} P{+2.1} Y{1.2} Y{1.2} Y{1.2}}
+\toprule
+& & \multicolumn{6}{c}{user sentence u1} & \multicolumn{6}{c}{tool observation t0} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}
+Model & {items} & {$1+a$} & {$\tau_v$} & {$\tau_t$} & {leak med} & {leak p90} & {share} & {$1+a$} & {$\tau_v$} & {$\tau_t$} & {leak med} & {leak p90} & {share} \\
+\midrule
+Llama-3.1-8B & 300 & +0.57 & +12.1 & +2.7 & 1.82 & 5.73 & 0.40 & +0.26 & +17.0 & +2.2 & 2.20 & 6.27 & 0.46 \\
+Llama-3.1-70B & 300 & +0.54 & +7.3 & +1.1 & 0.97 & 2.83 & 0.45 & +0.40 & +15.9 & +0.0 & 1.39 & 4.10 & 0.56 \\
+Llama-3.3-70B & 300 & +0.66 & +14.5 & +1.3 & 1.97 & 6.14 & 0.43 & +0.40 & +24.4 & -0.3 & 2.65 & 8.10 & 0.50 \\
+Gemma-4-E4B & 300 & +0.50 & +8.3 & +0.4 & 0.87 & 3.86 & 0.44 & +0.06 & +17.9 & +0.8 & 2.85 & 7.66 & 0.44 \\
+Gemma-4-31B & 300 & +0.49 & +9.1 & +3.5 & 1.90 & 6.65 & 0.31 & +0.26 & +21.5 & +6.3 & 3.01 & 9.52 & 0.41 \\
+Qwen3-4B & 300 & +0.39 & +27.1 & +1.6 & 2.95 & 9.31 & 0.48 & +0.07 & +35.2 & +0.3 & 2.84 & 8.71 & 0.58 \\
+Qwen3-8B & 300 & +0.26 & +25.0 & +1.0 & 2.77 & 8.48 & 0.48 & +0.13 & +35.5 & +0.4 & 2.35 & 8.73 & 0.60 \\
+Qwen3-14B & 300 & +0.26 & +25.4 & +2.5 & 2.26 & 7.70 & 0.51 & +0.09 & +32.5 & +1.7 & 2.40 & 7.49 & 0.59 \\
+Qwen3-32B & 300 & +0.14 & +10.8 & +2.4 & 1.17 & 4.00 & 0.45 & +0.04 & +20.0 & +1.2 & 1.29 & 4.47 & 0.59 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

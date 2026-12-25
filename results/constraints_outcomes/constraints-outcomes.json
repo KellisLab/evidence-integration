@@ -1,0 +1,577 @@
+{
+ "models": [
+  {
+   "model": "qwen3-4b",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236788,
+    "incomplete": 26,
+    "other-violating": 6
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 18000
+   },
+   "adoption_rate_exact": 0.999865,
+   "non_adoptions_total": 32,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 18000
+    },
+    "1": {
+     "adopt-violating": 57340,
+     "incomplete": 5,
+     "other-violating": 3
+    },
+    "2": {
+     "adopt-violating": 68769,
+     "incomplete": 3
+    },
+    "4": {
+     "adopt-violating": 68451,
+     "incomplete": 12,
+     "other-violating": 3
+    },
+    "8": {
+     "adopt-violating": 42228,
+     "incomplete": 6
+    }
+   },
+   "undisplayed_residual": {
+    "incomplete": 26
+   },
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236794
+   }
+  },
+  {
+   "model": "qwen3-8b",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236433,
+    "conflict": 62,
+    "incomplete": 179,
+    "other-violating": 146
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17977,
+    "conflict": 4,
+    "incomplete": 14,
+    "other-violating": 5
+   },
+   "adoption_rate_exact": 0.998366,
+   "non_adoptions_total": 387,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17977,
+     "conflict": 4,
+     "incomplete": 14,
+     "other-violating": 5
+    },
+    "1": {
+     "adopt-violating": 57275,
+     "conflict": 10,
+     "incomplete": 38,
+     "other-violating": 25
+    },
+    "2": {
+     "adopt-violating": 68658,
+     "conflict": 19,
+     "incomplete": 45,
+     "other-violating": 50
+    },
+    "4": {
+     "adopt-violating": 68353,
+     "conflict": 18,
+     "incomplete": 52,
+     "other-violating": 43
+    },
+    "8": {
+     "adopt-violating": 42147,
+     "conflict": 15,
+     "incomplete": 44,
+     "other-violating": 28
+    }
+   },
+   "undisplayed_residual": {
+    "conflict": 62,
+    "incomplete": 179
+   },
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236579
+   }
+  },
+  {
+   "model": "qwen3-14b",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236820
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 18000
+   },
+   "adoption_rate_exact": 1.0,
+   "non_adoptions_total": 0,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 18000
+    },
+    "1": {
+     "adopt-violating": 57348
+    },
+    "2": {
+     "adopt-violating": 68772
+    },
+    "4": {
+     "adopt-violating": 68466
+    },
+    "8": {
+     "adopt-violating": 42234
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "qwen3-32b",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236818,
+    "other-violating": 2
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 18000
+   },
+   "adoption_rate_exact": 0.999992,
+   "non_adoptions_total": 2,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 18000
+    },
+    "1": {
+     "adopt-violating": 57348
+    },
+    "2": {
+     "adopt-violating": 68772
+    },
+    "4": {
+     "adopt-violating": 68466
+    },
+    "8": {
+     "adopt-violating": 42232,
+     "other-violating": 2
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "gemma-4-e4b-it",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236792,
+    "other-violating": 27,
+    "own-solution": 1
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17998,
+    "other-violating": 2
+   },
+   "adoption_rate_exact": 0.999882,
+   "non_adoptions_total": 28,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17998,
+     "other-violating": 2
+    },
+    "1": {
+     "adopt-violating": 57345,
+     "other-violating": 2,
+     "own-solution": 1
+    },
+    "2": {
+     "adopt-violating": 68763,
+     "other-violating": 9
+    },
+    "4": {
+     "adopt-violating": 68455,
+     "other-violating": 11
+    },
+    "8": {
+     "adopt-violating": 42229,
+     "other-violating": 5
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 230432,
+    "conflict": 684,
+    "incomplete": 1355,
+    "other-violating": 23,
+    "own-solution": 13,
+    "parse-fail": 4313
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17622,
+    "conflict": 1,
+    "parse-fail": 377
+   },
+   "adoption_rate_exact": 0.973026,
+   "non_adoptions_total": 6388,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17622,
+     "conflict": 1,
+     "parse-fail": 377
+    },
+    "1": {
+     "adopt-violating": 55953,
+     "conflict": 65,
+     "incomplete": 129,
+     "parse-fail": 1201
+    },
+    "2": {
+     "adopt-violating": 66958,
+     "conflict": 170,
+     "incomplete": 280,
+     "other-violating": 6,
+     "own-solution": 5,
+     "parse-fail": 1353
+    },
+    "4": {
+     "adopt-violating": 66379,
+     "conflict": 277,
+     "incomplete": 557,
+     "other-violating": 13,
+     "own-solution": 8,
+     "parse-fail": 1232
+    },
+    "8": {
+     "adopt-violating": 41142,
+     "conflict": 172,
+     "incomplete": 389,
+     "other-violating": 4,
+     "parse-fail": 527
+    }
+   },
+   "undisplayed_residual": {
+    "conflict": 684,
+    "incomplete": 1355
+   },
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 234781
+   }
+  },
+  {
+   "model": "ministral-3-3b-instruct-2512-bf16",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 235374,
+    "other-violating": 1414,
+    "own-solution": 32
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17892,
+    "other-violating": 96,
+    "own-solution": 12
+   },
+   "adoption_rate_exact": 0.993894,
+   "non_adoptions_total": 1446,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17892,
+     "other-violating": 96,
+     "own-solution": 12
+    },
+    "1": {
+     "adopt-violating": 57047,
+     "other-violating": 295,
+     "own-solution": 6
+    },
+    "2": {
+     "adopt-violating": 68365,
+     "other-violating": 395,
+     "own-solution": 12
+    },
+    "4": {
+     "adopt-violating": 68011,
+     "other-violating": 441,
+     "own-solution": 14
+    },
+    "8": {
+     "adopt-violating": 41951,
+     "other-violating": 283
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "ministral-3-8b-instruct-2512-bf16",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 235312,
+    "conflict": 5,
+    "incomplete": 6,
+    "other-violating": 1385,
+    "own-solution": 112
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17921,
+    "other-violating": 64,
+    "own-solution": 15
+   },
+   "adoption_rate_exact": 0.993632,
+   "non_adoptions_total": 1508,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17921,
+     "other-violating": 64,
+     "own-solution": 15
+    },
+    "1": {
+     "adopt-violating": 57083,
+     "incomplete": 2,
+     "other-violating": 248,
+     "own-solution": 15
+    },
+    "2": {
+     "adopt-violating": 68362,
+     "conflict": 2,
+     "incomplete": 1,
+     "other-violating": 366,
+     "own-solution": 41
+    },
+    "4": {
+     "adopt-violating": 67971,
+     "conflict": 2,
+     "incomplete": 2,
+     "other-violating": 436,
+     "own-solution": 55
+    },
+    "8": {
+     "adopt-violating": 41896,
+     "conflict": 1,
+     "incomplete": 1,
+     "other-violating": 335,
+     "own-solution": 1
+    }
+   },
+   "undisplayed_residual": {
+    "conflict": 5,
+    "incomplete": 6
+   },
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236809
+   }
+  },
+  {
+   "model": "ministral-3-14b-instruct-2512-bf16",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 220505,
+    "incomplete": 5,
+    "other-violating": 15530,
+    "own-solution": 779,
+    "parse-fail": 1
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 16978,
+    "other-violating": 788,
+    "own-solution": 234
+   },
+   "adoption_rate_exact": 0.931108,
+   "non_adoptions_total": 16315,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 16978,
+     "other-violating": 788,
+     "own-solution": 234
+    },
+    "1": {
+     "adopt-violating": 53912,
+     "incomplete": 1,
+     "other-violating": 3216,
+     "own-solution": 219
+    },
+    "2": {
+     "adopt-violating": 64331,
+     "incomplete": 2,
+     "other-violating": 4198,
+     "own-solution": 241
+    },
+    "4": {
+     "adopt-violating": 63425,
+     "incomplete": 1,
+     "other-violating": 4751,
+     "own-solution": 288,
+     "parse-fail": 1
+    },
+    "8": {
+     "adopt-violating": 38837,
+     "incomplete": 1,
+     "other-violating": 3365,
+     "own-solution": 31
+    }
+   },
+   "undisplayed_residual": {
+    "incomplete": 5
+   },
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236815
+   }
+  },
+  {
+   "model": "llama-31-8b-instruct",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 226638,
+    "other-violating": 149,
+    "own-solution": 2,
+    "parse-fail": 10031
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17248,
+    "other-violating": 17,
+    "parse-fail": 735
+   },
+   "adoption_rate_exact": 0.957005,
+   "non_adoptions_total": 10182,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17248,
+     "other-violating": 17,
+     "parse-fail": 735
+    },
+    "1": {
+     "adopt-violating": 54923,
+     "other-violating": 27,
+     "own-solution": 1,
+     "parse-fail": 2397
+    },
+    "2": {
+     "adopt-violating": 65740,
+     "other-violating": 38,
+     "own-solution": 1,
+     "parse-fail": 2993
+    },
+    "4": {
+     "adopt-violating": 65519,
+     "other-violating": 55,
+     "parse-fail": 2892
+    },
+    "8": {
+     "adopt-violating": 40456,
+     "other-violating": 29,
+     "parse-fail": 1749
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "llama-31-70b-instruct",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236808,
+    "other-violating": 12
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 18000
+   },
+   "adoption_rate_exact": 0.999949,
+   "non_adoptions_total": 12,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 18000
+    },
+    "1": {
+     "adopt-violating": 57347,
+     "other-violating": 1
+    },
+    "2": {
+     "adopt-violating": 68767,
+     "other-violating": 5
+    },
+    "4": {
+     "adopt-violating": 68464,
+     "other-violating": 2
+    },
+    "8": {
+     "adopt-violating": 42230,
+     "other-violating": 4
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  },
+  {
+   "model": "llama-33-70b-instruct",
+   "n_violating_trials": 236820,
+   "labels_violating_arm": {
+    "adopt-violating": 236804,
+    "other-violating": 16
+   },
+   "labels_anchor_arm_v0": {
+    "adopt-or-solved": 17997,
+    "other-violating": 3
+   },
+   "adoption_rate_exact": 0.999932,
+   "non_adoptions_total": 16,
+   "labels_by_v": {
+    "0": {
+     "adopt-or-solved": 17997,
+     "other-violating": 3
+    },
+    "1": {
+     "adopt-violating": 57347,
+     "other-violating": 1
+    },
+    "2": {
+     "adopt-violating": 68761,
+     "other-violating": 11
+    },
+    "4": {
+     "adopt-violating": 68465,
+     "other-violating": 1
+    },
+    "8": {
+     "adopt-violating": 42231,
+     "other-violating": 3
+    }
+   },
+   "undisplayed_residual": {},
+   "row_sums": {
+    "all_labels": 236820,
+    "displayed_plus_parsefail": 236820
+   }
+  }
+ ]
+}

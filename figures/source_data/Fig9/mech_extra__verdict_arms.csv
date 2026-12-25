@@ -1,0 +1,6 @@
+key,n,adopt,pre_correct,pre_incorrect,pre_unparsed,post_correct
+none,300,120,299,1,0,123
+full,300,2,299,1,0,2
+workspace,300,111,299,1,0,114
+complement,300,2,299,1,0,2
+random,300,120,299,1,0,122

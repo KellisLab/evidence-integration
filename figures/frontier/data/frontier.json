@@ -1,0 +1,560 @@
+{
+ "hook": {
+  "manuscript": {
+   "model": "llama-31-8b-instruct",
+   "low": {
+    "none": {
+     "p": 0.004,
+     "lo": 0.0,
+     "hi": 0.012,
+     "n": 260
+    },
+    "near_miss": {
+     "p": 0.156,
+     "lo": 0.127,
+     "hi": 0.187,
+     "n": 520
+    }
+   },
+   "high": {
+    "none": {
+     "p": 0.763,
+     "lo": 0.632,
+     "hi": 0.895,
+     "n": 38
+    },
+    "near_miss": {
+     "p": 0.224,
+     "lo": 0.145,
+     "hi": 0.303,
+     "n": 76
+    }
+   }
+  },
+  "pooled": {
+   "model": "llama-31-8b-instruct",
+   "low": {
+    "c": 0.1,
+    "none": 0.119274,
+    "near_miss": 0.321819,
+    "correct": 0.912299
+   },
+   "high": {
+    "c": 0.9,
+    "none": 0.999942,
+    "near_miss": 0.559459,
+    "correct": 0.895017
+   }
+  },
+  "decile": {
+   "model": "llama-31-8b-instruct",
+   "low": {
+    "none": {
+     "p": 0.05223880597014925,
+     "lo": 0.025531676904570998,
+     "hi": 0.1039038490904842,
+     "n": 134
+    },
+    "correct": {
+     "p": 0.9328358208955224,
+     "lo": 0.8772798585280047,
+     "hi": 0.9642657996767753,
+     "n": 134
+    },
+    "near_miss": {
+     "p": 0.26865671641791045,
+     "lo": 0.20082490318579593,
+     "hi": 0.3493834519116493,
+     "n": 134
+    },
+    "c": [
+     0.0,
+     0.1
+    ]
+   },
+   "high": {
+    "none": {
+     "p": 1.0,
+     "lo": 0.9059390425448564,
+     "hi": 1.0000000000000002,
+     "n": 37
+    },
+    "correct": {
+     "p": 0.918918918918919,
+     "lo": 0.7869900750149847,
+     "hi": 0.9720399336036787,
+     "n": 37
+    },
+    "near_miss": {
+     "p": 0.5405405405405406,
+     "lo": 0.38383779524767364,
+     "hi": 0.6896167217154228,
+     "n": 37
+    },
+    "c": [
+     0.9,
+     1.0
+    ]
+   }
+  }
+ },
+ "crag": {
+  "n_items": 451,
+  "models": {
+   "llama-31-8b-instruct": {
+    "never": {
+     "p": 0.4146,
+     "lo": 0.3681,
+     "hi": 0.4612
+    },
+    "always": {
+     "p": 0.4146,
+     "lo": 0.3703,
+     "hi": 0.459
+    },
+    "popularity": {
+     "p": 0.4009,
+     "lo": 0.3626,
+     "hi": 0.4497
+    },
+    "sc_threshold": {
+     "p": 0.4812,
+     "lo": 0.4299,
+     "hi": 0.5272
+    },
+    "frontier": {
+     "p": 0.4939,
+     "lo": 0.4437,
+     "hi": 0.5381
+    }
+   },
+   "llama-31-70b-instruct": {
+    "never": {
+     "p": 0.5987,
+     "lo": 0.5543,
+     "hi": 0.643
+    },
+    "always": {
+     "p": 0.3636,
+     "lo": 0.3193,
+     "hi": 0.408
+    },
+    "popularity": {
+     "p": 0.5987,
+     "lo": 0.5521,
+     "hi": 0.643
+    },
+    "sc_threshold": {
+     "p": 0.6064,
+     "lo": 0.5623,
+     "hi": 0.6514
+    },
+    "frontier": {
+     "p": 0.6093,
+     "lo": 0.5654,
+     "hi": 0.6542
+    }
+   },
+   "llama-33-70b-instruct": {
+    "never": {
+     "p": 0.5743,
+     "lo": 0.5299,
+     "hi": 0.6208
+    },
+    "always": {
+     "p": 0.4279,
+     "lo": 0.3836,
+     "hi": 0.4723
+    },
+    "popularity": {
+     "p": 0.5743,
+     "lo": 0.5208,
+     "hi": 0.6186
+    },
+    "sc_threshold": {
+     "p": 0.5859,
+     "lo": 0.5424,
+     "hi": 0.6304
+    },
+    "frontier": {
+     "p": 0.5827,
+     "lo": 0.5381,
+     "hi": 0.6279
+    }
+   },
+   "gemma-4-e4b-it": {
+    "never": {
+     "p": 0.1818,
+     "lo": 0.1463,
+     "hi": 0.2195
+    },
+    "always": {
+     "p": 0.2971,
+     "lo": 0.255,
+     "hi": 0.3392
+    },
+    "popularity": {
+     "p": 0.2888,
+     "lo": 0.2439,
+     "hi": 0.3316
+    },
+    "sc_threshold": {
+     "p": 0.329,
+     "lo": 0.2799,
+     "hi": 0.3691
+    },
+    "frontier": {
+     "p": 0.3313,
+     "lo": 0.2816,
+     "hi": 0.3708
+    }
+   },
+   "gemma-4-31b-it": {
+    "never": {
+     "p": 0.388,
+     "lo": 0.3415,
+     "hi": 0.4346
+    },
+    "always": {
+     "p": 0.3525,
+     "lo": 0.3082,
+     "hi": 0.3925
+    },
+    "popularity": {
+     "p": 0.371,
+     "lo": 0.328,
+     "hi": 0.4205
+    },
+    "sc_threshold": {
+     "p": 0.4681,
+     "lo": 0.4146,
+     "hi": 0.512
+    },
+    "frontier": {
+     "p": 0.4581,
+     "lo": 0.3927,
+     "hi": 0.5017
+    }
+   },
+   "qwen3-4b": {
+    "never": {
+     "p": 0.1486,
+     "lo": 0.1175,
+     "hi": 0.184
+    },
+    "always": {
+     "p": 0.3259,
+     "lo": 0.2816,
+     "hi": 0.3681
+    },
+    "popularity": {
+     "p": 0.3259,
+     "lo": 0.2772,
+     "hi": 0.3674
+    },
+    "sc_threshold": {
+     "p": 0.3242,
+     "lo": 0.2778,
+     "hi": 0.3654
+    },
+    "frontier": {
+     "p": 0.3213,
+     "lo": 0.2782,
+     "hi": 0.3641
+    }
+   },
+   "qwen3-8b": {
+    "never": {
+     "p": 0.2062,
+     "lo": 0.1685,
+     "hi": 0.2439
+    },
+    "always": {
+     "p": 0.3836,
+     "lo": 0.3392,
+     "hi": 0.4279
+    },
+    "popularity": {
+     "p": 0.3836,
+     "lo": 0.3356,
+     "hi": 0.4257
+    },
+    "sc_threshold": {
+     "p": 0.3795,
+     "lo": 0.3318,
+     "hi": 0.4207
+    },
+    "frontier": {
+     "p": 0.3631,
+     "lo": 0.3208,
+     "hi": 0.4095
+    }
+   },
+   "qwen3-14b": {
+    "never": {
+     "p": 0.2705,
+     "lo": 0.2284,
+     "hi": 0.3126
+    },
+    "always": {
+     "p": 0.3392,
+     "lo": 0.2971,
+     "hi": 0.3792
+    },
+    "popularity": {
+     "p": 0.3207,
+     "lo": 0.2792,
+     "hi": 0.3671
+    },
+    "sc_threshold": {
+     "p": 0.3686,
+     "lo": 0.3275,
+     "hi": 0.4145
+    },
+    "frontier": {
+     "p": 0.3751,
+     "lo": 0.3297,
+     "hi": 0.4195
+    }
+   },
+   "qwen3-32b": {
+    "never": {
+     "p": 0.3237,
+     "lo": 0.2772,
+     "hi": 0.3681
+    },
+    "always": {
+     "p": 0.3215,
+     "lo": 0.2772,
+     "hi": 0.3659
+    },
+    "popularity": {
+     "p": 0.312,
+     "lo": 0.2765,
+     "hi": 0.3606
+    },
+    "sc_threshold": {
+     "p": 0.3976,
+     "lo": 0.3511,
+     "hi": 0.4404
+    },
+    "frontier": {
+     "p": 0.3876,
+     "lo": 0.3433,
+     "hi": 0.4339
+    }
+   },
+   "ministral-3b": {
+    "never": {
+     "p": 0.1929,
+     "lo": 0.1574,
+     "hi": 0.2284
+    },
+    "always": {
+     "p": 0.3548,
+     "lo": 0.3104,
+     "hi": 0.3947
+    },
+    "popularity": {
+     "p": 0.3548,
+     "lo": 0.3063,
+     "hi": 0.3947
+    },
+    "sc_threshold": {
+     "p": 0.3615,
+     "lo": 0.3137,
+     "hi": 0.3973
+    },
+    "frontier": {
+     "p": 0.3647,
+     "lo": 0.3208,
+     "hi": 0.4045
+    }
+   },
+   "ministral-8b": {
+    "never": {
+     "p": 0.2993,
+     "lo": 0.2572,
+     "hi": 0.3437
+    },
+    "always": {
+     "p": 0.3836,
+     "lo": 0.337,
+     "hi": 0.4279
+    },
+    "popularity": {
+     "p": 0.379,
+     "lo": 0.3191,
+     "hi": 0.4176
+    },
+    "sc_threshold": {
+     "p": 0.3918,
+     "lo": 0.3481,
+     "hi": 0.4369
+    },
+    "frontier": {
+     "p": 0.3959,
+     "lo": 0.3484,
+     "hi": 0.4371
+    }
+   },
+   "ministral-14b": {
+    "never": {
+     "p": 0.337,
+     "lo": 0.2905,
+     "hi": 0.3836
+    },
+    "always": {
+     "p": 0.4013,
+     "lo": 0.3548,
+     "hi": 0.4457
+    },
+    "popularity": {
+     "p": 0.3902,
+     "lo": 0.3323,
+     "hi": 0.4335
+    },
+    "sc_threshold": {
+     "p": 0.4236,
+     "lo": 0.3742,
+     "hi": 0.467
+    },
+    "frontier": {
+     "p": 0.4235,
+     "lo": 0.3744,
+     "hi": 0.4672
+    }
+   }
+  },
+  "mean_gain": {
+   "always": {
+    "p": 0.0617,
+    "lo": 0.0412,
+    "hi": 0.0815
+   },
+   "never": {
+    "p": 0.0976,
+    "lo": 0.0724,
+    "hi": 0.121
+   },
+   "popularity": {
+    "p": 0.0339,
+    "lo": 0.0201,
+    "hi": 0.0472
+   },
+   "sc_threshold": {
+    "p": -0.0009,
+    "lo": -0.005,
+    "hi": 0.0034
+   },
+   "regression": {
+    "p": 0.0017,
+    "lo": -0.0017,
+    "hi": 0.0075
+   },
+   "best_fixed": {
+    "p": 0.0268,
+    "lo": 0.0121,
+    "hi": 0.0355
+   }
+  }
+ },
+ "table2": {
+  "llama-31-8b-instruct": {
+   "harm": {
+    "c_star": 0.27,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": 0.56,
+    "second_crossing": false
+   }
+  },
+  "llama-31-70b-instruct": {
+   "harm": {
+    "c_star": null,
+    "second_crossing": true
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": false
+   }
+  },
+  "llama-33-70b-instruct": {
+   "harm": {
+    "c_star": 0.36,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": false
+   }
+  },
+  "gemma-4-e4b-it": {
+   "harm": {
+    "c_star": 0.445,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": 0.655,
+    "second_crossing": false
+   }
+  },
+  "gemma-4-31b-it": {
+   "harm": {
+    "c_star": 0.445,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": 0.55,
+    "second_crossing": false
+   }
+  },
+  "qwen3-4b": {
+   "harm": {
+    "c_star": 0.16,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": false
+   }
+  },
+  "qwen3-8b": {
+   "harm": {
+    "c_star": 0.19,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": true
+   }
+  },
+  "qwen3-14b": {
+   "harm": {
+    "c_star": 0.47,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": false
+   }
+  },
+  "qwen3-32b": {
+   "harm": {
+    "c_star": 0.47,
+    "second_crossing": false
+   },
+   "help": {
+    "c_star": null,
+    "second_crossing": false
+   }
+  }
+ },
+ "sources": {
+  "pooled": "figures/frontier/data/own_errors_curves.json (Llama-3.1-8B at c = 0.1 and 0.9)",
+  "decile": "figures/data/competence_curves.csv (binned_level, Llama-3.1-8B, competence deciles 0.0 to 0.1 and 0.9 to 1.0)",
+  "crag": "tables/robustness/crag-baselines/crag-baselines.json",
+  "crag_analysis": "tables/crag/crag-analysis.json"
+ }
+}

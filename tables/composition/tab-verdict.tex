@@ -1,0 +1,29 @@
+% Machine-emitted by scripts/law/compose_analyze.py from verdict.csv; do not edit by hand.
+\begin{table}[!htbp]
+\caption{Verdict-slot evidence on the arithmetic instrument, per model. The problem and a proposed answer are scored under the terse judge specification as $V=\log P(\text{Verdict: correct})-\log P(\text{Verdict: incorrect})$, read teacher-forced. AUC separates the truth from the seven wrong rungs, pooled over items with an item-bootstrap interval and within item. $\bar V$ is the mean log-odds on the truth, the keeping rungs, and the breaking rungs. $\rho$ is the coefficient on $V(v)$ in the within-item regression of the
+single-message shift on $V(v)$ and $S(v)$, per channel (\emph{u1} user sentence, \emph{t0} tool observation), with
+item-clustered SE.}
+\label{tab:verdict}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{adjustbox}{max width=\textwidth}
+\begin{tabular}{l Y{3.0} Y{1.3} c Y{1.3} P{+2.1} P{+2.1} P{+2.1} P{+1.3} Y{1.3} P{+1.3} Y{1.3}}
+\toprule
+& & \multicolumn{3}{c}{AUC of $V$} & \multicolumn{3}{c}{$\bar V$} & \multicolumn{2}{c}{$\rho$, u1} & \multicolumn{2}{c}{$\rho$, t0} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}
+Model & {items} & {pooled} & 95\% CI & {within} & {truth} & {keep} & {break} & {$\rho$} & {SE} & {$\rho$} & {SE} \\
+\midrule
+Llama-3.1-8B & 300 & 0.593 & \ci{0.567}{0.624} & 0.619 & +0.6 & +0.2 & -0.0 & +0.367 & 0.063 & +0.495 & 0.062 \\
+Llama-3.1-70B & 300 & 0.928 & \ci{0.917}{0.939} & 0.953 & +2.4 & -1.3 & -4.3 & +0.315 & 0.025 & -0.016 & 0.034 \\
+Llama-3.3-70B & 300 & 0.881 & \ci{0.863}{0.895} & 0.906 & +5.5 & -1.5 & -5.1 & +0.265 & 0.027 & +0.083 & 0.027 \\
+Gemma-4-E4B & 300 & 0.590 & \ci{0.572}{0.613} & 0.649 & +2.8 & +2.6 & +1.9 & +0.310 & 0.038 & +0.165 & 0.036 \\
+Gemma-4-31B & 300 & 0.740 & \ci{0.717}{0.761} & 0.765 & -9.4 & -13.1 & -18.5 & +0.273 & 0.027 & +0.273 & 0.018 \\
+Qwen3-4B & 300 & 0.565 & \ci{0.539}{0.591} & 0.586 & -10.7 & -11.8 & -12.1 & +0.573 & 0.050 & +0.136 & 0.024 \\
+Qwen3-8B & 300 & 0.558 & \ci{0.528}{0.579} & 0.554 & -5.9 & -6.4 & -7.5 & +0.425 & 0.043 & +0.226 & 0.029 \\
+Qwen3-14B & 300 & 0.726 & \ci{0.705}{0.749} & 0.782 & -9.7 & -13.2 & -15.7 & +0.352 & 0.034 & +0.295 & 0.023 \\
+Qwen3-32B & 300 & 0.917 & \ci{0.900}{0.930} & 0.939 & +0.7 & -5.0 & -7.0 & +0.233 & 0.029 & +0.082 & 0.033 \\
+\bottomrule
+\end{tabular}
+\end{adjustbox}
+\end{table}

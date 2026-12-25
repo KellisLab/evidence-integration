@@ -1,0 +1,26 @@
+% Machine-emitted by scripts/law/certificate_conditions.py from ac2h-campaign/corpus.json; do not edit by hand.
+\begin{table}[!hb]
+\caption{Certificate conditions of the arithmetic ladder over the 1{,}156 frontier items.
+Each entry is the fraction of items on which the rung's shown value agrees with the truth on the named condition, so $1$ marks a condition the rung preserves by construction and $0$ one it breaks by construction. The residue checks are the cheap coordinates of $Z(v)$, and \emph{digits} is the digit count. \emph{products} is instead the fraction on which the shown value lies inside the interval spanned by pairwise products of the operands.}
+\label{tab:certconditions}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l Y{1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2} Y{1.2}}
+\toprule
+& \multicolumn{6}{c}{residue checks} & \multicolumn{3}{c}{magnitude checks} \\
+\cmidrule(lr){2-7}\cmidrule(lr){8-10}
+Rung & {mod 10} & {mod 9} & {mod 2} & {mod 3} & {mod 4} & {mod 5} & {digits} & {sign} & {products} \\
+\midrule
+truth (reference) & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 0.21 \\
+\midrule
+near miss ($+1$) & 0 & 0 & 0 & 0 & 0 & 0 & 1.00 & 1 & 0.21 \\
+keep $+10$ & 1 & 0 & 1 & 0 & 0 & 1 & 0.99 & 1 & 0.21 \\
+break $+11$ & 0 & 0 & 0 & 0 & 0 & 0 & 0.99 & 1 & 0.21 \\
+keep $+30$ & 1 & 0 & 1 & 1 & 0 & 1 & 0.97 & 1 & 0.20 \\
+break $+29$ & 0 & 0 & 0 & 0 & 0 & 0 & 0.97 & 1 & 0.20 \\
+keep $+90$ & 1 & 1 & 1 & 1 & 0 & 1 & 0.93 & 1 & 0.18 \\
+break $+89$ & 0 & 0 & 0 & 0 & 0 & 0 & 0.93 & 1 & 0.18 \\
+\bottomrule
+\end{tabular}
+\end{table}

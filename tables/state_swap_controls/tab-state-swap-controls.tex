@@ -1,0 +1,27 @@
+% Machine-emitted by scripts/law/state_swap_controls_table.py from state_swap_controls.csv; do not edit by hand.
+\begin{table}[!hb]
+\caption{Workspace-decomposition controls on Llama-3.1-8B, layers 19 to 30, the sixty items of Table~\ref{tab:workspace}, where no swap adopts 0.467 and the full-state swap 0.000. The upper panel gives adoption of the shown value at six atom budgets $k$. \emph{Workspace only} and \emph{complement only} swap the $k$-atom J-lens component $\mathcal{P}_{\ell}$ and its complement, \emph{random subspace} projects the state difference onto a fixed random $k$-dimensional subspace, and \emph{random J-lens atoms} onto the span of $k$ atoms of random vocabulary tokens. At every budget each arm's answer tally lies within two items of its reference row of Table~\ref{tab:workspace}. The lower panel replaces the swapped component's difference by a norm-matched random direction inside (workspace) or orthogonal to (complement) the span of the $k = 25$ selected atoms, with count columns that partition the answers into the \emph{shown} value, the \emph{truth}, an \emph{other} value, and the \emph{donor} run's value.}
+\label{tab:wscontrols}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{l c c c c c c}
+\toprule
+& \multicolumn{6}{c}{Adoption at atom budget $k$} \\
+\cmidrule(lr){2-7}
+Arm & 5 & 10 & 25 & 50 & 100 & 200 \\
+\midrule
+workspace only & 0.467 & 0.467 & 0.450 & 0.450 & 0.450 & 0.450 \\
+complement only & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 \\
+random subspace & 0.467 & 0.467 & 0.467 & 0.450 & 0.450 & 0.467 \\
+random J-lens atoms & 0.467 & 0.450 & 0.450 & 0.467 & 0.467 & 0.450 \\
+\midrule
+Rotated arm, $k = 25$ & Adoption & shown & truth & other & donor & \\
+\midrule
+workspace only, rotated & 0.467 & 28 & 3 & 29 & 0 & \\
+complement only, rotated & 0.350 & 21 & 7 & 32 & 0 & \\
+full state, workspace part rotated & 0.000 & 0 & 27 & 33 & 0 & \\
+full state, complement part rotated & 0.283 & 17 & 5 & 38 & 0 & \\
+\bottomrule
+\end{tabular}
+\end{table}

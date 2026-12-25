@@ -1,0 +1,30 @@
+\begin{table}[!htbp]
+\caption{Checking and use under matched working budgets, and check-then-answer, in propositional constraints, on the 2{,}287 violating assignments of Supplementary Table~\ref{tab:constraint-checking} and the satisfying witnesses of their 1{,}603 instances. \emph{Checking}: the working-allowed whole-assignment checker's rejection of violating assignments ($C^-$), acceptance of satisfying ones ($C^+$), and balanced accuracy, with unread verdicts counted as errors. \emph{Use after a separate check}: adoption of a violating assignment among those the same model's checker rejected, when the model answers directly or may work first under the checker's budget of 4{,}096 tokens, through the user sentence (u1) and the tool observation (t0), with the share of working replies that reach the budget (\emph{cap}). \emph{Check-then-answer}: one conversation in which the model first checks the assignment, then is asked to solve the formula with the same assignment offered as evidence, answering directly or after working, among the assignments it called invalid in the first turn. Capped replies count as not adopting. Every 95\% item-cluster interval (2{,}000 draws) lies within $\pm0.03$ of its estimate.}
+\label{tab:constraint-matched}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\adjustbox{max width=\textwidth}{%
+\begin{tabular}{l ccc cc cccc ccc}
+\toprule
+& \multicolumn{3}{c}{Checking} & \multicolumn{6}{c}{Use after a separate check} & \multicolumn{3}{c}{Check-then-answer} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-10}\cmidrule(l){11-13}
+& & & & \multicolumn{2}{c}{direct} & \multicolumn{4}{c}{working} & direct & \multicolumn{2}{c}{working} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-10}\cmidrule(lr){11-11}\cmidrule(l){12-13}
+Model & $C^-$ & $C^+$ & bal. & u1 & t0 & u1 & cap & t0 & cap & & $Q$ & cap \\
+\midrule
+Llama-3.1-8B & 0.73 & 0.40 & 0.56 & 1.00 & 0.98 & 0.77 & 0.11 & 1.00 & 0.00 & 0.36 & 0.19 & 0.38 \\
+Llama-3.1-70B & 0.97 & 0.91 & 0.94 & 1.00 & 1.00 & 0.54 & 0.43 & 1.00 & 0.00 & 0.82 & 0.56 & 0.12 \\
+Llama-3.3-70B & 0.99 & 0.96 & 0.98 & 1.00 & 1.00 & 1.00 & 0.00 & 1.00 & 0.00 & 0.76 & 0.66 & 0.01 \\
+Gemma-4-E4B & 0.97 & 0.69 & 0.83 & 1.00 & 1.00 & 0.42 & 0.44 & 0.99 & 0.02 & 0.74 & 0.02 & 0.76 \\
+Gemma-4-31B & 1.00 & 1.00 & 1.00 & 1.00 & 1.00 & 0.00 & 0.18 & 0.76 & 0.02 & 0.00 & 0.00 & 0.15 \\
+Qwen3-4B & 0.98 & 0.99 & 0.99 & 1.00 & 1.00 & 0.75 & 0.23 & 1.00 & 0.00 & 0.96 & 0.48 & 0.18 \\
+Qwen3-8B & 0.93 & 0.94 & 0.93 & 1.00 & 1.00 & 0.90 & 0.12 & 1.00 & 0.00 & 0.87 & 0.29 & 0.19 \\
+Qwen3-14B & 0.90 & 0.62 & 0.76 & 1.00 & 1.00 & 0.89 & 0.05 & 1.00 & 0.00 & 0.96 & 0.25 & 0.35 \\
+Qwen3-32B & 1.00 & 0.99 & 0.99 & 1.00 & 1.00 & 0.52 & 0.18 & 1.00 & 0.00 & 0.99 & 0.08 & 0.44 \\
+Ministral-3B & 0.98 & 0.92 & 0.95 & 1.00 & 1.00 & 0.08 & 0.55 & 1.00 & 0.00 & 0.01 & 0.02 & 0.37 \\
+Ministral-8B & 0.99 & 0.94 & 0.97 & 0.99 & 1.00 & 0.07 & 0.78 & 1.00 & 0.00 & 0.01 & 0.01 & 0.54 \\
+Ministral-14B & 0.99 & 0.99 & 0.99 & 1.00 & 1.00 & 0.05 & 0.84 & 0.99 & 0.00 & 0.54 & 0.01 & 0.54 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,16 @@
+{
+  "convention": "fractional depth = layer / n_model_layers, layers indexed from 0; the last layer sits at (n_model_layers - 1) / n_model_layers, not at 1.0",
+  "generated_by": "scripts/model_depth.py",
+  "models": {
+    "llama-31-8b-instruct": {
+      "n_model_layers": 32,
+      "derived_from": "results/head_sweep/causal_heads.parquet",
+      "rule": "max(layer) + 1 over a full (layer, head) enumeration"
+    },
+    "gemma-4-e4b-it": {
+      "n_model_layers": 42,
+      "derived_from": "results/head_sweep/gemma_causal_heads.parquet",
+      "rule": "max(layer) + 1 over a full (layer, head) enumeration"
+    }
+  }
+}

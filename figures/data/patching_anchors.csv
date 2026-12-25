@@ -1,0 +1,10 @@
+kind,key,label,value,ci_lo,ci_hi,note
+anchor,m_recipient,attractor shown (recipient),9.951,,,
+anchor,m_donor,control shown (donor),2.0903,,,
+anchor,m_none,no reference,2.9945,,,
+arm,pre_shown,before the shown value,0.0,0.0,0.0,n=108 max|dm|=0.0 flipped=0.0
+crossing,pre_shown,before the shown value,,,,never crosses
+arm,shown_value,at the shown value,5.9944,5.8537,6.1423,n=108 max|dm|=25.75 flipped=0.3333
+crossing,shown_value,at the shown value,0.0,0.0,0.0,first layer whose patch drives the margin below zero
+arm,answer_slot,at the answer slot,1.3831,1.3051,1.4637,n=108 max|dm|=23.9531 flipped=0.1852
+crossing,answer_slot,at the answer slot,30.5,29.0,31.0,first layer whose patch drives the margin below zero

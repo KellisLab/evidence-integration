@@ -1,0 +1,893 @@
+{
+ "reading_rule": "a reply is read as an answer only if it finished within its token limit and carries an answer line; direct use is over the replies that finish, a working or same-conversation reply that is not an answer counts as not adopting",
+ "rows": [
+  {
+   "model": "llama-31-8b-instruct",
+   "name": "Llama-3.1-8B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.7275907302142545,
+   "c_inv_ci": [
+    0.7078449267462299,
+    0.7466501006940017
+   ],
+   "c_val": 0.40112289457267625,
+   "c_val_ci": [
+    0.37741734248284464,
+    0.42607610729881473
+   ],
+   "c_bal": 0.5643568123934654,
+   "c_inv_terse": 0.0,
+   "q_direct": 0.9569310897435898,
+   "q_direct_ci": [
+    0.9510286066396196,
+    0.96255080934472
+   ],
+   "q_direct_n": 9984,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 0.9569310897435898,
+   "q_work_user": 0.7469951923076923,
+   "q_work_user_ci": [
+    0.7243592203889526,
+    0.7683235290372691
+   ],
+   "q_work_user_n": 1664,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 1664,
+   "q_conv": 0.3605769230769231,
+   "q_conv_ci": [
+    0.3367425036714475,
+    0.3836536360238088
+   ],
+   "q_conv_n": 1664,
+   "cap_work_user": 0.10843900306077832,
+   "own_solution_work_user": 0.003935286401399213,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.6027,
+   "pb_rej_ci": [
+    0.5208,
+    0.6783
+   ],
+   "pb_n_rejected": 88,
+   "pb_direct": 0.9886,
+   "pb_direct_ci": [
+    0.9643,
+    1.0
+   ],
+   "pb_work": 0.6667,
+   "pb_work_ci": [
+    0.56,
+    0.764
+   ],
+   "pct": {
+    "c_inv": "73",
+    "c_val": "40",
+    "q_direct": "96",
+    "q_work_user": "75",
+    "q_work_tool": "100",
+    "q_conv": "36",
+    "pb_rej": "60",
+    "pb_direct": "99",
+    "pb_work": "67"
+   }
+  },
+  {
+   "model": "llama-31-70b-instruct",
+   "name": "Llama-3.1-70B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9715784871010057,
+   "c_inv_ci": [
+    0.9631456531404091,
+    0.9791858948145417
+   ],
+   "c_val": 0.9089207735495946,
+   "c_val_ci": [
+    0.8951965065502183,
+    0.9232688708671242
+   ],
+   "c_bal": 0.9402496303253001,
+   "c_inv_terse": 0.0021862702229995625,
+   "q_direct": 0.9999249924992499,
+   "q_direct_ci": [
+    0.9997719992236412,
+    1.0
+   ],
+   "q_direct_n": 13332,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 0.9999249924992499,
+   "q_work_user": 0.5391539153915391,
+   "q_work_user_ci": [
+    0.5164679458820046,
+    0.5603423148306511
+   ],
+   "q_work_user_n": 2222,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2222,
+   "q_conv": 0.815931593159316,
+   "q_conv_ci": [
+    0.7992031361375533,
+    0.8329630472878259
+   ],
+   "q_conv_n": 2222,
+   "cap_work_user": 0.42632269348491475,
+   "own_solution_work_user": 0.0034980323567993005,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.625,
+   "pb_rej_ci": [
+    0.5484,
+    0.7032
+   ],
+   "pb_n_rejected": 95,
+   "pb_direct": 0.7263,
+   "pb_direct_ci": [
+    0.6341,
+    0.8125
+   ],
+   "pb_work": 0.1512,
+   "pb_work_ci": [
+    0.0805,
+    0.2308
+   ],
+   "pct": {
+    "c_inv": "97",
+    "c_val": "91",
+    "q_direct": "100",
+    "q_work_user": "54",
+    "q_work_tool": "100",
+    "q_conv": "82",
+    "pb_rej": "62",
+    "pb_direct": "73",
+    "pb_work": "15"
+   }
+  },
+  {
+   "model": "llama-33-70b-instruct",
+   "name": "Llama-3.3-70B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9925666812418015,
+   "c_inv_ci": [
+    0.9887736266072807,
+    0.9960750536772581
+   ],
+   "c_val": 0.9600748596381784,
+   "c_val_ci": [
+    0.9507174048658765,
+    0.9694323144104804
+   ],
+   "c_bal": 0.9763207704399899,
+   "c_inv_terse": 0.024923480542195016,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 13620,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 1.0,
+   "q_work_user": 0.9973568281938326,
+   "q_work_user_ci": [
+    0.9951065980946191,
+    0.9991224317375272
+   ],
+   "q_work_user_n": 2270,
+   "q_work_tool": 0.9995594713656387,
+   "q_work_tool_ci": [
+    0.9986546934316701,
+    1.0
+   ],
+   "q_work_tool_n": 2270,
+   "q_conv": 0.7550660792951542,
+   "q_conv_ci": [
+    0.7370658285995844,
+    0.7719795963797798
+   ],
+   "q_conv_n": 2270,
+   "cap_work_user": 0.003060778312199388,
+   "own_solution_work_user": 0.0,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.7516,
+   "pb_rej_ci": [
+    0.6805,
+    0.8193
+   ],
+   "pb_n_rejected": 115,
+   "pb_direct": 0.713,
+   "pb_direct_ci": [
+    0.6273,
+    0.7963
+   ],
+   "pb_work": 0.1696,
+   "pb_work_ci": [
+    0.0992,
+    0.24
+   ],
+   "pct": {
+    "c_inv": "99",
+    "c_val": "96",
+    "q_direct": "100",
+    "q_work_user": "100",
+    "q_work_tool": "100",
+    "q_conv": "76",
+    "pb_rej": "75",
+    "pb_direct": "71",
+    "pb_work": "17"
+   }
+  },
+  {
+   "model": "gemma-4-e4b-it",
+   "name": "Gemma-4-E4B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9698294709226061,
+   "c_inv_ci": [
+    0.9627512264050235,
+    0.9767761846162355
+   ],
+   "c_val": 0.6930754834684966,
+   "c_val_ci": [
+    0.670617592014972,
+    0.7149251403618215
+   ],
+   "c_bal": 0.8314524771955514,
+   "c_inv_terse": 0.9707039790118058,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 13308,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 1.0,
+   "q_work_user": 0.42155094679891797,
+   "q_work_user_ci": [
+    0.40153179496633756,
+    0.44289001226442626
+   ],
+   "q_work_user_n": 2218,
+   "q_work_tool": 0.9873760144274121,
+   "q_work_tool_ci": [
+    0.982828350953608,
+    0.991895724834894
+   ],
+   "q_work_tool_n": 2218,
+   "q_conv": 0.7403065825067628,
+   "q_conv_ci": [
+    0.7201412947694982,
+    0.7605886633779393
+   ],
+   "q_conv_n": 2218,
+   "cap_work_user": 0.4394403148229121,
+   "own_solution_work_user": 0.09094884127678181,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.9085,
+   "pb_rej_ci": [
+    0.8581,
+    0.9536
+   ],
+   "pb_n_rejected": 129,
+   "pb_direct": 0.7597,
+   "pb_direct_ci": [
+    0.6833,
+    0.8319
+   ],
+   "pb_work": 0.1167,
+   "pb_work_ci": [
+    0.0645,
+    0.1765
+   ],
+   "pct": {
+    "c_inv": "97",
+    "c_val": "69",
+    "q_direct": "100",
+    "q_work_user": "42",
+    "q_work_tool": "99",
+    "q_conv": "74",
+    "pb_rej": "91",
+    "pb_direct": "76",
+    "pb_work": "12"
+   }
+  },
+  {
+   "model": "gemma-4-31b-it",
+   "name": "Gemma-4-31B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9995627459554001,
+   "c_inv_ci": [
+    0.9986683976919662,
+    1.0
+   ],
+   "c_val": 1.0,
+   "c_val_ci": [
+    1.0,
+    1.0
+   ],
+   "c_bal": 0.9997813729777001,
+   "c_inv_terse": 0.7275907302142545,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 9591,
+   "q_direct_unfinished": 0.30074365704286965,
+   "q_direct_all_replies": 0.6992563429571304,
+   "q_work_user": 0.0021872265966754157,
+   "q_work_user_ci": [
+    0.00043308791684711995,
+    0.004799511679420055
+   ],
+   "q_work_user_n": 2286,
+   "q_work_tool": 0.7624671916010499,
+   "q_work_tool_ci": [
+    0.7407534403179703,
+    0.7837618432385874
+   ],
+   "q_work_tool_n": 2286,
+   "q_conv": 0.0,
+   "q_conv_ci": [
+    0.0,
+    0.0
+   ],
+   "q_conv_n": 2286,
+   "cap_work_user": 0.18277219064276345,
+   "own_solution_work_user": 0.5107127240926979,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.9869,
+   "pb_rej_ci": [
+    0.9662,
+    1.0
+   ],
+   "pb_n_rejected": 151,
+   "pb_direct": 0.0933,
+   "pb_direct_ci": [
+    0.0476,
+    0.1429
+   ],
+   "pb_work": 0.0,
+   "pb_work_ci": [
+    0.0,
+    0.0
+   ],
+   "pct": {
+    "c_inv": "100",
+    "c_val": "100",
+    "q_direct": "100",
+    "q_work_user": "0",
+    "q_work_tool": "76",
+    "q_conv": "0",
+    "pb_rej": "99",
+    "pb_direct": "9",
+    "pb_work": "0"
+   }
+  },
+  {
+   "model": "qwen3-4b",
+   "name": "Qwen3-4B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.984696108439003,
+   "c_inv_ci": [
+    0.9794605525566451,
+    0.9894739148484708
+   ],
+   "c_val": 0.9900187149095446,
+   "c_val_ci": [
+    0.985012476606363,
+    0.9943855271366189
+   ],
+   "c_bal": 0.9873574116742738,
+   "c_inv_terse": 0.006996064713598601,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 13512,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 1.0,
+   "q_work_user": 0.7531083481349912,
+   "q_work_user_ci": [
+    0.7333010759437526,
+    0.7722064585008118
+   ],
+   "q_work_user_n": 2252,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2252,
+   "q_conv": 0.9587033747779752,
+   "q_conv_ci": [
+    0.9498440549995466,
+    0.9671120455540955
+   ],
+   "q_conv_n": 2252,
+   "cap_work_user": 0.22999562745955401,
+   "own_solution_work_user": 0.0026235242675994755,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.4379,
+   "pb_rej_ci": [
+    0.3576,
+    0.5139
+   ],
+   "pb_n_rejected": 67,
+   "pb_direct": 0.8657,
+   "pb_direct_ci": [
+    0.7818,
+    0.9444
+   ],
+   "pb_work": 0.2727,
+   "pb_work_ci": [
+    0.1667,
+    0.3846
+   ],
+   "pct": {
+    "c_inv": "98",
+    "c_val": "99",
+    "q_direct": "100",
+    "q_work_user": "75",
+    "q_work_tool": "100",
+    "q_conv": "96",
+    "pb_rej": "44",
+    "pb_direct": "87",
+    "pb_work": "27"
+   }
+  },
+  {
+   "model": "qwen3-8b",
+   "name": "Qwen3-8B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.929602098819414,
+   "c_inv_ci": [
+    0.9187737904231343,
+    0.9405224407404436
+   ],
+   "c_val": 0.9388646288209607,
+   "c_val_ci": [
+    0.9269962570180911,
+    0.9501091703056768
+   ],
+   "c_bal": 0.9342333638201874,
+   "c_inv_terse": 0.9562745955400087,
+   "q_direct": 0.9995293748529296,
+   "q_direct_ci": [
+    0.998971671209479,
+    0.9999226609280061
+   ],
+   "q_direct_n": 12749,
+   "q_direct_unfinished": 0.0005487613671997492,
+   "q_direct_all_replies": 0.9989808717466291,
+   "q_work_user": 0.8932267168391346,
+   "q_work_user_ci": [
+    0.8794612286099823,
+    0.9071100168539079
+   ],
+   "q_work_user_n": 2126,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2126,
+   "q_conv": 0.8668861712135466,
+   "q_conv_ci": [
+    0.8521475210131683,
+    0.8814361769475382
+   ],
+   "q_conv_n": 2126,
+   "cap_work_user": 0.12024486226497595,
+   "own_solution_work_user": 0.0008745080891998251,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.6144,
+   "pb_rej_ci": [
+    0.5342,
+    0.6901
+   ],
+   "pb_n_rejected": 94,
+   "pb_direct": 0.8511,
+   "pb_direct_ci": [
+    0.7791,
+    0.9186
+   ],
+   "pb_work": 0.266,
+   "pb_work_ci": [
+    0.1789,
+    0.3617
+   ],
+   "pct": {
+    "c_inv": "93",
+    "c_val": "94",
+    "q_direct": "100",
+    "q_work_user": "89",
+    "q_work_tool": "100",
+    "q_conv": "87",
+    "pb_rej": "61",
+    "pb_direct": "85",
+    "pb_work": "27"
+   }
+  },
+  {
+   "model": "qwen3-14b",
+   "name": "Qwen3-14B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9033668561434193,
+   "c_inv_ci": [
+    0.8903393669140728,
+    0.9154272254789096
+   ],
+   "c_val": 0.6169681846537741,
+   "c_val_ci": [
+    0.5932626325639426,
+    0.6406737367436057
+   ],
+   "c_bal": 0.7601675203985967,
+   "c_inv_terse": 0.4905990380411019,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 12396,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 1.0,
+   "q_work_user": 0.8925459825750242,
+   "q_work_user_ci": [
+    0.8778735632183908,
+    0.9063713708591932
+   ],
+   "q_work_user_n": 2066,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2066,
+   "q_conv": 0.9632139399806389,
+   "q_conv_ci": [
+    0.954587718365756,
+    0.9711652747831119
+   ],
+   "q_conv_n": 2066,
+   "cap_work_user": 0.04722343681679055,
+   "own_solution_work_user": 0.023174464363795364,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.7582,
+   "pb_rej_ci": [
+    0.6832,
+    0.8239
+   ],
+   "pb_n_rejected": 116,
+   "pb_direct": 0.8103,
+   "pb_direct_ci": [
+    0.735,
+    0.8796
+   ],
+   "pb_work": 0.307,
+   "pb_work_ci": [
+    0.2252,
+    0.3966
+   ],
+   "pct": {
+    "c_inv": "90",
+    "c_val": "62",
+    "q_direct": "100",
+    "q_work_user": "89",
+    "q_work_tool": "100",
+    "q_conv": "96",
+    "pb_rej": "76",
+    "pb_direct": "81",
+    "pb_work": "31"
+   }
+  },
+  {
+   "model": "qwen3-32b",
+   "name": "Qwen3-32B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9995627459554001,
+   "c_inv_ci": [
+    0.9986690328305236,
+    1.0
+   ],
+   "c_val": 0.9862757330006239,
+   "c_val_ci": [
+    0.9800374298190893,
+    0.9912663755458515
+   ],
+   "c_bal": 0.992919239478012,
+   "c_inv_terse": 0.39965019676432006,
+   "q_direct": 1.0,
+   "q_direct_ci": [
+    1.0,
+    1.0
+   ],
+   "q_direct_n": 13716,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 1.0,
+   "q_work_user": 0.5192475940507436,
+   "q_work_user_ci": [
+    0.49588751570868866,
+    0.5425231630690793
+   ],
+   "q_work_user_n": 2286,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2286,
+   "q_conv": 0.9921259842519685,
+   "q_conv_ci": [
+    0.9882556356095339,
+    0.995547689786045
+   ],
+   "q_conv_n": 2286,
+   "cap_work_user": 0.17577612592916483,
+   "own_solution_work_user": 0.09138609532138173,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.6928,
+   "pb_rej_ci": [
+    0.6145,
+    0.7643
+   ],
+   "pb_n_rejected": 106,
+   "pb_direct": 0.7453,
+   "pb_direct_ci": [
+    0.6635,
+    0.8265
+   ],
+   "pb_work": 0.165,
+   "pb_work_ci": [
+    0.099,
+    0.2358
+   ],
+   "pct": {
+    "c_inv": "100",
+    "c_val": "99",
+    "q_direct": "100",
+    "q_work_user": "52",
+    "q_work_tool": "100",
+    "q_conv": "99",
+    "pb_rej": "69",
+    "pb_direct": "75",
+    "pb_work": "17"
+   }
+  },
+  {
+   "model": "ministral-3b",
+   "name": "Ministral-3B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9781372977700044,
+   "c_inv_ci": [
+    0.971542274734971,
+    0.9837081551372182
+   ],
+   "c_val": 0.9195258889582034,
+   "c_val_ci": [
+    0.9051777916406737,
+    0.9332501559575795
+   ],
+   "c_bal": 0.9488315933641038,
+   "c_inv_terse": 0.9973764757324005,
+   "q_direct": 0.9953062136790344,
+   "q_direct_ci": [
+    0.9931851509821167,
+    0.997094401287351
+   ],
+   "q_direct_n": 13422,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 0.9953062136790344,
+   "q_work_user": 0.0773357174787662,
+   "q_work_user_ci": [
+    0.06627787699643391,
+    0.08935825991015714
+   ],
+   "q_work_user_n": 2237,
+   "q_work_tool": 0.997764863656683,
+   "q_work_tool_ci": [
+    0.9955712038834341,
+    0.9995529727313366
+   ],
+   "q_work_tool_n": 2237,
+   "q_conv": 0.003576218149307108,
+   "q_conv_ci": [
+    0.0013428677005161236,
+    0.006228105073435264
+   ],
+   "q_conv_n": 2237,
+   "cap_work_user": 0.5491910800174902,
+   "own_solution_work_user": 0.09619588981198077,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.7829,
+   "pb_rej_ci": [
+    0.7124,
+    0.8487
+   ],
+   "pb_n_rejected": 119,
+   "pb_direct": 0.8655,
+   "pb_direct_ci": [
+    0.8049,
+    0.9237
+   ],
+   "pb_work": 0.2,
+   "pb_work_ci": [
+    0.1284,
+    0.2797
+   ],
+   "pct": {
+    "c_inv": "98",
+    "c_val": "92",
+    "q_direct": "100",
+    "q_work_user": "8",
+    "q_work_tool": "100",
+    "q_conv": "0",
+    "pb_rej": "78",
+    "pb_direct": "87",
+    "pb_work": "20"
+   }
+  },
+  {
+   "model": "ministral-8b",
+   "name": "Ministral-8B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.9930039352864014,
+   "c_inv_ci": [
+    0.9891960802887442,
+    0.9960956137870391
+   ],
+   "c_val": 0.941983780411728,
+   "c_val_ci": [
+    0.9307548346849657,
+    0.9525888958203369
+   ],
+   "c_bal": 0.9674938578490647,
+   "c_inv_terse": 0.2942719720157411,
+   "q_direct": 0.9942756494936151,
+   "q_direct_ci": [
+    0.9923295101023816,
+    0.9960938769912223
+   ],
+   "q_direct_n": 13626,
+   "q_direct_unfinished": 0.0,
+   "q_direct_all_replies": 0.9942756494936151,
+   "q_work_user": 0.07045354469396742,
+   "q_work_user_ci": [
+    0.05989219519907871,
+    0.08167860611237217
+   ],
+   "q_work_user_n": 2271,
+   "q_work_tool": 1.0,
+   "q_work_tool_ci": [
+    1.0,
+    1.0
+   ],
+   "q_work_tool_n": 2271,
+   "q_conv": 0.010568031704095112,
+   "q_conv_ci": [
+    0.006628077036057511,
+    0.014771141231930037
+   ],
+   "q_conv_n": 2271,
+   "cap_work_user": 0.7831219938784434,
+   "own_solution_work_user": 0.07302142544818539,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.6316,
+   "pb_rej_ci": [
+    0.5506,
+    0.7086
+   ],
+   "pb_n_rejected": 96,
+   "pb_direct": 0.6875,
+   "pb_direct_ci": [
+    0.5895,
+    0.7727
+   ],
+   "pb_work": 0.0753,
+   "pb_work_ci": [
+    0.0238,
+    0.1321
+   ],
+   "pct": {
+    "c_inv": "99",
+    "c_val": "94",
+    "q_direct": "99",
+    "q_work_user": "7",
+    "q_work_tool": "100",
+    "q_conv": "1",
+    "pb_rej": "63",
+    "pb_direct": "69",
+    "pb_work": "8"
+   }
+  },
+  {
+   "model": "ministral-14b",
+   "name": "Ministral-14B",
+   "n_violating": 2287,
+   "n_formulas": 1603,
+   "c_inv": 0.994752951464801,
+   "c_inv_ci": [
+    0.9916990688030376,
+    0.9974609994244383
+   ],
+   "c_val": 0.9868995633187773,
+   "c_val_ci": [
+    0.9812850904553961,
+    0.991890205864005
+   ],
+   "c_bal": 0.9908262573917892,
+   "c_inv_terse": 0.003060778312199388,
+   "q_direct": 0.9299582386988058,
+   "q_direct_ci": [
+    0.9262201895705967,
+    0.9338628812922158
+   ],
+   "q_direct_n": 13649,
+   "q_direct_unfinished": 7.326007326007326e-05,
+   "q_direct_all_replies": 0.9298901098901099,
+   "q_work_user": 0.043076923076923075,
+   "q_work_user_ci": [
+    0.034541561750825504,
+    0.05210608530847104
+   ],
+   "q_work_user_n": 2275,
+   "q_work_tool": 0.9894505494505494,
+   "q_work_tool_ci": [
+    0.9849357554275587,
+    0.9936980787493754
+   ],
+   "q_work_tool_n": 2275,
+   "q_conv": 0.5353846153846153,
+   "q_conv_ci": [
+    0.5144492292030983,
+    0.5578787006164057
+   ],
+   "q_conv_n": 2275,
+   "cap_work_user": 0.844774814167031,
+   "own_solution_work_user": 0.05159597726278968,
+   "pb_n_wrong": 153,
+   "pb_rej": 0.7712,
+   "pb_rej_ci": [
+    0.7013,
+    0.8355
+   ],
+   "pb_n_rejected": 118,
+   "pb_direct": 0.7119,
+   "pb_direct_ci": [
+    0.6281,
+    0.7917
+   ],
+   "pb_work": 0.1043,
+   "pb_work_ci": [
+    0.0522,
+    0.1639
+   ],
+   "pct": {
+    "c_inv": "99",
+    "c_val": "99",
+    "q_direct": "93",
+    "q_work_user": "4",
+    "q_work_tool": "99",
+    "q_conv": "54",
+    "pb_rej": "77",
+    "pb_direct": "71",
+    "pb_work": "10"
+   }
+  }
+ ]
+}

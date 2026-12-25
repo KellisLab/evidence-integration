@@ -1,0 +1,28 @@
+% Machine-emitted by scripts/law/prior_weight_margins.py from law_fit_all.csv; do not edit by hand.
+\begin{table}[!hb]
+\caption{Prior weight $1+a_{m,d}$ of the evidence-integration law per model and domain, from answer-slot margins, with item-clustered standard errors. A dot marks a cell without stored answer-line log-probabilities.}
+\label{tab:prior-weight-domains}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l P{+1.2} Y{1.3} P{+1.2} Y{1.3} P{+1.2} Y{1.3} P{+1.2} Y{1.3} c c c}
+\toprule
+& \multicolumn{2}{c}{ARITH} & \multicolumn{2}{c}{WORD} & \multicolumn{2}{c}{SAT} & \multicolumn{2}{c}{PHYS, scalar} & LINSYS & PHYS & BIO \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Model & {$1+a$} & {SE} & {$1+a$} & {SE} & {$1+a$} & {SE} & {$1+a$} & {SE} &  &  &  \\
+\midrule
+Llama-3.1-8B & +0.31 & 0.008 & +0.33 & 0.011 & +0.41 & 0.009 & +0.32 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Llama-3.1-70B & +0.50 & 0.007 & +0.52 & 0.008 & +0.69 & 0.011 & +0.48 & 0.008 & {\nodata} & {\nodata} & {\nodata} \\
+Llama-3.3-70B & +0.64 & 0.009 & +0.65 & 0.009 & +0.17 & 0.004 & +0.64 & 0.010 & {\nodata} & {\nodata} & {\nodata} \\
+Gemma-4-E4B & +0.30 & 0.006 & +0.24 & 0.008 & +0.28 & 0.010 & +0.44 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Gemma-4-31B & +0.51 & 0.015 & +0.57 & 0.007 & +0.29 & 0.004 & +0.47 & 0.010 & {\nodata} & {\nodata} & {\nodata} \\
+Qwen3-4B & +0.20 & 0.010 & +0.28 & 0.010 & +0.37 & 0.010 & +0.56 & 0.010 & {\nodata} & {\nodata} & {\nodata} \\
+Qwen3-8B & +0.22 & 0.010 & +0.31 & 0.009 & +0.43 & 0.012 & +0.53 & 0.016 & {\nodata} & {\nodata} & {\nodata} \\
+Qwen3-14B & +0.34 & 0.012 & +0.39 & 0.010 & +0.17 & 0.006 & +0.51 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Qwen3-32B & +0.38 & 0.011 & +0.36 & 0.007 & +0.28 & 0.006 & +0.52 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Ministral-3B & {\nodata} & {\nodata} & +0.13 & 0.008 & +0.36 & 0.009 & +0.37 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Ministral-8B & {\nodata} & {\nodata} & +0.35 & 0.007 & +0.52 & 0.010 & +0.38 & 0.009 & {\nodata} & {\nodata} & {\nodata} \\
+Ministral-14B & {\nodata} & {\nodata} & +0.33 & 0.007 & +0.37 & 0.009 & +0.37 & 0.008 & {\nodata} & {\nodata} & {\nodata} \\
+\bottomrule
+\end{tabular}
+\end{table}

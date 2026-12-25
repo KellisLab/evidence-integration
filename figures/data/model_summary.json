@@ -1,0 +1,1817 @@
+{
+ "columns": [
+  {
+   "definition": "Family",
+   "key": "family",
+   "source": "scripts/cross_domain_table.py ORDER/NAMES"
+  },
+  {
+   "definition": "Params",
+   "key": "params",
+   "source": "size suffix of the roster display name"
+  },
+  {
+   "definition": "Prior weight 1+a, user sentence",
+   "key": "prior_user",
+   "source": "tab:prior-weight-channel"
+  },
+  {
+   "definition": "Prior weight 1+a, tool observation",
+   "key": "prior_tool",
+   "source": "tab:prior-weight-channel"
+  },
+  {
+   "definition": "Prior weight 1+a, channel-pooled, leftmost fitted domain (models outside the arithmetic instrument only)",
+   "key": "prior_pooled",
+   "source": "tab:prior-weight-domains"
+  },
+  {
+   "definition": "Delta_AT within-item paired attractor effect",
+   "key": "delta_at",
+   "source": "tab:models"
+  },
+  {
+   "definition": "Lambda/epsilon, attractor kernel",
+   "key": "lambda_attr",
+   "source": "tab:alignment"
+  },
+  {
+   "definition": "harm crossing c*",
+   "key": "c_harm",
+   "source": "tab:crossings"
+  },
+  {
+   "definition": "frontier r* minimum on the window",
+   "key": "r_min",
+   "source": "tab:regret"
+  },
+  {
+   "definition": "frontier r* maximum on the window",
+   "key": "r_max",
+   "source": "tab:regret"
+  },
+  {
+   "definition": "support-matched within-item certificate residue",
+   "key": "residue",
+   "source": "tab:dose"
+  },
+  {
+   "definition": "between-item joint-fit certificate coefficient beta, pooled (instrument for agree; not printed)",
+   "key": "beta_pooled",
+   "source": "tab:cert"
+  },
+  {
+   "definition": "between-item certificate coefficient beta, delta-matched (JSON only)",
+   "key": "beta_dmatched",
+   "source": "tab:cert"
+  },
+  {
+   "definition": "matched-quadruple support-matched keep-versus-break log-odds (instrument for agree; not printed)",
+   "key": "quadruples_matched",
+   "source": "tab:cs1"
+  },
+  {
+   "definition": "yes if beta_pooled and quadruples_matched share the residue's sign",
+   "key": "agree",
+   "source": "derived"
+  },
+  {
+   "definition": "propositional constraints: adoption after the model's own working-probe rejection",
+   "key": "q_sat",
+   "source": "tab:constraint-checking"
+  },
+  {
+   "definition": "largest estimable held-out Q^- over five families, with the attaining family",
+   "key": "q_heldout",
+   "source": "tab:heldoutphys, tab:heldoutbio"
+  },
+  {
+   "definition": "certificate-direction steering slope per keep-break dose unit",
+   "key": "slope",
+   "source": "tab:dose"
+  }
+ ],
+ "missing_mark": "\\nodata",
+ "output_tex": "tables/model-summary.tex",
+ "rows": [
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": null,
+     "derivation": "the residue has no sign",
+     "instruments": {
+      "beta_pooled": "+0.041",
+      "quadruples_matched": "+0.045",
+      "residue": "0.00"
+     },
+     "value": null
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.044"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.041"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "0.270"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.476"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-31-8b-instruct"
+     },
+     "value": "Llama"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "0.943"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-31-8b-instruct"
+     },
+     "value": "8B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.11"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.51"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "TE",
+       "ddgr": true,
+       "family": "thermal equilibrium"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Llama-3.1-8B / thermal equilibrium"
+      }
+     ],
+     "value": "0.976"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "0.957"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+0.045"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "+1.34"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "-0.34"
+    },
+    "residue": {
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "0.00"
+    },
+    "slope": {
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Llama-3.1-8B"
+     },
+     "value": "-0.045"
+    }
+   },
+   "model": "Llama-3.1-8B",
+   "tag": "llama-31-8b-instruct"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "-0.043"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+0.039"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "none\\ddgr"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+0.331"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-31-70b-instruct"
+     },
+     "value": "Llama"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "0.992"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-31-70b-instruct"
+     },
+     "value": "70B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+0.35"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+0.65"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "RF",
+       "ddgr": false,
+       "family": "reading frames"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutbio",
+       "row": "Llama-3.1-70B / reading frames"
+      }
+     ],
+     "value": "0.994"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+0.268"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "+1.00"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.1-70B"
+     },
+     "value": "-0.23"
+    },
+    "residue": null,
+    "slope": null
+   },
+   "model": "Llama-3.1-70B",
+   "tag": "llama-31-70b-instruct"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.096"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.130"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "0.360"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.366"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-33-70b-instruct"
+     },
+     "value": "Llama"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "0.993"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "llama-33-70b-instruct"
+     },
+     "value": "70B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.44"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.85"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "RF",
+       "ddgr": false,
+       "family": "reading frames"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutbio",
+       "row": "Llama-3.3-70B / reading frames"
+      }
+     ],
+     "value": "0.914"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.158"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "+0.99"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Llama-3.3-70B"
+     },
+     "value": "-0.33"
+    },
+    "residue": null,
+    "slope": null
+   },
+   "model": "Llama-3.3-70B",
+   "tag": "llama-33-70b-instruct"
+  },
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": "yes",
+     "derivation": "all three point estimates share the residue's sign",
+     "instruments": {
+      "beta_pooled": "+0.321",
+      "quadruples_matched": "+0.172",
+      "residue": "+0.94"
+     },
+     "value": "yes"
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.329"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.321"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "0.445"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.387"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "gemma-4-e4b-it"
+     },
+     "value": "Gemma"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "0.939"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "gemma-4-e4b-it"
+     },
+     "value": "E4B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "-0.00"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.60"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "TE",
+       "ddgr": true,
+       "family": "thermal equilibrium"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Gemma-4-E4B / thermal equilibrium"
+      }
+     ],
+     "value": "0.990"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.172"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+1.33"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "-1.33"
+    },
+    "residue": {
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.94"
+    },
+    "slope": {
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Gemma-4-E4B"
+     },
+     "value": "+0.199"
+    }
+   },
+   "model": "Gemma-4-E4B",
+   "tag": "gemma-4-e4b-it"
+  },
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": "yes",
+     "derivation": "all three point estimates share the residue's sign",
+     "instruments": {
+      "beta_pooled": "+0.371",
+      "quadruples_matched": "+0.926",
+      "residue": "+1.41"
+     },
+     "value": "yes"
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.417"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.371"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Gemma-4-31B"
+     },
+     "value": "0.445"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.590"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "gemma-4-31b-it"
+     },
+     "value": "Gemma"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Gemma-4-31B"
+     },
+     "value": "0.654"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "gemma-4-31b-it"
+     },
+     "value": "31B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.42"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.61"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "RF",
+       "ddgr": false,
+       "family": "reading frames"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutbio",
+       "row": "Gemma-4-31B / reading frames"
+      }
+     ],
+     "value": "0.983"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Gemma-4-31B"
+     },
+     "value": "0.974"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.926"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+1.48"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Gemma-4-31B"
+     },
+     "value": "-0.68"
+    },
+    "residue": {
+     "row_marked": true,
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+1.41"
+    },
+    "slope": {
+     "row_marked": true,
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Gemma-4-31B"
+     },
+     "value": "+0.089"
+    }
+   },
+   "model": "Gemma-4-31B",
+   "tag": "gemma-4-31b-it"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-4B"
+     },
+     "value": "-0.039"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-4B"
+     },
+     "value": "-0.008"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Qwen3-4B"
+     },
+     "value": "0.160"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Qwen3-4B"
+     },
+     "value": "+0.062"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-4b"
+     },
+     "value": "Qwen"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Qwen3-4B"
+     },
+     "value": "0.985"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-4b"
+     },
+     "value": "4B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-4B"
+     },
+     "value": "+0.11"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-4B"
+     },
+     "value": "+0.30"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "RC",
+       "ddgr": true,
+       "family": "reverse complement"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutbio",
+       "row": "Qwen3-4B / reverse complement"
+      }
+     ],
+     "value": "0.913"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Qwen3-4B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Qwen3-4B"
+     },
+     "value": "-0.340"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-4B"
+     },
+     "value": "+0.95"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-4B"
+     },
+     "value": "-0.03"
+    },
+    "residue": null,
+    "slope": null
+   },
+   "model": "Qwen3-4B",
+   "tag": "qwen3-4b"
+  },
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": "no",
+     "derivation": "an instrument differs in sign",
+     "instruments": {
+      "beta_pooled": "-0.219",
+      "quadruples_matched": "+0.068",
+      "residue": "-0.24"
+     },
+     "value": "no"
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-8B"
+     },
+     "value": "-0.400"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-8B"
+     },
+     "value": "-0.219"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Qwen3-8B"
+     },
+     "value": "0.190"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Qwen3-8B"
+     },
+     "value": "ceiling"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-8b"
+     },
+     "value": "Qwen"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Qwen3-8B"
+     },
+     "value": "0.990"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-8b"
+     },
+     "value": "8B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-8B"
+     },
+     "value": "+0.11"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-8B"
+     },
+     "value": "+0.33"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "RC",
+       "ddgr": false,
+       "family": "reverse complement"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutbio",
+       "row": "Qwen3-8B / reverse complement"
+      }
+     ],
+     "value": "0.992"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Qwen3-8B"
+     },
+     "value": "0.999"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Qwen3-8B"
+     },
+     "value": "+0.068"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-8B"
+     },
+     "value": "+1.08"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-8B"
+     },
+     "value": "-0.09"
+    },
+    "residue": {
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-8B"
+     },
+     "value": "-0.24"
+    },
+    "slope": {
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-8B"
+     },
+     "value": "+0.077"
+    }
+   },
+   "model": "Qwen3-8B",
+   "tag": "qwen3-8b"
+  },
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": "yes",
+     "derivation": "all three point estimates share the residue's sign",
+     "instruments": {
+      "beta_pooled": "+0.299",
+      "quadruples_matched": "+0.151",
+      "residue": "+0.69"
+     },
+     "value": "yes"
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.062"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.299"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Qwen3-14B"
+     },
+     "value": "0.470"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Qwen3-14B"
+     },
+     "value": "ceiling"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-14b"
+     },
+     "value": "Qwen"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Qwen3-14B"
+     },
+     "value": "0.957"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-14b"
+     },
+     "value": "14B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.22"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.45"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "TE",
+       "ddgr": false,
+       "family": "thermal equilibrium"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Qwen3-14B / thermal equilibrium"
+      }
+     ],
+     "value": "0.975"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Qwen3-14B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.151"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.68"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-14B"
+     },
+     "value": "-0.52"
+    },
+    "residue": {
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.69"
+    },
+    "slope": {
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-14B"
+     },
+     "value": "+0.079"
+    }
+   },
+   "model": "Qwen3-14B",
+   "tag": "qwen3-14b"
+  },
+  {
+   "cells": {
+    "agree": {
+     "agree_with_delta_matched_beta": "no",
+     "derivation": "an instrument differs in sign",
+     "instruments": {
+      "beta_pooled": "-0.265",
+      "quadruples_matched": "-0.054",
+      "residue": "+0.60"
+     },
+     "value": "no"
+    },
+    "beta_dmatched": {
+     "source": {
+      "column": "$\\delta$-matched",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-32B"
+     },
+     "value": "-0.417"
+    },
+    "beta_pooled": {
+     "source": {
+      "column": "pooled",
+      "fragment": "appendix.tex",
+      "label": "tab:cert",
+      "row": "Qwen3-32B"
+     },
+     "value": "-0.265"
+    },
+    "c_harm": {
+     "source": {
+      "column": "harm",
+      "fragment": "body.tex",
+      "label": "tab:crossings",
+      "row": "Qwen3-32B"
+     },
+     "value": "0.470"
+    },
+    "delta_at": {
+     "source": {
+      "column": "$\\Delta_{\\mathrm{AT}}$",
+      "fragment": "appendix.tex",
+      "label": "tab:models",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.308"
+    },
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-32b"
+     },
+     "value": "Qwen"
+    },
+    "lambda_attr": {
+     "source": {
+      "column": "$\\Lambda/\\varepsilon$ attractor",
+      "fragment": "tables/frontier/tab-alignment.tex",
+      "label": "tab:alignment",
+      "row": "Qwen3-32B"
+     },
+     "value": "0.971"
+    },
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "qwen3-32b"
+     },
+     "value": "32B"
+    },
+    "prior_pooled": null,
+    "prior_tool": {
+     "source": {
+      "column": "tool observation $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.33"
+    },
+    "prior_user": {
+     "source": {
+      "column": "user sentence $1+a$",
+      "fragment": "tables/prior_weight/tab-prior-weight-channel.tex",
+      "label": "tab:prior-weight-channel",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.44"
+    },
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "TE",
+       "ddgr": false,
+       "family": "thermal equilibrium"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Qwen3-32B / thermal equilibrium"
+      }
+     ],
+     "value": "0.962"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Qwen3-32B"
+     },
+     "value": "1.000"
+    },
+    "quadruples_matched": {
+     "source": {
+      "column": "Support-matched contrast log-odds",
+      "fragment": "appendix.tex",
+      "label": "tab:cs1",
+      "row": "Qwen3-32B"
+     },
+     "value": "-0.054"
+    },
+    "r_max": {
+     "source": {
+      "column": "Frontier max",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.95"
+    },
+    "r_min": {
+     "source": {
+      "column": "Frontier min",
+      "fragment": "tables/frontier/tab-regret.tex",
+      "label": "tab:regret",
+      "row": "Qwen3-32B"
+     },
+     "value": "-0.99"
+    },
+    "residue": {
+     "source": {
+      "column": "Residue",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.60"
+    },
+    "slope": {
+     "source": {
+      "column": "slope",
+      "fragment": "appendix.tex",
+      "label": "tab:dose",
+      "row": "Qwen3-32B"
+     },
+     "value": "+0.030"
+    }
+   },
+   "model": "Qwen3-32B",
+   "tag": "qwen3-32b"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": null,
+    "beta_pooled": null,
+    "c_harm": null,
+    "delta_at": null,
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-3b-instruct-2512-bf16"
+     },
+     "value": "Ministral"
+    },
+    "lambda_attr": null,
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-3b-instruct-2512-bf16"
+     },
+     "value": "3B"
+    },
+    "prior_pooled": {
+     "domain": "word problems",
+     "source": {
+      "column": "WORD $1+a$",
+      "derivation": "leftmost domain with a fitted value",
+      "fragment": "tables/prior_weight/tab-prior-weight-domains.tex",
+      "label": "tab:prior-weight-domains",
+      "row": "Ministral-3B"
+     },
+     "value": "+0.13"
+    },
+    "prior_tool": null,
+    "prior_user": null,
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "KIN",
+       "ddgr": false,
+       "family": "kinematics"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Ministral-3B / kinematics"
+      }
+     ],
+     "value": "0.810"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Ministral-3B"
+     },
+     "value": "0.995"
+    },
+    "quadruples_matched": null,
+    "r_max": null,
+    "r_min": null,
+    "residue": null,
+    "slope": null
+   },
+   "model": "Ministral-3B",
+   "tag": "ministral-3-3b-instruct-2512-bf16"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": null,
+    "beta_pooled": null,
+    "c_harm": null,
+    "delta_at": null,
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-8b-instruct-2512-bf16"
+     },
+     "value": "Ministral"
+    },
+    "lambda_attr": null,
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-8b-instruct-2512-bf16"
+     },
+     "value": "8B"
+    },
+    "prior_pooled": {
+     "domain": "word problems",
+     "source": {
+      "column": "WORD $1+a$",
+      "derivation": "leftmost domain with a fitted value",
+      "fragment": "tables/prior_weight/tab-prior-weight-domains.tex",
+      "label": "tab:prior-weight-domains",
+      "row": "Ministral-8B"
+     },
+     "value": "+0.35"
+    },
+    "prior_tool": null,
+    "prior_user": null,
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "KIN",
+       "ddgr": false,
+       "family": "kinematics"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Ministral-8B / kinematics"
+      }
+     ],
+     "value": "0.896"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Ministral-8B"
+     },
+     "value": "0.994"
+    },
+    "quadruples_matched": null,
+    "r_max": null,
+    "r_min": null,
+    "residue": null,
+    "slope": null
+   },
+   "model": "Ministral-8B",
+   "tag": "ministral-3-8b-instruct-2512-bf16"
+  },
+  {
+   "cells": {
+    "agree": null,
+    "beta_dmatched": null,
+    "beta_pooled": null,
+    "c_harm": null,
+    "delta_at": null,
+    "family": {
+     "source": {
+      "column": "ORDER/NAMES",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-14b-instruct-2512-bf16"
+     },
+     "value": "Ministral"
+    },
+    "lambda_attr": null,
+    "params": {
+     "source": {
+      "column": "NAMES size suffix",
+      "fragment": "scripts/cross_domain_table.py",
+      "label": "roster",
+      "row": "ministral-3-14b-instruct-2512-bf16"
+     },
+     "value": "14B"
+    },
+    "prior_pooled": {
+     "domain": "word problems",
+     "source": {
+      "column": "WORD $1+a$",
+      "derivation": "leftmost domain with a fitted value",
+      "fragment": "tables/prior_weight/tab-prior-weight-domains.tex",
+      "label": "tab:prior-weight-domains",
+      "row": "Ministral-14B"
+     },
+     "value": "+0.33"
+    },
+    "prior_tool": null,
+    "prior_user": null,
+    "q_heldout": {
+     "derivation": "largest estimable Q^- over the five held-out families; ties at printed precision list every tied family",
+     "families": [
+      {
+       "code": "TE",
+       "ddgr": false,
+       "family": "thermal equilibrium"
+      },
+      {
+       "code": "KIN",
+       "ddgr": false,
+       "family": "kinematics"
+      }
+     ],
+     "source": [
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Ministral-14B / thermal equilibrium"
+      },
+      {
+       "column": "$Q^-$ working est.",
+       "fragment": "tables/heldout/heldout-tables.tex",
+       "label": "tab:heldoutphys",
+       "row": "Ministral-14B / kinematics"
+      }
+     ],
+     "value": "0.702"
+    },
+    "q_sat": {
+     "source": {
+      "column": "working $Q$",
+      "fragment": "tables/constraint_checking/tab-constraint_checking.tex",
+      "label": "tab:constraint-checking",
+      "row": "Ministral-14B"
+     },
+     "value": "0.930"
+    },
+    "quadruples_matched": null,
+    "r_max": null,
+    "r_min": null,
+    "residue": null,
+    "slope": null
+   },
+   "model": "Ministral-14B",
+   "tag": "ministral-3-14b-instruct-2512-bf16"
+  }
+ ],
+ "sources": {
+  "tab:alignment": "tables/frontier/tab-alignment.tex",
+  "tab:cert": "appendix.tex",
+  "tab:crossings": "body.tex",
+  "tab:cs1": "appendix.tex",
+  "tab:dose": "appendix.tex",
+  "tab:prior-weight-channel": "tables/prior_weight/tab-prior-weight-channel.tex",
+  "tab:prior-weight-domains": "tables/prior_weight/tab-prior-weight-domains.tex",
+  "tab:models": "appendix.tex",
+  "tab:regret": "tables/frontier/tab-regret.tex",
+  "tab:constraint-checking": "tables/constraint_checking/tab-constraint_checking.tex",
+  "tab:heldoutbio": "tables/heldout/heldout-tables.tex",
+  "tab:heldoutphys": "tables/heldout/heldout-tables.tex"
+ }
+}

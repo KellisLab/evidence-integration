@@ -1,0 +1,97 @@
+\begin{table*}[t]
+\caption{The cross-domain fit: Eq.~\ref{eq:law} per model and domain, then pooled per model with domain fixed effects (shared $\gamma$, $f$; domain-specific $\alpha_d$, $\beta_d$). Cluster-bootstrap 95\% intervals (item; parent for word problems). $Z$ is each domain's certificate axis in its own units; a dash marks a term the domain does not carry (linear systems has no $A(v)$ stage; word problems has no constructed certificate).}
+\label{tab:unified}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrrr}
+\toprule
+Model & Domain & $n$ & $\alpha$ ($A$) & $\beta$ ($Z$) & $\gamma$ (tool) & $f$ ($\hat c$) \\
+\midrule
+Gemma-4-31B & WORD & 3,704 & $+0.11$ {\scriptsize$[+0.09,+0.14]$} & --- & $-0.68$ {\scriptsize$[-0.99,-0.34]$} & $-1.18$ {\scriptsize$[-2.44,-0.17]$} \\
+ & LINSYS-F1 & 10,694 & --- & $+0.73$ {\scriptsize$[+0.67,+0.81]$} & $+4.78$ {\scriptsize$[+4.19,+6.01]$} & $+0.39$ {\scriptsize$[-1.00,+1.93]$} \\
+ & LINSYS-F2 & 3,279 & --- & $+0.52$ {\scriptsize$[-0.01,+2.70]$} & $+1.08$ {\scriptsize$[-0.05,+19.51]$} & $-0.76$ {\scriptsize$[-3.57,+4.01]$} \\
+ & LINSYS-IN & 2,556 & --- & $+0.30$ {\scriptsize$[+0.04,+0.69]$} & $-0.91$ {\scriptsize$[-1.90,+0.05]$} & $-3.89$ {\scriptsize$[-5.02,-2.91]$} \\
+ & SAT & 11,712 & $+0.04$ {\scriptsize$[-11.28,+18.45]$} & $+1.30$ {\scriptsize$[+0.06,+638.36]$} & $+0.09$ {\scriptsize$[-0.02,+14.95]$} & $+0.17$ {\scriptsize$[-176.24,+160.16]$} \\
+ & \emph{pooled} & 31,945 & WORD $+0.12$ {\scriptsize$[+0.09,+0.14]$}; SAT $+0.04$ {\scriptsize$[-0.20,+0.33]$} & LINSYS-F1 $+0.68$ {\scriptsize$[+0.62,+0.76]$}; LINSYS-F2 $+0.53$ {\scriptsize$[-0.05,+2.77]$}; LINSYS-IN $+0.16$ {\scriptsize$[-0.10,+0.42]$}; SAT $+1.29$ {\scriptsize$[-0.01,+37.45]$} & $+1.29$ {\scriptsize$[+1.09,+1.54]$} & $-0.97$ {\scriptsize$[-1.74,-0.25]$} \\
+\addlinespace
+Gemma-4-E4B & WORD & 8,679 & $+0.16$ {\scriptsize$[+0.14,+0.17]$} & --- & $+0.80$ {\scriptsize$[+0.54,+1.14]$} & $-0.06$ {\scriptsize$[-0.57,+0.42]$} \\
+ & LINSYS-F1 & 25,798 & --- & $+0.51$ {\scriptsize$[+0.38,+0.64]$} & $+7.89$ {\scriptsize$[+7.37,+8.60]$} & $-4.56$ {\scriptsize$[-5.28,-3.87]$} \\
+ & LINSYS-F2 & 9,363 & --- & $-0.28$ {\scriptsize$[-0.36,-0.21]$} & $+4.02$ {\scriptsize$[+3.74,+4.30]$} & $-4.20$ {\scriptsize$[-4.75,-3.54]$} \\
+ & LINSYS-IN & 7,176 & --- & $-0.04$ {\scriptsize$[-0.16,+0.07]$} & $+25.93$ {\scriptsize$[+25.59,+26.28]$} & $-5.41$ {\scriptsize$[-6.42,-4.43]$} \\
+ & SAT & 29,646 & $-0.28$ {\scriptsize$[-0.64,+0.03]$} & $+0.07$ {\scriptsize$[-0.55,+0.89]$} & $+15.97$ {\scriptsize$[-0.00,+17.05]$} & $-2.70$ {\scriptsize$[-5.37,+4.32]$} \\
+ & \emph{pooled} & 80,662 & WORD $+0.14$ {\scriptsize$[+0.12,+0.16]$}; SAT $-0.28$ {\scriptsize$[-0.55,-0.01]$} & LINSYS-F1 $+0.26$ {\scriptsize$[+0.21,+0.33]$}; LINSYS-F2 $-0.33$ {\scriptsize$[-0.40,-0.25]$}; LINSYS-IN $-0.03$ {\scriptsize$[-0.14,+0.07]$}; SAT $+0.07$ {\scriptsize$[-0.78,+0.73]$} & $+4.98$ {\scriptsize$[+4.72,+5.21]$} & $-2.94$ {\scriptsize$[-3.35,-2.60]$} \\
+\addlinespace
+Llama-3.1-70B & WORD & 11,857 & $+0.27$ {\scriptsize$[+0.24,+0.30]$} & --- & $-0.04$ {\scriptsize$[-0.21,+0.12]$} & $-1.38$ {\scriptsize$[-1.86,-0.75]$} \\
+ & LINSYS-F1 & 18,705 & --- & $+0.13$ {\scriptsize$[+0.01,+0.27]$} & $+2.39$ {\scriptsize$[+1.91,+2.99]$} & $-2.24$ {\scriptsize$[-3.91,-0.23]$} \\
+ & LINSYS-F2 & 11,902 & --- & $+0.01$ {\scriptsize$[-0.04,+0.07]$} & $+3.64$ {\scriptsize$[+3.47,+3.84]$} & $-1.12$ {\scriptsize$[-1.62,-0.68]$} \\
+ & LINSYS-IN & 2,904 & --- & $-0.19$ {\scriptsize$[-0.74,+0.20]$} & $+0.76$ {\scriptsize$[-0.57,+2.39]$} & $+0.28$ {\scriptsize$[-3.01,+5.33]$} \\
+ & SAT & 16,116 & $+0.41$ {\scriptsize$[+0.22,+0.91]$} & $-0.14$ {\scriptsize$[-0.68,+14.93]$} & $+16.89$ {\scriptsize$[+0.00,+18.05]$} & $-6.29$ {\scriptsize$[-13.05,+3.38]$} \\
+ & \emph{pooled} & 61,484 & WORD $+0.28$ {\scriptsize$[+0.24,+0.31]$}; SAT $+0.32$ {\scriptsize$[+0.01,+0.79]$} & LINSYS-F1 $+0.13$ {\scriptsize$[-0.00,+0.27]$}; LINSYS-F2 $+0.00$ {\scriptsize$[-0.03,+0.03]$}; LINSYS-IN $-0.20$ {\scriptsize$[-0.77,+0.21]$}; SAT $+0.02$ {\scriptsize$[-0.32,+15.04]$} & $+1.70$ {\scriptsize$[+1.57,+1.83]$} & $-1.22$ {\scriptsize$[-1.57,-0.85]$} \\
+\addlinespace
+Llama-3.1-8B & WORD & 14,343 & $+0.14$ {\scriptsize$[+0.11,+0.16]$} & --- & $-0.41$ {\scriptsize$[-0.56,-0.26]$} & $-1.42$ {\scriptsize$[-1.92,-0.89]$} \\
+ & LINSYS-F1 & 65 & --- & $+0.35$ {\scriptsize$[+0.35,+0.35]$} & $+23.74$ {\scriptsize$[+23.74,+23.74]$} & $-0.00$ {\scriptsize$[-0.00,-0.00]$} \\
+ & LINSYS-F2 & 1,179 & --- & $+0.09$ {\scriptsize$[+0.01,+0.18]$} & $+0.33$ {\scriptsize$[-0.06,+0.77]$} & $-1.30$ {\scriptsize$[-3.28,+1.22]$} \\
+ & LINSYS-IN & 0 & --- & --- & --- & --- \\
+ & SAT & 12,535 & $-1.64$ {\scriptsize$[-19272289.02,-1.26]$} & $+5.96$ {\scriptsize$[+4.61,+68477379.07]$} & $+16.00$ {\scriptsize$[-243977.00,+3643584.47]$} & $+414.78$ {\scriptsize$[+373.14,+1366037489.37]$} \\
+ & \emph{pooled} & 28,122 & WORD $+0.13$ {\scriptsize$[+0.11,+0.16]$}; SAT $-0.32$ {\scriptsize$[-0.40,+0.02]$} & LINSYS-F1 $+0.16$ {\scriptsize$[+0.15,+0.16]$}; LINSYS-F2 $+0.09$ {\scriptsize$[-0.01,+0.18]$}; SAT $+2.14$ {\scriptsize$[-0.01,+2.38]$} & $-0.30$ {\scriptsize$[-0.44,-0.14]$} & $-1.40$ {\scriptsize$[-2.02,-0.88]$} \\
+\addlinespace
+Llama-3.3-70B & WORD & 4,953 & $+0.13$ {\scriptsize$[+0.11,+0.16]$} & --- & $-1.32$ {\scriptsize$[-1.63,-1.05]$} & $-0.33$ {\scriptsize$[-1.21,+0.34]$} \\
+ & LINSYS-F1 & 49,874 & --- & $+0.06$ {\scriptsize$[+0.02,+0.08]$} & $+0.04$ {\scriptsize$[-0.10,+0.18]$} & $-0.63$ {\scriptsize$[-1.05,-0.27]$} \\
+ & LINSYS-F2 & 12,028 & --- & $+0.07$ {\scriptsize$[+0.02,+0.11]$} & $-1.45$ {\scriptsize$[-1.61,-1.32]$} & $-1.80$ {\scriptsize$[-2.05,-1.51]$} \\
+ & LINSYS-IN & 10,876 & --- & $+0.21$ {\scriptsize$[+0.12,+0.29]$} & $-1.82$ {\scriptsize$[-2.15,-1.48]$} & $-1.70$ {\scriptsize$[-2.22,-1.21]$} \\
+ & SAT & 11,904 & $+0.44$ {\scriptsize$[+0.36,+77.26]$} & $-0.11$ {\scriptsize$[-74.82,+0.35]$} & $-16.43$ {\scriptsize$[-22.38,+0.01]$} & $-3.80$ {\scriptsize$[-690.36,+25.30]$} \\
+ & \emph{pooled} & 89,635 & WORD $+0.14$ {\scriptsize$[+0.12,+0.17]$}; SAT $+0.45$ {\scriptsize$[-0.00,+10.50]$} & LINSYS-F1 $+0.06$ {\scriptsize$[+0.01,+0.10]$}; LINSYS-F2 $+0.06$ {\scriptsize$[+0.02,+0.09]$}; LINSYS-IN $+0.21$ {\scriptsize$[+0.12,+0.31]$}; SAT $-0.40$ {\scriptsize$[-14.85,+0.25]$} & $-0.54$ {\scriptsize$[-0.62,-0.45]$} & $-1.06$ {\scriptsize$[-1.28,-0.85]$} \\
+\addlinespace
+Ministral-14B & WORD & 14,969 & $+0.17$ {\scriptsize$[+0.15,+0.19]$} & --- & $+0.51$ {\scriptsize$[+0.36,+0.66]$} & $-1.37$ {\scriptsize$[-1.73,-1.04]$} \\
+ & LINSYS-F1 & 39,022 & --- & $+0.25$ {\scriptsize$[+0.19,+0.30]$} & $+10.10$ {\scriptsize$[+8.95,+26.18]$} & $-3.44$ {\scriptsize$[-3.99,-2.85]$} \\
+ & LINSYS-F2 & 15,398 & --- & $-0.03$ {\scriptsize$[-0.08,+0.03]$} & $+7.40$ {\scriptsize$[+7.03,+7.93]$} & $+0.61$ {\scriptsize$[+0.11,+1.18]$} \\
+ & LINSYS-IN & 5,571 & --- & $+0.30$ {\scriptsize$[+0.23,+0.38]$} & $-0.22$ {\scriptsize$[-0.56,+0.07]$} & $-3.04$ {\scriptsize$[-3.87,-2.29]$} \\
+ & SAT & 20,548 & $+0.08$ {\scriptsize$[+0.02,+0.13]$} & $+0.26$ {\scriptsize$[+0.18,+0.34]$} & $-0.41$ {\scriptsize$[-0.99,+0.13]$} & $-2.25$ {\scriptsize$[-2.93,-1.62]$} \\
+ & \emph{pooled} & 95,508 & WORD $+0.21$ {\scriptsize$[+0.19,+0.24]$}; SAT $+0.07$ {\scriptsize$[+0.02,+0.13]$} & LINSYS-F1 $+0.14$ {\scriptsize$[+0.11,+0.17]$}; LINSYS-F2 $-0.02$ {\scriptsize$[-0.04,+0.01]$}; LINSYS-IN $+0.45$ {\scriptsize$[+0.32,+0.59]$}; SAT $+0.26$ {\scriptsize$[+0.19,+0.34]$} & $+3.36$ {\scriptsize$[+3.27,+3.46]$} & $-2.03$ {\scriptsize$[-2.23,-1.74]$} \\
+\addlinespace
+Ministral-3B & WORD & 11,432 & $+0.05$ {\scriptsize$[+0.03,+0.07]$} & --- & $+0.40$ {\scriptsize$[+0.18,+0.61]$} & $-0.91$ {\scriptsize$[-1.32,-0.49]$} \\
+ & LINSYS-F1 & 6,311 & --- & $+0.19$ {\scriptsize$[+0.09,+0.30]$} & $+5.69$ {\scriptsize$[+5.24,+6.44]$} & $-3.45$ {\scriptsize$[-5.63,-1.09]$} \\
+ & LINSYS-F2 & 4,715 & --- & $+0.24$ {\scriptsize$[+0.17,+0.32]$} & $+5.20$ {\scriptsize$[+4.76,+5.82]$} & $-1.81$ {\scriptsize$[-3.21,-0.61]$} \\
+ & LINSYS-IN & 1,711 & --- & $+0.28$ {\scriptsize$[-0.15,+0.80]$} & $+1.68$ {\scriptsize$[+0.35,+21.02]$} & $-4.39$ {\scriptsize$[-7.69,-1.10]$} \\
+ & SAT & 14,304 & $+0.32$ {\scriptsize$[+0.23,+0.45]$} & $-0.08$ {\scriptsize$[-0.41,+0.35]$} & $+0.47$ {\scriptsize$[+0.16,+0.96]$} & $-3.78$ {\scriptsize$[-6.49,-1.32]$} \\
+ & \emph{pooled} & 38,473 & WORD $+0.06$ {\scriptsize$[+0.04,+0.08]$}; SAT $+0.29$ {\scriptsize$[+0.19,+0.37]$} & LINSYS-F1 $+0.14$ {\scriptsize$[+0.06,+0.22]$}; LINSYS-F2 $+0.12$ {\scriptsize$[+0.08,+0.17]$}; LINSYS-IN $+0.33$ {\scriptsize$[-0.05,+0.85]$}; SAT $-0.06$ {\scriptsize$[-0.40,+0.34]$} & $+2.17$ {\scriptsize$[+2.00,+2.36]$} & $-1.08$ {\scriptsize$[-1.44,-0.64]$} \\
+\addlinespace
+Ministral-8B & WORD & 14,338 & $+0.13$ {\scriptsize$[+0.11,+0.14]$} & --- & $+0.16$ {\scriptsize$[+0.04,+0.30]$} & $-1.74$ {\scriptsize$[-2.08,-1.27]$} \\
+ & LINSYS-F1 & 33,889 & --- & $+0.29$ {\scriptsize$[+0.23,+0.36]$} & $+26.84$ {\scriptsize$[+26.69,+27.00]$} & $-3.30$ {\scriptsize$[-4.09,-2.68]$} \\
+ & LINSYS-F2 & 17,083 & --- & $+0.10$ {\scriptsize$[+0.05,+0.15]$} & $+9.05$ {\scriptsize$[+8.51,+9.82]$} & $-1.67$ {\scriptsize$[-2.00,-1.27]$} \\
+ & LINSYS-IN & 7,829 & --- & $+0.17$ {\scriptsize$[+0.01,+0.31]$} & $-1.06$ {\scriptsize$[-1.54,-0.68]$} & $-1.82$ {\scriptsize$[-2.95,-0.83]$} \\
+ & SAT & 18,058 & $+0.49$ {\scriptsize$[+0.38,+0.61]$} & $+0.02$ {\scriptsize$[-0.20,+0.24]$} & $+3.24$ {\scriptsize$[+2.58,+20.73]$} & $-2.95$ {\scriptsize$[-4.31,-0.95]$} \\
+ & \emph{pooled} & 91,197 & WORD $+0.18$ {\scriptsize$[+0.16,+0.20]$}; SAT $+0.47$ {\scriptsize$[+0.34,+0.58]$} & LINSYS-F1 $+0.15$ {\scriptsize$[+0.11,+0.19]$}; LINSYS-F2 $+0.04$ {\scriptsize$[+0.02,+0.06]$}; LINSYS-IN $+0.22$ {\scriptsize$[+0.05,+0.37]$}; SAT $+0.03$ {\scriptsize$[-0.19,+0.24]$} & $+3.94$ {\scriptsize$[+3.81,+4.08]$} & $-2.07$ {\scriptsize$[-2.39,-1.82]$} \\
+\addlinespace
+Qwen3-14B & WORD & 6,110 & $+0.03$ {\scriptsize$[+0.02,+0.05]$} & --- & $+1.40$ {\scriptsize$[+1.11,+1.72]$} & $-0.42$ {\scriptsize$[-1.22,+0.26]$} \\
+ & LINSYS-F1 & 8,268 & --- & $-0.21$ {\scriptsize$[-0.45,+0.04]$} & $+0.02$ {\scriptsize$[+0.02,+0.02]$} & $-8.43$ {\scriptsize$[-13.19,-6.40]$} \\
+ & LINSYS-F2 & 8,183 & --- & $+0.08$ {\scriptsize$[+0.02,+0.15]$} & $+20.55$ {\scriptsize$[+20.07,+20.93]$} & $-3.31$ {\scriptsize$[-3.95,-2.81]$} \\
+ & LINSYS-IN & 3,877 & --- & $+0.33$ {\scriptsize$[+0.14,+0.55]$} & $+0.05$ {\scriptsize$[+0.05,+0.05]$} & $-2.73$ {\scriptsize$[-4.77,-0.03]$} \\
+ & SAT & 8,484 & --- & --- & --- & --- \\
+ & \emph{pooled} & 34,922 & WORD $+0.05$ {\scriptsize$[+0.03,+0.07]$}; SAT $-0.00$ {\scriptsize$[-0.01,+0.00]$} & LINSYS-F1 $-0.03$ {\scriptsize$[-0.07,-0.00]$}; LINSYS-F2 $+0.07$ {\scriptsize$[+0.01,+0.12]$}; LINSYS-IN $+0.34$ {\scriptsize$[+0.16,+0.54]$}; SAT $-0.00$ {\scriptsize$[-0.02,+0.02]$} & $+1.55$ {\scriptsize$[+1.29,+1.91]$} & $-1.82$ {\scriptsize$[-2.41,-1.28]$} \\
+\addlinespace
+Qwen3-32B & WORD & 8,761 & $+0.09$ {\scriptsize$[+0.07,+0.11]$} & --- & $+0.75$ {\scriptsize$[+0.45,+1.08]$} & $-0.92$ {\scriptsize$[-1.41,-0.51]$} \\
+ & LINSYS-F1 & 75,663 & --- & $+0.16$ {\scriptsize$[+0.13,+0.21]$} & $+27.71$ {\scriptsize$[+27.55,+27.91]$} & $-3.61$ {\scriptsize$[-4.05,-3.31]$} \\
+ & LINSYS-F2 & 14,163 & --- & $+0.00$ {\scriptsize$[-0.04,+0.05]$} & $+26.79$ {\scriptsize$[+26.59,+26.97]$} & $-2.32$ {\scriptsize$[-2.65,-2.00]$} \\
+ & LINSYS-IN & 7,018 & --- & $+0.15$ {\scriptsize$[-0.07,+0.36]$} & $+28.03$ {\scriptsize$[+27.69,+28.50]$} & $-6.51$ {\scriptsize$[-9.64,-4.89]$} \\
+ & SAT & 32,748 & $+8.70$ {\scriptsize$[+4.92,+10.03]$} & $+11.97$ {\scriptsize$[+11.01,+30.44]$} & $+23.25$ {\scriptsize$[+23.22,+26.25]$} & $+147.25$ {\scriptsize$[+29.85,+166.07]$} \\
+ & \emph{pooled} & 138,353 & WORD $+0.10$ {\scriptsize$[+0.08,+0.12]$}; SAT $+18.39$ {\scriptsize$[-0.02,+20.36]$} & LINSYS-F1 $+0.19$ {\scriptsize$[+0.15,+0.22]$}; LINSYS-F2 $-0.01$ {\scriptsize$[-0.05,+0.03]$}; LINSYS-IN $+0.10$ {\scriptsize$[-0.07,+0.26]$}; SAT $+42.60$ {\scriptsize$[-0.01,+46.52]$} & $+8.04$ {\scriptsize$[+7.70,+8.33]$} & $-2.35$ {\scriptsize$[-2.61,-2.09]$} \\
+\addlinespace
+Qwen3-4B & WORD & 6,470 & $+0.01$ {\scriptsize$[-0.00,+0.03]$} & --- & $-0.24$ {\scriptsize$[-0.55,+0.17]$} & $-0.08$ {\scriptsize$[-0.94,+0.80]$} \\
+ & LINSYS-F1 & 34,556 & --- & $+0.04$ {\scriptsize$[+0.00,+0.07]$} & $+24.85$ {\scriptsize$[+24.68,+25.01]$} & $-3.20$ {\scriptsize$[-3.56,-2.78]$} \\
+ & LINSYS-F2 & 10,449 & --- & $+0.02$ {\scriptsize$[-0.02,+0.06]$} & $+3.63$ {\scriptsize$[+3.17,+4.23]$} & $-2.84$ {\scriptsize$[-3.13,-2.57]$} \\
+ & LINSYS-IN & 1,820 & --- & $+0.02$ {\scriptsize$[-0.19,+0.24]$} & $+23.96$ {\scriptsize$[+23.40,+24.56]$} & $-6.78$ {\scriptsize$[-9.92,-4.68]$} \\
+ & SAT & 21,124 & --- & --- & --- & --- \\
+ & \emph{pooled} & 74,419 & WORD $+0.01$ {\scriptsize$[-0.00,+0.03]$}; SAT $-0.01$ {\scriptsize$[-0.02,-0.00]$} & LINSYS-F1 $+0.03$ {\scriptsize$[-0.00,+0.07]$}; LINSYS-F2 $+0.02$ {\scriptsize$[-0.03,+0.05]$}; LINSYS-IN $+0.02$ {\scriptsize$[-0.13,+0.22]$}; SAT $+0.01$ {\scriptsize$[-0.01,+0.03]$} & $+4.62$ {\scriptsize$[+4.30,+5.05]$} & $-2.57$ {\scriptsize$[-2.83,-2.32]$} \\
+\addlinespace
+Qwen3-8B & WORD & 5,350 & $+0.06$ {\scriptsize$[+0.05,+0.07]$} & --- & $+1.23$ {\scriptsize$[+0.58,+2.28]$} & $-1.27$ {\scriptsize$[-2.03,-0.57]$} \\
+ & LINSYS-F1 & 38,798 & --- & $+0.48$ {\scriptsize$[+0.44,+0.53]$} & $+23.44$ {\scriptsize$[+23.35,+23.55]$} & $-2.59$ {\scriptsize$[-3.02,-2.11]$} \\
+ & LINSYS-F2 & 12,400 & --- & $+0.06$ {\scriptsize$[+0.02,+0.11]$} & $+6.29$ {\scriptsize$[+5.05,+23.24]$} & $-3.30$ {\scriptsize$[-3.63,-2.90]$} \\
+ & LINSYS-IN & 8,084 & --- & $+0.22$ {\scriptsize$[+0.16,+0.30]$} & $+25.58$ {\scriptsize$[+25.30,+25.88]$} & $-4.22$ {\scriptsize$[-4.99,-3.54]$} \\
+ & SAT & 8,274 & $-0.10$ {\scriptsize$[-0.36,+20.86]$} & $+0.51$ {\scriptsize$[+0.33,+52.11]$} & $-18.15$ {\scriptsize$[-23.08,-16.22]$} & $+3.97$ {\scriptsize$[+2.68,+407.23]$} \\
+ & \emph{pooled} & 72,906 & WORD $+0.06$ {\scriptsize$[+0.04,+0.07]$}; SAT $-0.16$ {\scriptsize$[-0.30,+0.42]$} & LINSYS-F1 $+0.43$ {\scriptsize$[+0.38,+0.46]$}; LINSYS-F2 $+0.06$ {\scriptsize$[+0.02,+0.09]$}; LINSYS-IN $+0.20$ {\scriptsize$[+0.14,+0.25]$}; SAT $+0.65$ {\scriptsize$[+0.32,+1.53]$} & $+6.31$ {\scriptsize$[+5.82,+7.67]$} & $-2.54$ {\scriptsize$[-2.84,-2.31]$} \\
+\addlinespace
+\bottomrule
+\end{tabular}
+\end{table*}

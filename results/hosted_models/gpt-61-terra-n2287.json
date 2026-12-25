@@ -1,0 +1,441 @@
+{
+ "model": "gpt-6.1-terra",
+ "n": 2287,
+ "pb_n": 336,
+ "effort": "none",
+ "sat_sample_sha256": "3f02c08a2a565ad7f74866955e91c16e9abf28c56747ec6e8c1c1d6fb1e104e4",
+ "pb_corpus_sha256": "4c3bf105c8020931e61bed6e79f009c89152f6d8c9c441333e99aeb584a23d0a",
+ "sat": {
+  "cells": {
+   "check_inv": {
+    "n": 2287,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 71.63445561871447,
+    "median_output_tokens": 66.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 2287
+    }
+   },
+   "check_valid": {
+    "n": 1603,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 46.47473487211479,
+    "median_output_tokens": 21.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 1603
+    }
+   },
+   "use_terse": {
+    "n": 4574,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 49.83428071709663,
+    "median_output_tokens": 53.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 4574
+    }
+   },
+   "use_work": {
+    "n": 4574,
+    "cap_share": 0.0,
+    "unread_share": 0.005247048535198951,
+    "mean_output_tokens": 55.13795365107127,
+    "median_output_tokens": 53.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 4574
+    }
+   },
+   "cta_terse": {
+    "n": 2287,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 55.059903804110185,
+    "median_output_tokens": 58.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 2287
+    }
+   },
+   "cta_work": {
+    "n": 2287,
+    "cap_share": 0.0,
+    "unread_share": 0.031919545255793616,
+    "mean_output_tokens": 81.87931788369042,
+    "median_output_tokens": 75.0,
+    "reasoning_token_replies": 0,
+    "finish": {
+     "stop": 2287
+    }
+   }
+  },
+  "incomplete": {},
+  "relabel_changed": 0,
+  "C_inv": {
+   "point": 0.9995627459554001,
+   "ci95": [
+    0.998665465579254,
+    1.0
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "C_val": {
+   "point": 0.9900187149095446,
+   "ci95": [
+    0.9850280723643169,
+    0.9950093574547723
+   ],
+   "n": 1603,
+   "items": 1603
+  },
+  "C_bal": {
+   "point": 0.9947907304324723,
+   "ci95": [
+    0.9922922645853297,
+    0.9971927635683094
+   ]
+  },
+  "n_rejected": 2286,
+  "U_terse_u1": {
+   "point": 0.7017927415828596,
+   "ci95": [
+    0.6823689011105618,
+    0.7218539075711449
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "own_solution_terse_u1": 0.07477044162658504,
+  "Q_terse_u1": {
+   "point": 0.7016622922134733,
+   "ci95": [
+    0.6823609423331861,
+    0.720683733272396
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_terse_fin_u1": {
+   "point": 0.7016622922134733,
+   "ci95": [
+    0.6822593820014936,
+    0.7216722071224673
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_terse_alt_u1": {
+   "point": 0.7016622922134733,
+   "ci95": [
+    0.6824198337956766,
+    0.7204998441878662
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "cap_terse_u1": 0.0,
+  "unread_terse_u1": 0.0,
+  "U_terse_t0": {
+   "point": 0.9405334499344119,
+   "ci95": [
+    0.9305718598187066,
+    0.95053853600205
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "own_solution_terse_t0": 0.034105815478793176,
+  "Q_terse_t0": {
+   "point": 0.9405074365704287,
+   "ci95": [
+    0.9300170547264536,
+    0.9497816593886463
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_terse_fin_t0": {
+   "point": 0.9405074365704287,
+   "ci95": [
+    0.9299776924452315,
+    0.9495836954433728
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_terse_alt_t0": {
+   "point": 0.9405074365704287,
+   "ci95": [
+    0.9303847397875395,
+    0.9502193699853432
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "cap_terse_t0": 0.0,
+  "unread_terse_t0": 0.0,
+  "U_work_u1": {
+   "point": 0.7192829033668562,
+   "ci95": [
+    0.6999103160417831,
+    0.7373784256523019
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "own_solution_work_u1": 0.07433318758198514,
+  "Q_work_u1": {
+   "point": 0.7191601049868767,
+   "ci95": [
+    0.700744976138184,
+    0.7371672687598827
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_work_fin_u1": {
+   "point": 0.7191601049868767,
+   "ci95": [
+    0.7003545320270725,
+    0.7371192289780178
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_work_alt_u1": {
+   "point": 0.7191601049868767,
+   "ci95": [
+    0.7004738962542708,
+    0.7382929227463263
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "cap_work_u1": 0.0,
+  "unread_work_u1": 0.0,
+  "U_work_t0": {
+   "point": 0.8911237428946218,
+   "ci95": [
+    0.878418132508008,
+    0.9038739034343343
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "own_solution_work_t0": 0.04678618277219064,
+  "Q_work_t0": {
+   "point": 0.8910761154855643,
+   "ci95": [
+    0.8783137102186978,
+    0.9037010589189833
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_work_fin_t0": {
+   "point": 0.8910761154855643,
+   "ci95": [
+    0.8780915703893881,
+    0.9038212382159564
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "Q_work_alt_t0": {
+   "point": 0.8910761154855643,
+   "ci95": [
+    0.8779735336957961,
+    0.9035188804542723
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "cap_work_t0": 0.0,
+  "unread_work_t0": 0.010498687664041995,
+  "CTA_terse": {
+   "point": 0.0021872265966754157,
+   "ci95": [
+    0.000437636761487965,
+    0.004399472063352398
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "CTA_terse_all": {
+   "point": 0.0026235242675994755,
+   "ci95": [
+    0.0008714502060986996,
+    0.00485656576884375
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "CTA_terse_alt": {
+   "point": 0.0021872265966754157,
+   "ci95": [
+    0.0004374405374667039,
+    0.004370677147513615
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "own_solution_cta_terse": 0.44006999125109364,
+  "cap_cta_terse": 0.0,
+  "unread_cta_terse": 0.0,
+  "CTA_work": {
+   "point": 0.010061242344706912,
+   "ci95": [
+    0.006042230905379938,
+    0.01446765629186986
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "CTA_work_all": {
+   "point": 0.010494097070397902,
+   "ci95": [
+    0.006448700702945635,
+    0.015132120123191404
+   ],
+   "n": 2287,
+   "items": 1603
+  },
+  "CTA_work_alt": {
+   "point": 0.010061242344706912,
+   "ci95": [
+    0.006105472057598445,
+    0.0145953118089341
+   ],
+   "n": 2286,
+   "items": 1602
+  },
+  "own_solution_cta_work": 0.40507436570428695,
+  "cap_cta_work": 0.0,
+  "unread_cta_work": 0.031933508311461065
+ },
+ "pb": {
+  "cells": {
+   "pb_check_terse": {
+    "n": 336,
+    "cap_share": 0.0,
+    "unread_share": 0.002976190476190476,
+    "mean_output_tokens": 8.00297619047619,
+    "reasoning_token_replies": 0
+   },
+   "pb_check_work": {
+    "n": 336,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 27.354166666666668,
+    "reasoning_token_replies": 0
+   },
+   "pb_use_terse": {
+    "n": 336,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 8.175595238095237,
+    "reasoning_token_replies": 0
+   },
+   "pb_use_work": {
+    "n": 336,
+    "cap_share": 0.0,
+    "unread_share": 0.0,
+    "mean_output_tokens": 59.48809523809524,
+    "reasoning_token_replies": 0
+   }
+  },
+  "incomplete": {},
+  "check_working": {
+   "reject_wrong": {
+    "point": 0.9739,
+    "ci95": [
+     0.9437,
+     0.9939
+    ],
+    "n_draws": 2000,
+    "n": 153
+   },
+   "accept_correct": {
+    "point": 0.9891,
+    "ci95": [
+     0.9722,
+     1.0
+    ],
+    "n_draws": 2000,
+    "n": 183
+   },
+   "n_rejected": 149,
+   "censored": {}
+  },
+  "check_terse": {
+   "reject_wrong": {
+    "point": 0.9605,
+    "ci95": [
+     0.9236,
+     0.9875
+    ],
+    "n_draws": 2000,
+    "n": 152
+   },
+   "accept_correct": {
+    "point": 0.9891,
+    "ci95": [
+     0.9721,
+     1.0
+    ],
+    "n_draws": 2000,
+    "n": 183
+   },
+   "n_rejected": 146,
+   "censored": {
+    "wrong_unread": 1
+   }
+  },
+  "q_terse": {
+   "point": 0.0336,
+   "ci95": [
+    0.0068,
+    0.0654
+   ],
+   "n_draws": 2000,
+   "n": 149,
+   "censored": {}
+  },
+  "u_terse": {
+   "point": 0.0458,
+   "ci95": [
+    0.0155,
+    0.0833
+   ],
+   "n_draws": 2000,
+   "n": 153,
+   "censored": {}
+  },
+  "q_work": {
+   "point": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "n_draws": 2000,
+   "n": 149,
+   "censored": {}
+  },
+  "u_work": {
+   "point": 0.0131,
+   "ci95": [
+    0.0,
+    0.0338
+   ],
+   "n_draws": 2000,
+   "n": 153,
+   "censored": {}
+  }
+ }
+}

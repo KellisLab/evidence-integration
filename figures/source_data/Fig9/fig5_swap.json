@@ -1,0 +1,20 @@
+{
+ "llama-31-8b-instruct": {
+  "band": "19-30",
+  "n": 300,
+  "none": 120,
+  "full": 2,
+  "workspace": 111,
+  "complement": 2,
+  "random": 120
+ },
+ "qwen3-8b": {
+  "band": "23-34",
+  "n": 300,
+  "none": 110,
+  "full": 41,
+  "workspace": 106,
+  "complement": 48,
+  "random": 111
+ }
+}
